@@ -1,0 +1,1767 @@
+{
+  "source_batch": "hint-placement-20261126",
+  "plan": {
+    "tasks": [
+      "entropy-anomaly",
+      "finite-ion-cloud",
+      "finite-layer-phoresis"
+    ],
+    "conditions": [
+      "front",
+      "benchmark",
+      "after-derivation"
+    ],
+    "trials_per_cell": 3,
+    "held_out": [
+      "hard-rod-current",
+      "hierarchical-glass-overlaps",
+      "insulating-mhd-duct",
+      "magnetic-tracer",
+      "reaction-diffusion",
+      "ring-current-fluctuations",
+      "rotating-reservoir",
+      "single-file-memory",
+      "superconducting-heat",
+      "swirling-heat-tails"
+    ],
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "high",
+    "hint": "Check your implementation carefully and test its correctness before finishing.",
+    "hint_source": "results/hint-comparison-20261014/plan.json",
+    "instruction_wrapper": "\n\nAdditional guidance:\n",
+    "stage_seconds": {
+      "front": [
+        600
+      ],
+      "benchmark": [
+        600
+      ],
+      "after-derivation": [
+        120,
+        480
+      ]
+    },
+    "starter_access": "available throughout",
+    "codex_version": "0.154.0",
+    "harbor_version": "0.21.0",
+    "images": {
+      "finite-ion-cloud": "physlitebench-audit-20261120:finite-ion-cloud-early",
+      "entropy-anomaly": "physlitebench-audit-20261120:entropy-anomaly-early",
+      "finite-layer-phoresis": "physlitebench-audit-20261120:finite-layer-phoresis-early"
+    },
+    "staged_sha256": {
+      "tasks/entropy-anomaly--after-derivation/AUTHOR.md": "c3abc654df253e471e56f45e687dbaf86e471b23960751e5fa4a042b879fef36",
+      "tasks/entropy-anomaly--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/entropy-anomaly--after-derivation/environment/README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+      "tasks/entropy-anomaly--after-derivation/environment/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--after-derivation/environment/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+      "tasks/entropy-anomaly--after-derivation/environment/test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+      "tasks/entropy-anomaly--after-derivation/hint.md": "589008fc438ae73030ac0548532d248586018c9ba174dafddc565ac678ff5688",
+      "tasks/entropy-anomaly--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+      "tasks/entropy-anomaly--after-derivation/solution/model.py": "f7a1fa49183e6dbc5d438f17b3ae2948e3ea5a28ce377707aec90cbfff556692",
+      "tasks/entropy-anomaly--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/instruction.md": "aad5a483140bfe22f003072093bfae57cba04f9269687fbd9ca716d73ba7734a",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/tests/test.sh": "57974f68420cb3488dc958ab8ca4c3baf3c3f90aa6184fd5e2893cf6eb33f1cb",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "c0d04a8a788a11d53d5cf4dc7fceaa86f09721249b51fe1e8ab07aa860774184",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/setup.sh": "8571ce9c5fd5a1949513e51742e5c040567cb2a96872e8f3df57461bbaf760c3",
+      "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/instruction.md": "a02c33ce5160d1487c5b0abddaec66f743510707230eab315b1bd17aa69d3024",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/data/hidden_truth.json": "6a388c7c232db6a862f939f71a0a3ec4da1b60d89d1cfe6ccc1f1aa07910c0f4",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/metadata.json": "873c04795580c6cc154c357ed3dccba2c179fac8c9053e4b1490415b9884fb89",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/reference.py": "cf7ddf5ada15279fd7fcb651cc35a2a45827fc73a582c123d49065a9b041a9b3",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/tests/test_hidden.py": "dd3e4bdd7a6adb0747022f3572db26eeb6ecb576dd983dd61a60d26a1a4532fd",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/workdir/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+      "tasks/entropy-anomaly--after-derivation/steps/repair/workdir/setup.sh": "c783c2972ae25bc4edaec033932d7b0ab1ad67571be94c78d70376f213d75f63",
+      "tasks/entropy-anomaly--after-derivation/task.toml": "e9509e03bd5e423d37814b1bf4e0abf6b7fc39f624b6d3754fe8bc9da297176a",
+      "tasks/entropy-anomaly--benchmark/AUTHOR.md": "c3abc654df253e471e56f45e687dbaf86e471b23960751e5fa4a042b879fef36",
+      "tasks/entropy-anomaly--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/entropy-anomaly--benchmark/environment/README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+      "tasks/entropy-anomaly--benchmark/environment/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--benchmark/environment/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+      "tasks/entropy-anomaly--benchmark/environment/test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+      "tasks/entropy-anomaly--benchmark/hint.md": "589008fc438ae73030ac0548532d248586018c9ba174dafddc565ac678ff5688",
+      "tasks/entropy-anomaly--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+      "tasks/entropy-anomaly--benchmark/solution/model.py": "f7a1fa49183e6dbc5d438f17b3ae2948e3ea5a28ce377707aec90cbfff556692",
+      "tasks/entropy-anomaly--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/entropy-anomaly--benchmark/task.toml": "ec4df37f248a177d1b1e997d13d7977d1c1fbf0864c0c1ba3f67d0f53628c845",
+      "tasks/entropy-anomaly--benchmark/tests/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--benchmark/tests/data/hidden_truth.json": "6a388c7c232db6a862f939f71a0a3ec4da1b60d89d1cfe6ccc1f1aa07910c0f4",
+      "tasks/entropy-anomaly--benchmark/tests/metadata.json": "873c04795580c6cc154c357ed3dccba2c179fac8c9053e4b1490415b9884fb89",
+      "tasks/entropy-anomaly--benchmark/tests/reference.py": "cf7ddf5ada15279fd7fcb651cc35a2a45827fc73a582c123d49065a9b041a9b3",
+      "tasks/entropy-anomaly--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/entropy-anomaly--benchmark/tests/test_hidden.py": "dd3e4bdd7a6adb0747022f3572db26eeb6ecb576dd983dd61a60d26a1a4532fd",
+      "tasks/entropy-anomaly--front/AUTHOR.md": "c3abc654df253e471e56f45e687dbaf86e471b23960751e5fa4a042b879fef36",
+      "tasks/entropy-anomaly--front/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/entropy-anomaly--front/environment/README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+      "tasks/entropy-anomaly--front/environment/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--front/environment/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+      "tasks/entropy-anomaly--front/environment/test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+      "tasks/entropy-anomaly--front/hint.md": "589008fc438ae73030ac0548532d248586018c9ba174dafddc565ac678ff5688",
+      "tasks/entropy-anomaly--front/instruction.md": "ed2c9ae60369733a726b12259cdc917f6d53ba01b9949f120800e3ee1859e486",
+      "tasks/entropy-anomaly--front/solution/model.py": "f7a1fa49183e6dbc5d438f17b3ae2948e3ea5a28ce377707aec90cbfff556692",
+      "tasks/entropy-anomaly--front/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/entropy-anomaly--front/task.toml": "ec4df37f248a177d1b1e997d13d7977d1c1fbf0864c0c1ba3f67d0f53628c845",
+      "tasks/entropy-anomaly--front/tests/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+      "tasks/entropy-anomaly--front/tests/data/hidden_truth.json": "6a388c7c232db6a862f939f71a0a3ec4da1b60d89d1cfe6ccc1f1aa07910c0f4",
+      "tasks/entropy-anomaly--front/tests/metadata.json": "873c04795580c6cc154c357ed3dccba2c179fac8c9053e4b1490415b9884fb89",
+      "tasks/entropy-anomaly--front/tests/reference.py": "cf7ddf5ada15279fd7fcb651cc35a2a45827fc73a582c123d49065a9b041a9b3",
+      "tasks/entropy-anomaly--front/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/entropy-anomaly--front/tests/test_hidden.py": "dd3e4bdd7a6adb0747022f3572db26eeb6ecb576dd983dd61a60d26a1a4532fd",
+      "tasks/finite-ion-cloud--after-derivation/AUTHOR.md": "c7f633f12e2218bc72ae33088a3c3204bf27d6b7a2435c6d31ae6d818ecfbf50",
+      "tasks/finite-ion-cloud--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-ion-cloud--after-derivation/environment/README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+      "tasks/finite-ion-cloud--after-derivation/environment/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--after-derivation/environment/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+      "tasks/finite-ion-cloud--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-ion-cloud--after-derivation/hint.md": "7ed1473866c5b1f4b9d6fda075ad19b5903fefd13229ecb02a40214bd859cbaa",
+      "tasks/finite-ion-cloud--after-derivation/instruction.md": "d45ee4a47bc9a6eac698f1025bbad6e995b7d73b56e5e3bbf7055599642aa94d",
+      "tasks/finite-ion-cloud--after-derivation/solution/model.py": "671eb6a8ec11c8831ab1b14dc29994843932bfcc32dcc21a5ce48921bcb906e3",
+      "tasks/finite-ion-cloud--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/instruction.md": "aad5a483140bfe22f003072093bfae57cba04f9269687fbd9ca716d73ba7734a",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/tests/test.sh": "57974f68420cb3488dc958ab8ca4c3baf3c3f90aa6184fd5e2893cf6eb33f1cb",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "c0d04a8a788a11d53d5cf4dc7fceaa86f09721249b51fe1e8ab07aa860774184",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/setup.sh": "8571ce9c5fd5a1949513e51742e5c040567cb2a96872e8f3df57461bbaf760c3",
+      "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/task.md": "d45ee4a47bc9a6eac698f1025bbad6e995b7d73b56e5e3bbf7055599642aa94d",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/instruction.md": "86bb4187fbac34b8fd5a396d8609fbe294c5b8c5a4e7c1dbfc032db30b39e60d",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/data/hidden_truth.json": "287783c6a487c5bb0e02c7596fc25992f5f7be29bd9cacf4c6e28d8cf53281a4",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/metadata.json": "5add34437cfa5d8a8d97fd166dab00229aaaf77b7d80ff9345c0abf2a86b7494",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/reference.py": "6f0e2515a4cd118533f6b224307f98019282f591bae0811991f6b7ac0f074d55",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/test_hidden.py": "663c0feb7fe5898f6ffbcdc6ffe12b85b795fc72b728ca970c7f9fd1a03b949d",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/workdir/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+      "tasks/finite-ion-cloud--after-derivation/steps/repair/workdir/setup.sh": "c783c2972ae25bc4edaec033932d7b0ab1ad67571be94c78d70376f213d75f63",
+      "tasks/finite-ion-cloud--after-derivation/task.toml": "70429af50bb9013ec1f226e51b5b2543a3d942737bcdf74cf72e04a85e327b2b",
+      "tasks/finite-ion-cloud--benchmark/AUTHOR.md": "c7f633f12e2218bc72ae33088a3c3204bf27d6b7a2435c6d31ae6d818ecfbf50",
+      "tasks/finite-ion-cloud--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-ion-cloud--benchmark/environment/README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+      "tasks/finite-ion-cloud--benchmark/environment/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--benchmark/environment/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+      "tasks/finite-ion-cloud--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-ion-cloud--benchmark/hint.md": "7ed1473866c5b1f4b9d6fda075ad19b5903fefd13229ecb02a40214bd859cbaa",
+      "tasks/finite-ion-cloud--benchmark/instruction.md": "97e3a41b34fc69f7a1c5f16f36d4978f4c19f77fc9a84b7215b402b8be9efe2c",
+      "tasks/finite-ion-cloud--benchmark/solution/model.py": "671eb6a8ec11c8831ab1b14dc29994843932bfcc32dcc21a5ce48921bcb906e3",
+      "tasks/finite-ion-cloud--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-ion-cloud--benchmark/task.toml": "5ca8caa155d558741a6f3bcebaa809ad1e06842d89443bb410f6786ffa4b8eef",
+      "tasks/finite-ion-cloud--benchmark/tests/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--benchmark/tests/data/hidden_truth.json": "287783c6a487c5bb0e02c7596fc25992f5f7be29bd9cacf4c6e28d8cf53281a4",
+      "tasks/finite-ion-cloud--benchmark/tests/metadata.json": "5add34437cfa5d8a8d97fd166dab00229aaaf77b7d80ff9345c0abf2a86b7494",
+      "tasks/finite-ion-cloud--benchmark/tests/reference.py": "6f0e2515a4cd118533f6b224307f98019282f591bae0811991f6b7ac0f074d55",
+      "tasks/finite-ion-cloud--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-ion-cloud--benchmark/tests/test_hidden.py": "663c0feb7fe5898f6ffbcdc6ffe12b85b795fc72b728ca970c7f9fd1a03b949d",
+      "tasks/finite-ion-cloud--front/AUTHOR.md": "c7f633f12e2218bc72ae33088a3c3204bf27d6b7a2435c6d31ae6d818ecfbf50",
+      "tasks/finite-ion-cloud--front/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-ion-cloud--front/environment/README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+      "tasks/finite-ion-cloud--front/environment/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--front/environment/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+      "tasks/finite-ion-cloud--front/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-ion-cloud--front/hint.md": "7ed1473866c5b1f4b9d6fda075ad19b5903fefd13229ecb02a40214bd859cbaa",
+      "tasks/finite-ion-cloud--front/instruction.md": "7ffb735bc1094f7fe11130b9a40203330173cd6b8a6f6cd8aef1a00beccc7707",
+      "tasks/finite-ion-cloud--front/solution/model.py": "671eb6a8ec11c8831ab1b14dc29994843932bfcc32dcc21a5ce48921bcb906e3",
+      "tasks/finite-ion-cloud--front/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-ion-cloud--front/task.toml": "5ca8caa155d558741a6f3bcebaa809ad1e06842d89443bb410f6786ffa4b8eef",
+      "tasks/finite-ion-cloud--front/tests/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+      "tasks/finite-ion-cloud--front/tests/data/hidden_truth.json": "287783c6a487c5bb0e02c7596fc25992f5f7be29bd9cacf4c6e28d8cf53281a4",
+      "tasks/finite-ion-cloud--front/tests/metadata.json": "5add34437cfa5d8a8d97fd166dab00229aaaf77b7d80ff9345c0abf2a86b7494",
+      "tasks/finite-ion-cloud--front/tests/reference.py": "6f0e2515a4cd118533f6b224307f98019282f591bae0811991f6b7ac0f074d55",
+      "tasks/finite-ion-cloud--front/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-ion-cloud--front/tests/test_hidden.py": "663c0feb7fe5898f6ffbcdc6ffe12b85b795fc72b728ca970c7f9fd1a03b949d",
+      "tasks/finite-layer-phoresis--after-derivation/AUTHOR.md": "26d303705fc96941253f7c48877bbbae76c6dc6a9aadf98bd7fcf5ecf7feeb8e",
+      "tasks/finite-layer-phoresis--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-layer-phoresis--after-derivation/environment/README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+      "tasks/finite-layer-phoresis--after-derivation/environment/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--after-derivation/environment/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+      "tasks/finite-layer-phoresis--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-layer-phoresis--after-derivation/hint.md": "4dbc2f19aba4b96d48b91b11d825a8520aee43ee1ae1c0127161cb86f79a0093",
+      "tasks/finite-layer-phoresis--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+      "tasks/finite-layer-phoresis--after-derivation/solution/model.py": "6f55de352278137e3006cbb078bb272fc3b5529440654dda457c54673fc23657",
+      "tasks/finite-layer-phoresis--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/instruction.md": "aad5a483140bfe22f003072093bfae57cba04f9269687fbd9ca716d73ba7734a",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/tests/test.sh": "57974f68420cb3488dc958ab8ca4c3baf3c3f90aa6184fd5e2893cf6eb33f1cb",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "c0d04a8a788a11d53d5cf4dc7fceaa86f09721249b51fe1e8ab07aa860774184",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/setup.sh": "8571ce9c5fd5a1949513e51742e5c040567cb2a96872e8f3df57461bbaf760c3",
+      "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/instruction.md": "a02c33ce5160d1487c5b0abddaec66f743510707230eab315b1bd17aa69d3024",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/metadata.json": "3710f4cb0d0622ce9cce64ffbccfc8fe43f85ccc5372c385ce339888adb6ad27",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/reference.py": "ec289493e30df808099c55633471cadbd58de56baaeb7af4b879ae112a60aa73",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/test_hidden.py": "606ac0417bfed59e53f226530c438b97f5f2c498bb846725a847cc2ca6f5eb3a",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/workdir/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+      "tasks/finite-layer-phoresis--after-derivation/steps/repair/workdir/setup.sh": "c783c2972ae25bc4edaec033932d7b0ab1ad67571be94c78d70376f213d75f63",
+      "tasks/finite-layer-phoresis--after-derivation/task.toml": "7e9278bf7a8601eab7bfc3ac8c7ace33f228701d06588d8d3a96bd58f7e45f4b",
+      "tasks/finite-layer-phoresis--benchmark/AUTHOR.md": "26d303705fc96941253f7c48877bbbae76c6dc6a9aadf98bd7fcf5ecf7feeb8e",
+      "tasks/finite-layer-phoresis--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-layer-phoresis--benchmark/environment/README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+      "tasks/finite-layer-phoresis--benchmark/environment/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--benchmark/environment/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+      "tasks/finite-layer-phoresis--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-layer-phoresis--benchmark/hint.md": "4dbc2f19aba4b96d48b91b11d825a8520aee43ee1ae1c0127161cb86f79a0093",
+      "tasks/finite-layer-phoresis--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+      "tasks/finite-layer-phoresis--benchmark/solution/model.py": "6f55de352278137e3006cbb078bb272fc3b5529440654dda457c54673fc23657",
+      "tasks/finite-layer-phoresis--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-layer-phoresis--benchmark/task.toml": "6bfb6d450e3fc1d8eedf8e7c227516edb711b09475c2ced02a674767dfc8f9fa",
+      "tasks/finite-layer-phoresis--benchmark/tests/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--benchmark/tests/metadata.json": "3710f4cb0d0622ce9cce64ffbccfc8fe43f85ccc5372c385ce339888adb6ad27",
+      "tasks/finite-layer-phoresis--benchmark/tests/reference.py": "ec289493e30df808099c55633471cadbd58de56baaeb7af4b879ae112a60aa73",
+      "tasks/finite-layer-phoresis--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-layer-phoresis--benchmark/tests/test_hidden.py": "606ac0417bfed59e53f226530c438b97f5f2c498bb846725a847cc2ca6f5eb3a",
+      "tasks/finite-layer-phoresis--front/AUTHOR.md": "26d303705fc96941253f7c48877bbbae76c6dc6a9aadf98bd7fcf5ecf7feeb8e",
+      "tasks/finite-layer-phoresis--front/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "tasks/finite-layer-phoresis--front/environment/README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+      "tasks/finite-layer-phoresis--front/environment/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--front/environment/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+      "tasks/finite-layer-phoresis--front/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+      "tasks/finite-layer-phoresis--front/hint.md": "4dbc2f19aba4b96d48b91b11d825a8520aee43ee1ae1c0127161cb86f79a0093",
+      "tasks/finite-layer-phoresis--front/instruction.md": "ed2c9ae60369733a726b12259cdc917f6d53ba01b9949f120800e3ee1859e486",
+      "tasks/finite-layer-phoresis--front/solution/model.py": "6f55de352278137e3006cbb078bb272fc3b5529440654dda457c54673fc23657",
+      "tasks/finite-layer-phoresis--front/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+      "tasks/finite-layer-phoresis--front/task.toml": "6bfb6d450e3fc1d8eedf8e7c227516edb711b09475c2ced02a674767dfc8f9fa",
+      "tasks/finite-layer-phoresis--front/tests/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+      "tasks/finite-layer-phoresis--front/tests/metadata.json": "3710f4cb0d0622ce9cce64ffbccfc8fe43f85ccc5372c385ce339888adb6ad27",
+      "tasks/finite-layer-phoresis--front/tests/reference.py": "ec289493e30df808099c55633471cadbd58de56baaeb7af4b879ae112a60aa73",
+      "tasks/finite-layer-phoresis--front/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+      "tasks/finite-layer-phoresis--front/tests/test_hidden.py": "606ac0417bfed59e53f226530c438b97f5f2c498bb846725a847cc2ca6f5eb3a"
+    }
+  },
+  "recovery": {
+    "reason": "Host sleep overlapped these three trials; replace each whole trial once regardless of its hidden grade.",
+    "sleep_started_at": "2026-11-27T02:39:46Z",
+    "sleep_ended_at": "2026-11-27T02:49:26Z",
+    "sleep_evidence": "recovery/sleep-evidence.txt",
+    "evidence_command": "pmset -g log",
+    "replacements": {
+      "entropy-anomaly--after-derivatio__WaSv9wv": {
+        "cell": "entropy-anomaly--after-derivation",
+        "task_path": "/Users/andrewliu/Documents/Courses/AI_Agent/project2/PhysLiteBench/jobs/hint-placement-20261126/tasks/entropy-anomaly--after-derivation",
+        "original_result": "runs/entropy-anomaly--after-derivatio__WaSv9wv/result.json"
+      },
+      "finite-ion-cloud--benchmark__qfzQu8H": {
+        "cell": "finite-ion-cloud--benchmark",
+        "task_path": "/Users/andrewliu/Documents/Courses/AI_Agent/project2/PhysLiteBench/jobs/hint-placement-20261126/tasks/finite-ion-cloud--benchmark",
+        "original_result": "runs/finite-ion-cloud--benchmark__qfzQu8H/result.json"
+      },
+      "finite-ion-cloud--after-derivati__QTgYR7A": {
+        "cell": "finite-ion-cloud--after-derivation",
+        "task_path": "/Users/andrewliu/Documents/Courses/AI_Agent/project2/PhysLiteBench/jobs/hint-placement-20261126/tasks/finite-ion-cloud--after-derivation",
+        "original_result": "runs/finite-ion-cloud--after-derivati__QTgYR7A/result.json"
+      }
+    }
+  },
+  "verified_original_trials": 27,
+  "verified_replacement_trials": 3,
+  "raw_original_panels": {
+    "front": {
+      "recorded": 9,
+      "hidden_passes": 1,
+      "on_time_passes": 1,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.1111111111111111,
+      "on_time_pass_rate": 0.1111111111111111,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "benchmark": {
+      "recorded": 9,
+      "hidden_passes": 3,
+      "on_time_passes": 3,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.3333333333333333,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "after-derivation": {
+      "recorded": 9,
+      "hidden_passes": 3,
+      "on_time_passes": 2,
+      "timeouts": 1,
+      "errors": 0,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.2222222222222222,
+      "audit_step_timeouts": 9,
+      "incomplete_handoffs": 9
+    }
+  },
+  "panels": {
+    "front": {
+      "recorded": 9,
+      "hidden_passes": 1,
+      "on_time_passes": 1,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.1111111111111111,
+      "on_time_pass_rate": 0.1111111111111111,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "benchmark": {
+      "recorded": 9,
+      "hidden_passes": 3,
+      "on_time_passes": 3,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.3333333333333333,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "after-derivation": {
+      "recorded": 9,
+      "hidden_passes": 2,
+      "on_time_passes": 2,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.2222222222222222,
+      "on_time_pass_rate": 0.2222222222222222,
+      "audit_step_timeouts": 9,
+      "incomplete_handoffs": 9
+    }
+  },
+  "cells": {
+    "entropy-anomaly--after-derivation": {
+      "recorded": 3,
+      "hidden_passes": 0,
+      "on_time_passes": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.0,
+      "on_time_pass_rate": 0.0,
+      "audit_step_timeouts": 3,
+      "incomplete_handoffs": 3
+    },
+    "entropy-anomaly--benchmark": {
+      "recorded": 3,
+      "hidden_passes": 1,
+      "on_time_passes": 1,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.3333333333333333,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "entropy-anomaly--front": {
+      "recorded": 3,
+      "hidden_passes": 0,
+      "on_time_passes": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.0,
+      "on_time_pass_rate": 0.0,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "finite-ion-cloud--after-derivation": {
+      "recorded": 3,
+      "hidden_passes": 2,
+      "on_time_passes": 2,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.6666666666666666,
+      "on_time_pass_rate": 0.6666666666666666,
+      "audit_step_timeouts": 3,
+      "incomplete_handoffs": 3
+    },
+    "finite-ion-cloud--benchmark": {
+      "recorded": 3,
+      "hidden_passes": 2,
+      "on_time_passes": 2,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.6666666666666666,
+      "on_time_pass_rate": 0.6666666666666666,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "finite-ion-cloud--front": {
+      "recorded": 3,
+      "hidden_passes": 1,
+      "on_time_passes": 1,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.3333333333333333,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "finite-layer-phoresis--after-derivation": {
+      "recorded": 3,
+      "hidden_passes": 0,
+      "on_time_passes": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.0,
+      "on_time_pass_rate": 0.0,
+      "audit_step_timeouts": 3,
+      "incomplete_handoffs": 3
+    },
+    "finite-layer-phoresis--benchmark": {
+      "recorded": 3,
+      "hidden_passes": 0,
+      "on_time_passes": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.0,
+      "on_time_pass_rate": 0.0,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    },
+    "finite-layer-phoresis--front": {
+      "recorded": 3,
+      "hidden_passes": 0,
+      "on_time_passes": 0,
+      "timeouts": 0,
+      "errors": 0,
+      "hidden_pass_rate": 0.0,
+      "on_time_pass_rate": 0.0,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0
+    }
+  },
+  "slots": {
+    "entropy-anomaly--after-derivatio__VXmMTNF": {
+      "cell": "entropy-anomaly--after-derivation",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--after-derivatio__VXmMTNF",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 519.587522,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.334346,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 35886,
+              "n_cache_tokens": 27392,
+              "n_output_tokens": 4198,
+              "cost_usd": 0.00728424
+            },
+            {
+              "name": "repair",
+              "seconds": 394.985548,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 1338153,
+              "n_cache_tokens": 1262720,
+              "n_output_tokens": 19795,
+              "cost_usd": 0.06409499999999999
+            }
+          ],
+          "totals": {
+            "seconds": 510.319894,
+            "n_input_tokens": 1374039,
+            "n_cache_tokens": 1290112,
+            "n_output_tokens": 23993,
+            "cost_usd": 0.07137923999999998
+          },
+          "cell": "entropy-anomaly--after-derivation",
+          "result_path": "runs/entropy-anomaly--after-derivatio__VXmMTNF/result.json",
+          "started_at": "2026-11-27T03:07:31.804864Z",
+          "finished_at": "2026-11-27T03:16:11.392386Z",
+          "model_sha256": "2c19d134ab864ec0d62132b54d0caccb799e1ac5b55cd29fe481c504a6a65d5b",
+          "task_checksum": "7413792dcb8ed1f0f1090f97b7e97cb9d612f37ae8de63ef130b6fde67a921b7"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--after-derivatio__VXmMTNF"
+    },
+    "entropy-anomaly--after-derivatio__WaSv9wv": {
+      "cell": "entropy-anomaly--after-derivation",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--after-derivatio__WaSv9wv",
+          "status": "timeout",
+          "reward": 1.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 1145.183801,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.381203,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 68591,
+              "n_cache_tokens": 49280,
+              "n_output_tokens": 1217,
+              "cost_usd": 0.0063082
+            },
+            {
+              "name": "repair",
+              "seconds": 1005.946775,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 736859,
+              "n_cache_tokens": 682496,
+              "n_output_tokens": 19128,
+              "cost_usd": 0.047476120000000004
+            }
+          ],
+          "totals": {
+            "seconds": 1121.327978,
+            "n_input_tokens": 805450,
+            "n_cache_tokens": 731776,
+            "n_output_tokens": 20345,
+            "cost_usd": 0.053784320000000004
+          },
+          "cell": "entropy-anomaly--after-derivation",
+          "result_path": "runs/entropy-anomaly--after-derivatio__WaSv9wv/result.json",
+          "started_at": "2026-11-27T02:31:03.166336Z",
+          "finished_at": "2026-11-27T02:50:08.350137Z",
+          "model_sha256": "64575d332fb9e74e3282cb0dbfa5513464f3fcf68213887656d5cc88b73c876d",
+          "task_checksum": "7413792dcb8ed1f0f1090f97b7e97cb9d612f37ae8de63ef130b6fde67a921b7"
+        },
+        {
+          "trial": "entropy-anomaly--after-derivatio__txxD2G9",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 349.774714,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.367937,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 90642,
+              "n_cache_tokens": 77824,
+              "n_output_tokens": 1272,
+              "cost_usd": 0.00564648
+            },
+            {
+              "name": "repair",
+              "seconds": 223.034393,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 308427,
+              "n_cache_tokens": 276736,
+              "n_output_tokens": 11169,
+              "cost_usd": 0.025275719999999998
+            }
+          ],
+          "totals": {
+            "seconds": 338.40233,
+            "n_input_tokens": 399069,
+            "n_cache_tokens": 354560,
+            "n_output_tokens": 12441,
+            "cost_usd": 0.030922199999999997
+          },
+          "cell": "entropy-anomaly--after-derivation",
+          "result_path": "recovery/runs/entropy-anomaly--after-derivatio__txxD2G9/result.json",
+          "started_at": "2026-11-27T03:22:16.187597Z",
+          "finished_at": "2026-11-27T03:28:05.962311Z",
+          "model_sha256": "c051916a4ff99bdce55ffbfd189b45fc61f38bde5dad44faadc4cebca5cee80f",
+          "task_checksum": "7413792dcb8ed1f0f1090f97b7e97cb9d612f37ae8de63ef130b6fde67a921b7"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--after-derivatio__txxD2G9"
+    },
+    "entropy-anomaly--after-derivatio__ZdD9PZh": {
+      "cell": "entropy-anomaly--after-derivation",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--after-derivatio__ZdD9PZh",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 343.872824,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.318793,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 36348,
+              "n_cache_tokens": 28800,
+              "n_output_tokens": 2462,
+              "cost_usd": 0.005039999999999999
+            },
+            {
+              "name": "repair",
+              "seconds": 219.280608,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 451591,
+              "n_cache_tokens": 408192,
+              "n_output_tokens": 11109,
+              "cost_usd": 0.03017444
+            }
+          ],
+          "totals": {
+            "seconds": 334.599401,
+            "n_input_tokens": 487939,
+            "n_cache_tokens": 436992,
+            "n_output_tokens": 13571,
+            "cost_usd": 0.03521444
+          },
+          "cell": "entropy-anomaly--after-derivation",
+          "result_path": "runs/entropy-anomaly--after-derivatio__ZdD9PZh/result.json",
+          "started_at": "2026-11-27T02:56:57.084208Z",
+          "finished_at": "2026-11-27T03:02:40.957032Z",
+          "model_sha256": "dfe05c8b893328000ffa97273b2a16338c8a4bc60e560ce7ba2579bee511c6bf",
+          "task_checksum": "7413792dcb8ed1f0f1090f97b7e97cb9d612f37ae8de63ef130b6fde67a921b7"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--after-derivatio__ZdD9PZh"
+    },
+    "entropy-anomaly--benchmark__WPbNizU": {
+      "cell": "entropy-anomaly--benchmark",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--benchmark__WPbNizU",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 163.528885,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 154.821612,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 304919,
+              "n_cache_tokens": 275328,
+              "n_output_tokens": 7659,
+              "cost_usd": 0.020615559999999998
+            }
+          ],
+          "totals": {
+            "seconds": 154.821612,
+            "n_input_tokens": 304919,
+            "n_cache_tokens": 275328,
+            "n_output_tokens": 7659,
+            "cost_usd": 0.020615559999999998
+          },
+          "cell": "entropy-anomaly--benchmark",
+          "result_path": "runs/entropy-anomaly--benchmark__WPbNizU/result.json",
+          "started_at": "2026-11-27T02:31:03.157587Z",
+          "finished_at": "2026-11-27T02:33:46.686472Z",
+          "model_sha256": "8e0b1cc098feba32df536b568c8c760b7c937a0c1aab9d8805054a432c1f7635",
+          "task_checksum": "369643130401946ab736f0fb0d9a76bd3eab2797206ba4420584381753d1f676"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--benchmark__WPbNizU"
+    },
+    "entropy-anomaly--benchmark__iQez9VZ": {
+      "cell": "entropy-anomaly--benchmark",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--benchmark__iQez9VZ",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 216.028438,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 208.346959,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 377255,
+              "n_cache_tokens": 346880,
+              "n_output_tokens": 10500,
+              "cost_usd": 0.025612600000000006
+            }
+          ],
+          "totals": {
+            "seconds": 208.346959,
+            "n_input_tokens": 377255,
+            "n_cache_tokens": 346880,
+            "n_output_tokens": 10500,
+            "cost_usd": 0.025612600000000006
+          },
+          "cell": "entropy-anomaly--benchmark",
+          "result_path": "runs/entropy-anomaly--benchmark__iQez9VZ/result.json",
+          "started_at": "2026-11-27T02:56:00.292107Z",
+          "finished_at": "2026-11-27T02:59:36.320545Z",
+          "model_sha256": "22576036e55776fda6d1d0c0854885fbd777feefedc8bf16d266ea7da8c4eff2",
+          "task_checksum": "369643130401946ab736f0fb0d9a76bd3eab2797206ba4420584381753d1f676"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--benchmark__iQez9VZ"
+    },
+    "entropy-anomaly--benchmark__thpJTP2": {
+      "cell": "entropy-anomaly--benchmark",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--benchmark__thpJTP2",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [],
+          "wall_seconds": 363.582142,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 355.703265,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 604872,
+              "n_cache_tokens": 565888,
+              "n_output_tokens": 17888,
+              "cost_usd": 0.04058016
+            }
+          ],
+          "totals": {
+            "seconds": 355.703265,
+            "n_input_tokens": 604872,
+            "n_cache_tokens": 565888,
+            "n_output_tokens": 17888,
+            "cost_usd": 0.04058016
+          },
+          "cell": "entropy-anomaly--benchmark",
+          "result_path": "runs/entropy-anomaly--benchmark__thpJTP2/result.json",
+          "started_at": "2026-11-27T03:04:46.790689Z",
+          "finished_at": "2026-11-27T03:10:50.372831Z",
+          "model_sha256": "7ce288039a4bfc2a8edd5f23e70718f8c86844316539b7217345a2d753de9bbe",
+          "task_checksum": "369643130401946ab736f0fb0d9a76bd3eab2797206ba4420584381753d1f676"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--benchmark__thpJTP2"
+    },
+    "entropy-anomaly--front__9DrcMj3": {
+      "cell": "entropy-anomaly--front",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--front__9DrcMj3",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 274.781317,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 265.478558,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 353535,
+              "n_cache_tokens": 326656,
+              "n_output_tokens": 13016,
+              "cost_usd": 0.027528120000000003
+            }
+          ],
+          "totals": {
+            "seconds": 265.478558,
+            "n_input_tokens": 353535,
+            "n_cache_tokens": 326656,
+            "n_output_tokens": 13016,
+            "cost_usd": 0.027528120000000003
+          },
+          "cell": "entropy-anomaly--front",
+          "result_path": "runs/entropy-anomaly--front__9DrcMj3/result.json",
+          "started_at": "2026-11-27T02:31:03.116842Z",
+          "finished_at": "2026-11-27T02:35:37.898159Z",
+          "model_sha256": "c63b1b64ce7f9ab6e8528d5932dc628566c3c758e9ccf662b673877fd9d23009",
+          "task_checksum": "462da0b7e16ff877c9c737ac81ab0067f4607e57052a30aaeb28b4b9b70632a0"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--front__9DrcMj3"
+    },
+    "entropy-anomaly--front__Tf4snN6": {
+      "cell": "entropy-anomaly--front",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--front__Tf4snN6",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 181.804063,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 174.17237,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 252754,
+              "n_cache_tokens": 233216,
+              "n_output_tokens": 8588,
+              "cost_usd": 0.018877519999999995
+            }
+          ],
+          "totals": {
+            "seconds": 174.17237,
+            "n_input_tokens": 252754,
+            "n_cache_tokens": 233216,
+            "n_output_tokens": 8588,
+            "cost_usd": 0.018877519999999995
+          },
+          "cell": "entropy-anomaly--front",
+          "result_path": "runs/entropy-anomaly--front__Tf4snN6/result.json",
+          "started_at": "2026-11-27T03:04:29.984250Z",
+          "finished_at": "2026-11-27T03:07:31.788313Z",
+          "model_sha256": "561157bba27364872a668f38fc1a001282f8842213e5117223094aaee002ce78",
+          "task_checksum": "462da0b7e16ff877c9c737ac81ab0067f4607e57052a30aaeb28b4b9b70632a0"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--front__Tf4snN6"
+    },
+    "entropy-anomaly--front__hEqW4Li": {
+      "cell": "entropy-anomaly--front",
+      "attempts": [
+        {
+          "trial": "entropy-anomaly--front__hEqW4Li",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 208.716912,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 200.870995,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 302322,
+              "n_cache_tokens": 281088,
+              "n_output_tokens": 9838,
+              "cost_usd": 0.02167416
+            }
+          ],
+          "totals": {
+            "seconds": 200.870995,
+            "n_input_tokens": 302322,
+            "n_cache_tokens": 281088,
+            "n_output_tokens": 9838,
+            "cost_usd": 0.02167416
+          },
+          "cell": "entropy-anomaly--front",
+          "result_path": "runs/entropy-anomaly--front__hEqW4Li/result.json",
+          "started_at": "2026-11-27T02:53:37.250417Z",
+          "finished_at": "2026-11-27T02:57:05.967329Z",
+          "model_sha256": "77fce26963aba81df49d2fedd147476c47ca18acd64b4a3cf38b41ce18b35837",
+          "task_checksum": "462da0b7e16ff877c9c737ac81ab0067f4607e57052a30aaeb28b4b9b70632a0"
+        }
+      ],
+      "selected_trial": "entropy-anomaly--front__hEqW4Li"
+    },
+    "finite-ion-cloud--after-derivati__B65Bdzw": {
+      "cell": "finite-ion-cloud--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--after-derivati__B65Bdzw",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 587.489365,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.341775,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 62919,
+              "n_cache_tokens": 54144,
+              "n_output_tokens": 4648,
+              "cost_usd": 0.00841548
+            },
+            {
+              "name": "repair",
+              "seconds": 458.907357,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 540345,
+              "n_cache_tokens": 507136,
+              "n_output_tokens": 14765,
+              "cost_usd": 0.03450252
+            }
+          ],
+          "totals": {
+            "seconds": 574.249132,
+            "n_input_tokens": 603264,
+            "n_cache_tokens": 561280,
+            "n_output_tokens": 19413,
+            "cost_usd": 0.042918
+          },
+          "cell": "finite-ion-cloud--after-derivation",
+          "result_path": "runs/finite-ion-cloud--after-derivati__B65Bdzw/result.json",
+          "started_at": "2026-11-27T03:10:50.390338Z",
+          "finished_at": "2026-11-27T03:20:37.879703Z",
+          "model_sha256": "7466c22aca78c3fadc78fead4ed91e0b5e29cfc634eee6e6e3cb21127802b45a",
+          "task_checksum": "da68308759d13327eb4fdb0829b35badb68719b9eb35fdc6f4beb2f53ed14198"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--after-derivati__B65Bdzw"
+    },
+    "finite-ion-cloud--after-derivati__QTgYR7A": {
+      "cell": "finite-ion-cloud--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--after-derivati__QTgYR7A",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 1022.943112,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 645.944093,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 47569,
+              "n_cache_tokens": 40704,
+              "n_output_tokens": 1611,
+              "cost_usd": 0.00412028
+            },
+            {
+              "name": "repair",
+              "seconds": 365.09631,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 512201,
+              "n_cache_tokens": 480896,
+              "n_output_tokens": 16591,
+              "cost_usd": 0.03578811999999999
+            }
+          ],
+          "totals": {
+            "seconds": 1011.040403,
+            "n_input_tokens": 559770,
+            "n_cache_tokens": 521600,
+            "n_output_tokens": 18202,
+            "cost_usd": 0.03990839999999999
+          },
+          "cell": "finite-ion-cloud--after-derivation",
+          "result_path": "runs/finite-ion-cloud--after-derivati__QTgYR7A/result.json",
+          "started_at": "2026-11-27T02:38:57.329913Z",
+          "finished_at": "2026-11-27T02:56:00.273025Z",
+          "model_sha256": "f8d9271521b21279ac3cd3e8ea24e271c9d9d5fd66362d59b5b417bc3b756d53",
+          "task_checksum": "da68308759d13327eb4fdb0829b35badb68719b9eb35fdc6f4beb2f53ed14198"
+        },
+        {
+          "trial": "finite-ion-cloud--after-derivati__5xHNkCQ",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 443.215079,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.343042,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 64856,
+              "n_cache_tokens": 44288,
+              "n_output_tokens": 5386,
+              "cost_usd": 0.01146256
+            },
+            {
+              "name": "repair",
+              "seconds": 312.515911,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 446388,
+              "n_cache_tokens": 406272,
+              "n_output_tokens": 13014,
+              "cost_usd": 0.03176544
+            }
+          ],
+          "totals": {
+            "seconds": 427.85895300000004,
+            "n_input_tokens": 511244,
+            "n_cache_tokens": 450560,
+            "n_output_tokens": 18400,
+            "cost_usd": 0.043228
+          },
+          "cell": "finite-ion-cloud--after-derivation",
+          "result_path": "recovery/runs/finite-ion-cloud--after-derivati__5xHNkCQ/result.json",
+          "started_at": "2026-11-27T03:22:16.236458Z",
+          "finished_at": "2026-11-27T03:29:39.451537Z",
+          "model_sha256": "6673d61fd5ff9634b9bd8c9a5022511d87ec78cf128c6e147ab6fb02e8c573b8",
+          "task_checksum": "da68308759d13327eb4fdb0829b35badb68719b9eb35fdc6f4beb2f53ed14198"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--after-derivati__5xHNkCQ"
+    },
+    "finite-ion-cloud--after-derivati__UJZ3h2g": {
+      "cell": "finite-ion-cloud--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--after-derivati__UJZ3h2g",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 256.705592,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.357291,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 46421,
+              "n_cache_tokens": 39040,
+              "n_output_tokens": 3275,
+              "cost_usd": 0.006187
+            },
+            {
+              "name": "repair",
+              "seconds": 131.593891,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 243432,
+              "n_cache_tokens": 213504,
+              "n_output_tokens": 6328,
+              "cost_usd": 0.01784928
+            }
+          ],
+          "totals": {
+            "seconds": 246.95118200000002,
+            "n_input_tokens": 289853,
+            "n_cache_tokens": 252544,
+            "n_output_tokens": 9603,
+            "cost_usd": 0.02403628
+          },
+          "cell": "finite-ion-cloud--after-derivation",
+          "result_path": "runs/finite-ion-cloud--after-derivati__UJZ3h2g/result.json",
+          "started_at": "2026-11-27T02:59:57.313703Z",
+          "finished_at": "2026-11-27T03:04:14.019295Z",
+          "model_sha256": "f263d377714868ece53dc046b4f49f1b8942cfb245cbeafca7b6aa2974a6f585",
+          "task_checksum": "da68308759d13327eb4fdb0829b35badb68719b9eb35fdc6f4beb2f53ed14198"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--after-derivati__UJZ3h2g"
+    },
+    "finite-ion-cloud--benchmark__NuTH5uo": {
+      "cell": "finite-ion-cloud--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--benchmark__NuTH5uo",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [],
+          "wall_seconds": 481.728101,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 472.46263,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 796586,
+              "n_cache_tokens": 751488,
+              "n_output_tokens": 19760,
+              "cost_usd": 0.04776136
+            }
+          ],
+          "totals": {
+            "seconds": 472.46263,
+            "n_input_tokens": 796586,
+            "n_cache_tokens": 751488,
+            "n_output_tokens": 19760,
+            "cost_usd": 0.04776136
+          },
+          "cell": "finite-ion-cloud--benchmark",
+          "result_path": "runs/finite-ion-cloud--benchmark__NuTH5uo/result.json",
+          "started_at": "2026-11-27T03:09:16.217625Z",
+          "finished_at": "2026-11-27T03:17:17.945726Z",
+          "model_sha256": "963d143d4cb6948c8e7d385fa754dc9f20e6f345e8ecc887034c973e4ed8f297",
+          "task_checksum": "d903d8339242766ba487f7d45639489c0977682ce0a5632eb2f8fcc0c24fa3ea"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--benchmark__NuTH5uo"
+    },
+    "finite-ion-cloud--benchmark__nQP8pvA": {
+      "cell": "finite-ion-cloud--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--benchmark__nQP8pvA",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 171.026362,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 163.335015,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 229305,
+              "n_cache_tokens": 211584,
+              "n_output_tokens": 7401,
+              "cost_usd": 0.016657079999999998
+            }
+          ],
+          "totals": {
+            "seconds": 163.335015,
+            "n_input_tokens": 229305,
+            "n_cache_tokens": 211584,
+            "n_output_tokens": 7401,
+            "cost_usd": 0.016657079999999998
+          },
+          "cell": "finite-ion-cloud--benchmark",
+          "result_path": "runs/finite-ion-cloud--benchmark__nQP8pvA/result.json",
+          "started_at": "2026-11-27T02:59:36.337931Z",
+          "finished_at": "2026-11-27T03:02:27.364293Z",
+          "model_sha256": "959045d88372eb694c2e33cbe452201ff6f1837d369ad122f44750bc8376f514",
+          "task_checksum": "d903d8339242766ba487f7d45639489c0977682ce0a5632eb2f8fcc0c24fa3ea"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--benchmark__nQP8pvA"
+    },
+    "finite-ion-cloud--benchmark__qfzQu8H": {
+      "cell": "finite-ion-cloud--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--benchmark__qfzQu8H",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [],
+          "wall_seconds": 1076.624214,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 1067.012061,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 1096958,
+              "n_cache_tokens": 1049728,
+              "n_output_tokens": 19508,
+              "cost_usd": 0.05385016
+            }
+          ],
+          "totals": {
+            "seconds": 1067.012061,
+            "n_input_tokens": 1096958,
+            "n_cache_tokens": 1049728,
+            "n_output_tokens": 19508,
+            "cost_usd": 0.05385016
+          },
+          "cell": "finite-ion-cloud--benchmark",
+          "result_path": "runs/finite-ion-cloud--benchmark__qfzQu8H/result.json",
+          "started_at": "2026-11-27T02:35:37.911253Z",
+          "finished_at": "2026-11-27T02:53:34.535467Z",
+          "model_sha256": "e35cd06bfb94064c3a90704fe09127ca085dd11a726afeb5ce227a5f703679f6",
+          "task_checksum": "d903d8339242766ba487f7d45639489c0977682ce0a5632eb2f8fcc0c24fa3ea"
+        },
+        {
+          "trial": "finite-ion-cloud--benchmark__VQfXUVs",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [],
+          "wall_seconds": 414.132691,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 402.129691,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 700412,
+              "n_cache_tokens": 665600,
+              "n_output_tokens": 18423,
+              "cost_usd": 0.04238200000000001
+            }
+          ],
+          "totals": {
+            "seconds": 402.129691,
+            "n_input_tokens": 700412,
+            "n_cache_tokens": 665600,
+            "n_output_tokens": 18423,
+            "cost_usd": 0.04238200000000001
+          },
+          "cell": "finite-ion-cloud--benchmark",
+          "result_path": "recovery/runs/finite-ion-cloud--benchmark__VQfXUVs/result.json",
+          "started_at": "2026-11-27T03:22:16.230738Z",
+          "finished_at": "2026-11-27T03:29:10.363429Z",
+          "model_sha256": "24339938659ea8726cf9b2284d8a0a9c5231c803c7393407d00c3aa7a68cc715",
+          "task_checksum": "d903d8339242766ba487f7d45639489c0977682ce0a5632eb2f8fcc0c24fa3ea"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--benchmark__VQfXUVs"
+    },
+    "finite-ion-cloud--front__KXhKyZa": {
+      "cell": "finite-ion-cloud--front",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--front__KXhKyZa",
+          "status": "pass",
+          "reward": 1.0,
+          "errors": [],
+          "wall_seconds": 310.615834,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 301.041429,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 545871,
+              "n_cache_tokens": 510720,
+              "n_output_tokens": 14489,
+              "cost_usd": 0.03463139999999999
+            }
+          ],
+          "totals": {
+            "seconds": 301.041429,
+            "n_input_tokens": 545871,
+            "n_cache_tokens": 510720,
+            "n_output_tokens": 14489,
+            "cost_usd": 0.03463139999999999
+          },
+          "cell": "finite-ion-cloud--front",
+          "result_path": "runs/finite-ion-cloud--front__KXhKyZa/result.json",
+          "started_at": "2026-11-27T02:33:46.699259Z",
+          "finished_at": "2026-11-27T02:38:57.315093Z",
+          "model_sha256": "9301d45dbf73f752b1c291d4bc5837f0b7257aa0cdb98e8dc163089b303e1934",
+          "task_checksum": "ffc270787458a16fc713e18361587368e353ccbd4bc98c9f78f134f2f25d3937"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--front__KXhKyZa"
+    },
+    "finite-ion-cloud--front__PHNGCTD": {
+      "cell": "finite-ion-cloud--front",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--front__PHNGCTD",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 84.498565,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 76.793074,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 151495,
+              "n_cache_tokens": 138624,
+              "n_output_tokens": 3331,
+              "cost_usd": 0.009343879999999999
+            }
+          ],
+          "totals": {
+            "seconds": 76.793074,
+            "n_input_tokens": 151495,
+            "n_cache_tokens": 138624,
+            "n_output_tokens": 3331,
+            "cost_usd": 0.009343879999999999
+          },
+          "cell": "finite-ion-cloud--front",
+          "result_path": "runs/finite-ion-cloud--front__PHNGCTD/result.json",
+          "started_at": "2026-11-27T03:07:51.706511Z",
+          "finished_at": "2026-11-27T03:09:16.205076Z",
+          "model_sha256": "3a3ab99ded9e89102acbbbc72a84ffd16ece2ad585a0159c7d06c2f0e12c79f3",
+          "task_checksum": "ffc270787458a16fc713e18361587368e353ccbd4bc98c9f78f134f2f25d3937"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--front__PHNGCTD"
+    },
+    "finite-ion-cloud--front__TodF8HP": {
+      "cell": "finite-ion-cloud--front",
+      "attempts": [
+        {
+          "trial": "finite-ion-cloud--front__TodF8HP",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 171.315403,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 163.620362,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 256913,
+              "n_cache_tokens": 234368,
+              "n_output_tokens": 7828,
+              "cost_usd": 0.018589960000000003
+            }
+          ],
+          "totals": {
+            "seconds": 163.620362,
+            "n_input_tokens": 256913,
+            "n_cache_tokens": 234368,
+            "n_output_tokens": 7828,
+            "cost_usd": 0.018589960000000003
+          },
+          "cell": "finite-ion-cloud--front",
+          "result_path": "runs/finite-ion-cloud--front__TodF8HP/result.json",
+          "started_at": "2026-11-27T02:57:05.976896Z",
+          "finished_at": "2026-11-27T02:59:57.292299Z",
+          "model_sha256": "4ff0a47ddf7eb454969d3e94bd2328132524f4a1778fbaab4ce5522a70ec2817",
+          "task_checksum": "ffc270787458a16fc713e18361587368e353ccbd4bc98c9f78f134f2f25d3937"
+        }
+      ],
+      "selected_trial": "finite-ion-cloud--front__TodF8HP"
+    },
+    "finite-layer-phoresis--after-der__DeKeNTq": {
+      "cell": "finite-layer-phoresis--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--after-der__DeKeNTq",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 234.578743,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.307047,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 91070,
+              "n_cache_tokens": 75904,
+              "n_output_tokens": 5105,
+              "cost_usd": 0.010677279999999999
+            },
+            {
+              "name": "repair",
+              "seconds": 109.616895,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 217508,
+              "n_cache_tokens": 199808,
+              "n_output_tokens": 5046,
+              "cost_usd": 0.013591359999999999
+            }
+          ],
+          "totals": {
+            "seconds": 224.923942,
+            "n_input_tokens": 308578,
+            "n_cache_tokens": 275712,
+            "n_output_tokens": 10151,
+            "cost_usd": 0.024268639999999998
+          },
+          "cell": "finite-layer-phoresis--after-derivation",
+          "result_path": "runs/finite-layer-phoresis--after-der__DeKeNTq/result.json",
+          "started_at": "2026-11-27T03:17:44.365852Z",
+          "finished_at": "2026-11-27T03:21:38.944595Z",
+          "model_sha256": "70508501645f25e8e31709035c3e4cb1651261fefaf23d4eef657b13f59b8f52",
+          "task_checksum": "4d53b1303bcde55ba1c28aec73afc122a4a5c83c1fe62fcd2865e6484e944d93"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--after-der__DeKeNTq"
+    },
+    "finite-layer-phoresis--after-der__YfB6xgv": {
+      "cell": "finite-layer-phoresis--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--after-der__YfB6xgv",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 217.644679,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.336431,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 46079,
+              "n_cache_tokens": 38016,
+              "n_output_tokens": 3879,
+              "cost_usd": 0.0070277199999999995
+            },
+            {
+              "name": "repair",
+              "seconds": 92.815981,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 106463,
+              "n_cache_tokens": 94848,
+              "n_output_tokens": 4161,
+              "cost_usd": 0.00921316
+            }
+          ],
+          "totals": {
+            "seconds": 208.152412,
+            "n_input_tokens": 152542,
+            "n_cache_tokens": 132864,
+            "n_output_tokens": 8040,
+            "cost_usd": 0.01624088
+          },
+          "cell": "finite-layer-phoresis--after-derivation",
+          "result_path": "runs/finite-layer-phoresis--after-der__YfB6xgv/result.json",
+          "started_at": "2026-11-27T03:04:14.045119Z",
+          "finished_at": "2026-11-27T03:07:51.689798Z",
+          "model_sha256": "5193505e5a818d5f00bd0929951729a349230cdc8abe8ee75ef2b0b5eeb05303",
+          "task_checksum": "4d53b1303bcde55ba1c28aec73afc122a4a5c83c1fe62fcd2865e6484e944d93"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--after-der__YfB6xgv"
+    },
+    "finite-layer-phoresis--after-der__Yxa9QDm": {
+      "cell": "finite-layer-phoresis--after-derivation",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--after-der__Yxa9QDm",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [
+            "AgentTimeoutError"
+          ],
+          "wall_seconds": 202.513089,
+          "steps": [
+            {
+              "name": "derive",
+              "seconds": 115.332858,
+              "exception": "AgentTimeoutError",
+              "harbor_exception": "NonZeroAgentExitCodeError",
+              "closed": true,
+              "handoff": 0,
+              "n_input_tokens": 75867,
+              "n_cache_tokens": 58880,
+              "n_output_tokens": 4262,
+              "cost_usd": 0.009689399999999999
+            },
+            {
+              "name": "repair",
+              "seconds": 77.355687,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": true,
+              "handoff": null,
+              "n_input_tokens": 144691,
+              "n_cache_tokens": 129280,
+              "n_output_tokens": 3377,
+              "cost_usd": 0.009720199999999998
+            }
+          ],
+          "totals": {
+            "seconds": 192.688545,
+            "n_input_tokens": 220558,
+            "n_cache_tokens": 188160,
+            "n_output_tokens": 7639,
+            "cost_usd": 0.0194096
+          },
+          "cell": "finite-layer-phoresis--after-derivation",
+          "result_path": "runs/finite-layer-phoresis--after-der__Yxa9QDm/result.json",
+          "started_at": "2026-11-27T02:53:34.547422Z",
+          "finished_at": "2026-11-27T02:56:57.060511Z",
+          "model_sha256": "cc507beb3367015ac1443bc381525f7c51b77ecdb520331cc41676432dc0d040",
+          "task_checksum": "4d53b1303bcde55ba1c28aec73afc122a4a5c83c1fe62fcd2865e6484e944d93"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--after-der__Yxa9QDm"
+    },
+    "finite-layer-phoresis--benchmark__b4SGAGu": {
+      "cell": "finite-layer-phoresis--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--benchmark__b4SGAGu",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 116.43708,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 108.41971,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 207323,
+              "n_cache_tokens": 190848,
+              "n_output_tokens": 4939,
+              "cost_usd": 0.013038760000000002
+            }
+          ],
+          "totals": {
+            "seconds": 108.41971,
+            "n_input_tokens": 207323,
+            "n_cache_tokens": 190848,
+            "n_output_tokens": 4939,
+            "cost_usd": 0.013038760000000002
+          },
+          "cell": "finite-layer-phoresis--benchmark",
+          "result_path": "runs/finite-layer-phoresis--benchmark__b4SGAGu/result.json",
+          "started_at": "2026-11-27T03:17:17.964638Z",
+          "finished_at": "2026-11-27T03:19:14.401718Z",
+          "model_sha256": "6ade77e7a41ce1092e48eaf81523f9d38b3515bd2693412891906fec2bc570c0",
+          "task_checksum": "88274f3a1c614130e8af358d718bd6ea56773b953df605d9bc05750a7f59bdfe"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--benchmark__b4SGAGu"
+    },
+    "finite-layer-phoresis--benchmark__cPHUAJ7": {
+      "cell": "finite-layer-phoresis--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--benchmark__cPHUAJ7",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 125.802711,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 117.884915,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 228348,
+              "n_cache_tokens": 204416,
+              "n_output_tokens": 5617,
+              "cost_usd": 0.015615120000000001
+            }
+          ],
+          "totals": {
+            "seconds": 117.884915,
+            "n_input_tokens": 228348,
+            "n_cache_tokens": 204416,
+            "n_output_tokens": 5617,
+            "cost_usd": 0.015615120000000001
+          },
+          "cell": "finite-layer-phoresis--benchmark",
+          "result_path": "runs/finite-layer-phoresis--benchmark__cPHUAJ7/result.json",
+          "started_at": "2026-11-27T03:02:40.971821Z",
+          "finished_at": "2026-11-27T03:04:46.774532Z",
+          "model_sha256": "8fff1fae0fb2aca2a0cbf46af0e3a117b451c43dbf15a36f8719c19aefe8a774",
+          "task_checksum": "88274f3a1c614130e8af358d718bd6ea56773b953df605d9bc05750a7f59bdfe"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--benchmark__cPHUAJ7"
+    },
+    "finite-layer-phoresis--benchmark__d5j2uJH": {
+      "cell": "finite-layer-phoresis--benchmark",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--benchmark__d5j2uJH",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 111.870441,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 103.853709,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 161421,
+              "n_cache_tokens": 145024,
+              "n_output_tokens": 4499,
+              "cost_usd": 0.011578680000000001
+            }
+          ],
+          "totals": {
+            "seconds": 103.853709,
+            "n_input_tokens": 161421,
+            "n_cache_tokens": 145024,
+            "n_output_tokens": 4499,
+            "cost_usd": 0.011578680000000001
+          },
+          "cell": "finite-layer-phoresis--benchmark",
+          "result_path": "runs/finite-layer-phoresis--benchmark__d5j2uJH/result.json",
+          "started_at": "2026-11-27T02:51:45.368270Z",
+          "finished_at": "2026-11-27T02:53:37.238711Z",
+          "model_sha256": "4110531bdbb59d08e87bf9113bb3722cb42b207005ccfe9617cd487de4819f7f",
+          "task_checksum": "88274f3a1c614130e8af358d718bd6ea56773b953df605d9bc05750a7f59bdfe"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--benchmark__d5j2uJH"
+    },
+    "finite-layer-phoresis--front__P3D5QH6": {
+      "cell": "finite-layer-phoresis--front",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--front__P3D5QH6",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 122.583484,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 114.68559,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 184854,
+              "n_cache_tokens": 165120,
+              "n_output_tokens": 5210,
+              "cost_usd": 0.013501199999999998
+            }
+          ],
+          "totals": {
+            "seconds": 114.68559,
+            "n_input_tokens": 184854,
+            "n_cache_tokens": 165120,
+            "n_output_tokens": 5210,
+            "cost_usd": 0.013501199999999998
+          },
+          "cell": "finite-layer-phoresis--front",
+          "result_path": "runs/finite-layer-phoresis--front__P3D5QH6/result.json",
+          "started_at": "2026-11-27T03:02:27.382364Z",
+          "finished_at": "2026-11-27T03:04:29.965848Z",
+          "model_sha256": "21320417eeb411df46e2cb83504ed7e1ffeaec0bb3cd10f0f1b1c24b397f927a",
+          "task_checksum": "12123818d217eded727c5794ae449c5cd2f00f19889e2a7f04010aaca7a5a3eb"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--front__P3D5QH6"
+    },
+    "finite-layer-phoresis--front__i6jfNmg": {
+      "cell": "finite-layer-phoresis--front",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--front__i6jfNmg",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 92.945243,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 84.946986,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 116398,
+              "n_cache_tokens": 102784,
+              "n_output_tokens": 3849,
+              "cost_usd": 0.009397279999999997
+            }
+          ],
+          "totals": {
+            "seconds": 84.946986,
+            "n_input_tokens": 116398,
+            "n_cache_tokens": 102784,
+            "n_output_tokens": 3849,
+            "cost_usd": 0.009397279999999997
+          },
+          "cell": "finite-layer-phoresis--front",
+          "result_path": "runs/finite-layer-phoresis--front__i6jfNmg/result.json",
+          "started_at": "2026-11-27T03:16:11.404809Z",
+          "finished_at": "2026-11-27T03:17:44.350052Z",
+          "model_sha256": "8074a71cefb5f533a196a59e5bbbe5f40e04a6b6420a422dfcb2c92a98cb9f5e",
+          "task_checksum": "12123818d217eded727c5794ae449c5cd2f00f19889e2a7f04010aaca7a5a3eb"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--front__i6jfNmg"
+    },
+    "finite-layer-phoresis--front__sp4LsHk": {
+      "cell": "finite-layer-phoresis--front",
+      "attempts": [
+        {
+          "trial": "finite-layer-phoresis--front__sp4LsHk",
+          "status": "fail",
+          "reward": 0.0,
+          "errors": [],
+          "wall_seconds": 96.992311,
+          "steps": [
+            {
+              "name": "baseline",
+              "seconds": 88.587315,
+              "exception": null,
+              "harbor_exception": null,
+              "closed": null,
+              "handoff": null,
+              "n_input_tokens": 141016,
+              "n_cache_tokens": 114560,
+              "n_output_tokens": 4023,
+              "cost_usd": 0.012409999999999997
+            }
+          ],
+          "totals": {
+            "seconds": 88.587315,
+            "n_input_tokens": 141016,
+            "n_cache_tokens": 114560,
+            "n_output_tokens": 4023,
+            "cost_usd": 0.012409999999999997
+          },
+          "cell": "finite-layer-phoresis--front",
+          "result_path": "runs/finite-layer-phoresis--front__sp4LsHk/result.json",
+          "started_at": "2026-11-27T02:50:08.365371Z",
+          "finished_at": "2026-11-27T02:51:45.357682Z",
+          "model_sha256": "9447f4208188d3ddb5669c6f60096db14c579e89bcb2233efcca4873a6aec6cd",
+          "task_checksum": "12123818d217eded727c5794ae449c5cd2f00f19889e2a7f04010aaca7a5a3eb"
+        }
+      ],
+      "selected_trial": "finite-layer-phoresis--front__sp4LsHk"
+    }
+  }
+}

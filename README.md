@@ -12,6 +12,8 @@ reserved for cleanup. Starter code is available throughout. The latter compariso
 also changes session count and the time available for implementation.
 Use `--prepare DIR` to stage a batch or `--summarize DIR` to read its grades.
 The default batch contains 27 trials and writes `summary.json` in its job directory.
+The [November 26 results](results/hint-placement-20261126/README.md) include the
+completed pilot and its derivation-timeout limitation.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

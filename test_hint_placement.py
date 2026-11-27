@@ -1,5 +1,6 @@
 """Offline checks for prompt placement, staged access and result accounting."""
 from contextlib import redirect_stdout
+from hashlib import sha256
 import io
 import json
 from pathlib import Path
@@ -124,6 +125,65 @@ class HintPlacementTest(unittest.TestCase):
             for cell in job["tasks"]:
                 self.assertEqual(Task(Path(cell["path"])).config.agent.network_mode.value, "allowlist")
 
+    def test_all_tasks_prepares_frozen_78_trial_comparison(self):
+        roster = json.loads((ROOT / "results/task-roster.json").read_text())["tasks"]
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "batch"
+            subprocess.run(
+                [sys.executable, str(Path(__file__).with_name("run_hint_placement.py")),
+                 "--all-tasks", "--conditions", "benchmark", "after-derivation",
+                 "--trials", "3", "--prepare", str(directory)],
+                check=True, capture_output=True, text=True,
+            )
+            job = json.loads((directory / "job.json").read_text())
+            plan = json.loads((directory / "plan.json").read_text())
+            self.assertEqual(len(roster), 13)
+            self.assertEqual(plan["tasks"], sorted(roster))
+            self.assertEqual(plan["held_out"], [])
+            self.assertEqual(len(job["tasks"]), 26)
+            self.assertEqual(len(job["tasks"]) * job["n_attempts"], 78)
+            self.assertEqual(job["agents"][0]["model_name"], "gpt-5.6-luna")
+            self.assertEqual(job["agents"][0]["kwargs"]["reasoning_effort"], "high")
+            self.assertNotIn("hydrodynamic-heating", plan["tasks"])
+            self.assertNotIn("thermoelastic-rod", plan["tasks"])
+            for cell in job["tasks"]:
+                staged = Path(cell["path"])
+                name, condition = staged.name.split("--")
+                source = ROOT / "tasks" / name
+                with self.subTest(task=name, condition=condition):
+                    for relative, digest in roster[name]["source_sha256"].items():
+                        self.assertEqual(sha256((source / relative).read_bytes()).hexdigest(), digest)
+                    self.assertEqual(files(staged / "environment"), files(source / "environment"))
+                    if condition == "after-derivation":
+                        task = Task(staged)
+                        self.assertIsNone(task.config.agent.timeout_sec)
+                        self.assertEqual([s.agent.timeout_sec for s in task.config.steps], [None, 600])
+                        self.assertFalse((staged / "tests").exists())
+                        self.assertEqual(set(files(staged / "steps/derive/tests")), {Path("test.sh")})
+                        self.assertEqual(files(staged / "steps/repair/tests"), files(source / "tests"))
+                    else:
+                        self.assertEqual(files(staged / "tests"), files(source / "tests"))
+
+    def test_task_selection_accepts_roster_names_and_rejects_conflicting_flags(self):
+        runner = str(Path(__file__).with_name("run_hint_placement.py"))
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "batch"
+            subprocess.run(
+                [sys.executable, runner, "--tasks", "magnetic-tracer",
+                 "--conditions", "benchmark", "--prepare", str(directory)],
+                check=True, capture_output=True, text=True,
+            )
+            plan = json.loads((directory / "plan.json").read_text())
+            self.assertEqual(plan["tasks"], ["magnetic-tracer"])
+            self.assertEqual(len(plan["held_out"]), 12)
+            invalid = subprocess.run(
+                [sys.executable, runner, "--all-tasks", "--tasks", "magnetic-tracer",
+                 "--prepare", str(Path(temp) / "invalid")],
+                capture_output=True, text=True,
+            )
+            self.assertEqual(invalid.returncode, 2)
+            self.assertFalse((Path(temp) / "invalid").exists())
+
     def test_summary_reads_single_and_two_session_trials(self):
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp) / "batch"
@@ -157,6 +217,9 @@ class HintPlacementTest(unittest.TestCase):
                 self.assertTrue(summarize(directory))
             panel = json.loads((directory / "summary.json").read_text())["panels"]["after-derivation"]
             self.assertEqual((panel["passes"], panel["hidden_passes"], panel["timeouts"]), (0, 1, 1))
+            self.assertEqual(panel["comparison_condition"], "benchmark")
+            self.assertEqual(panel["delta_percentage_points"], -100)
+            self.assertEqual(panel["hidden_delta_percentage_points"], 0)
 
 
 if __name__ == "__main__":

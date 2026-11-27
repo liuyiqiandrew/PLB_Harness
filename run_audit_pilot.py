@@ -47,7 +47,7 @@ def prepare(directory, tasks, conditions, trials, concurrency, prepare_task=prep
               "environment": {"type": "docker"}, "tasks": cells}
     write_json(directory / "job.json", config)
     write_json(directory / "plan.json", {"tasks": tasks, "conditions": conditions, "trials_per_cell": trials,
-                                         "held_out": sorted(set(roster) - set(TASKS)),
+                                         "held_out": sorted(set(roster) - set(tasks)),
                                          "model": "gpt-5.6-luna", "reasoning_effort": "high", "hint": "none"})
 
 
@@ -145,10 +145,19 @@ def summarize(directory, replay_image=None):
                              "incomplete_handoffs": sum(s["handoff"] == 0 for s in audit_steps),
                              "timeouts": statuses.count("timeout"), "missing_artifacts": statuses.count("missing_artifact"),
                              "errors": statuses.count("error"), "pass_rate": passed / len(statuses) if complete else None}
-    base = panels.get("baseline", {}).get("pass_rate")
+        panels[condition]["hidden_pass_rate"] = (
+            panels[condition]["hidden_passes"] / len(statuses) if complete else None
+        )
+    reference = "baseline" if "baseline" in panels else "benchmark"
+    base = panels.get(reference, {}).get("pass_rate")
+    hidden_base = panels.get(reference, {}).get("hidden_pass_rate")
     for condition, panel in panels.items():
-        if condition != "baseline" and base is not None and panel["pass_rate"] is not None:
+        if condition != reference and base is not None and panel["pass_rate"] is not None:
+            panel["comparison_condition"] = reference
             panel["delta_percentage_points"] = round(100 * (panel["pass_rate"] - base), 3)
+            panel["hidden_delta_percentage_points"] = round(
+                100 * (panel["hidden_pass_rate"] - hidden_base), 3
+            )
     write_json(directory / "summary.json", {**plan, "panels": panels, "cells": cells})
     print(json.dumps(panels, indent=2))
     return all(p["pass_rate"] is not None for p in panels.values())

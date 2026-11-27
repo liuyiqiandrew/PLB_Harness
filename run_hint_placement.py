@@ -125,15 +125,20 @@ def prepare_experiment(directory, tasks, conditions, trials, concurrency, image_
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    roster = json.loads((ROOT / "results/task-roster.json").read_text())["tasks"]
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--prepare", type=Path, metavar="DIR")
     mode.add_argument("--summarize", type=Path, metavar="DIR")
-    parser.add_argument("--tasks", choices=TASKS, nargs="+", default=TASKS)
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--tasks", choices=sorted(roster), nargs="+", default=TASKS)
+    selection.add_argument("--all-tasks", action="store_true", help="Use all thirteen frozen roster tasks")
     parser.add_argument("--conditions", choices=CONDITIONS, nargs="+", default=CONDITIONS)
     parser.add_argument("--trials", type=int, default=3)
     parser.add_argument("--concurrency", type=int, default=3)
     parser.add_argument("--image-template", help="Optional existing task image, e.g. science:{task}")
     args = parser.parse_args()
+    if args.all_tasks:
+        args.tasks = sorted(roster)
     if args.summarize:
         return int(not summarize(args.summarize.resolve()))
     if min(args.trials, args.concurrency) < 1:

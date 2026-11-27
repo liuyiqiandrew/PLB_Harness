@@ -20,6 +20,11 @@ with unlimited derivation time.
 The [unlimited-derivation results](results/hint-placement-unlimited-20261127/README.md)
 record 4/9 passes and nine completed derivations.
 
+To compare the original general hint with the two-shot workflow across all
+13 roster tasks, run `python3 run_hint_placement.py --all-tasks --conditions benchmark after-derivation`.
+This runs three attempts per task and condition, for 78 trials. The summary
+includes the difference in pass rates against the benchmark condition.
+
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held
 out. Each development task gets five fresh Luna High attempts per condition. The

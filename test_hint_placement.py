@@ -7,14 +7,16 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 
 from harbor.models.task.task import Task
+from harbor.trial.multi_step import MultiStepTrial
 
 from benchmark import ROOT
 from run_audit_pilot import summarize, write_json
 from run_hint_placement import CONDITIONS, GENERAL_HINT, prepare_experiment, prepare_hint
-from test_physics_audit import files
+from test_physics_audit import files, run_script
 
 
 SOURCE = ROOT / "tasks/finite-ion-cloud"
@@ -47,7 +49,17 @@ class HintPlacementTest(unittest.TestCase):
             prepare_hint(staged, "after-derivation")
             task = Task(staged)
             self.assertEqual([s.name for s in task.config.steps], ["derive", "repair"])
-            self.assertEqual([s.agent.timeout_sec for s in task.config.steps], [120, 480])
+            self.assertIsNone(task.config.agent.timeout_sec)
+            self.assertEqual([s.agent.timeout_sec for s in task.config.steps], [None, 600])
+            self.assertEqual(task.config.steps[0].min_reward, {"audit_artifact": 1})
+            trial = MultiStepTrial.__new__(MultiStepTrial)
+            trial.task = task
+            trial.config = SimpleNamespace(
+                agent=SimpleNamespace(override_timeout_sec=None, max_timeout_sec=None),
+                agent_timeout_multiplier=None, timeout_multiplier=1,
+            )
+            self.assertEqual([trial._step_agent_timeout_sec(s) for s in task.config.steps],
+                             [None, 600])
             self.assertEqual(task.config.multi_step_reward_strategy.value, "final")
             self.assertFalse((staged / "tests").exists())
             self.assertEqual(files(staged / "steps/repair/tests"), files(SOURCE / "tests"))
@@ -61,6 +73,40 @@ class HintPlacementTest(unittest.TestCase):
                              (SOURCE / "instruction.md").read_text().rstrip() + "\n")
             self.assertEqual((staged / "steps/repair/workdir/model.py").read_bytes(),
                              (SOURCE / "environment/model.py").read_bytes())
+
+    def test_derivation_gate_requires_saved_work_and_successful_cleanup(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            staged = root / "staged"
+            shutil.copytree(SOURCE, staged)
+            prepare_hint(staged, "after-derivation")
+            script = staged / "steps/derive/tests/test.sh"
+            app = root / "app"
+            (app / "audit").mkdir(parents=True)
+            logs = root / "logs/agent"
+            logs.mkdir(parents=True)
+            note = app / "audit/derivation.md"
+            for text, status, closed, expected in [
+                ("", "0\n", "reaped\n", 0),
+                ("A saved derivation.", "7\n", "reaped\n", 0),
+                ("A saved derivation.", "0\n", "", 0),
+                ("A saved derivation.", "0\n", "reaped\n", 1),
+            ]:
+                with self.subTest(text=text, status=status, closed=closed):
+                    note.unlink(missing_ok=True)
+                    if text:
+                        note.write_text(text)
+                    (logs / "phase-exit-code.txt").write_text(status)
+                    (logs / "phase-closed.txt").write_text(closed)
+                    run_script(script, root)
+                    rewards = json.loads((root / "logs/verifier/reward.json").read_text())
+                    self.assertEqual(rewards, {"audit_artifact": expected})
+                    failure = MultiStepTrial._min_reward_failure(
+                        rewards, Task(staged).config.steps[0].min_reward
+                    )
+                    self.assertEqual(failure is None, bool(expected))
+                    if not text:
+                        self.assertFalse(note.exists(), "missing derivation was synthesized")
 
     def test_default_cli_prepares_27_luna_high_trials(self):
         with tempfile.TemporaryDirectory() as temp:

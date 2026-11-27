@@ -1,4 +1,4 @@
-"""Run one Linux Codex process and reap its descendants at the phase deadline."""
+"""Run one Linux Codex process and reap its descendants, with an optional deadline."""
 import ctypes
 import os
 from pathlib import Path
@@ -20,12 +20,13 @@ def run(deadline, command):
     logs = Path(os.environ.get("AUDIT_WATCHDOG_LOGS", "/logs/agent"))
     timed_out = False
     try:
-        if time.monotonic() >= deadline:
+        if deadline is not None and time.monotonic() >= deadline:
             timed_out = True
         else:
             process = subprocess.Popen(command)
             try:
-                status = process.wait(timeout=max(0, deadline - time.monotonic()))
+                timeout = None if deadline is None else max(0, deadline - time.monotonic())
+                status = process.wait(timeout=timeout)
             except subprocess.TimeoutExpired:
                 timed_out = True
     finally:
@@ -47,8 +48,10 @@ def run(deadline, command):
         (logs / "phase-cutoff.txt").write_text("deadline\n")
         status = 124
     (logs / "phase-closed.txt").write_text("reaped\n")
+    (logs / "phase-exit-code.txt").write_text(f"{status}\n")
     return status
 
 
 if __name__ == "__main__":
-    sys.exit(run(float(sys.argv[1]), sys.argv[2:]))
+    deadline = None if sys.argv[1] == "none" else float(sys.argv[1])
+    sys.exit(run(deadline, sys.argv[2:]))

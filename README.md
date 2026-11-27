@@ -6,14 +6,17 @@ The hint-placement experiment runs three repeats on each development task with
 GPT-5.6 Luna at high effort. From this directory, run `python3 run_hint_placement.py`.
 It compares the same general hint at the front of the task prompt, appended in
 the benchmark's usual position, and after an unhinted derivation in a fresh session.
-The first two conditions receive 600 seconds. The two-session condition receives
-120 seconds for derivation and 480 for solving, with five seconds per stage
-reserved for cleanup. Starter code is available throughout. The latter comparison
-also changes session count and the time available for implementation.
+The first two conditions receive 600 seconds. The two-session condition gives
+derivation unlimited time, then allows 600 seconds for solving, including five
+seconds reserved for cleanup. Repair starts after the derivation agent exits
+successfully and saves its derivation. Starter code is available throughout.
+This comparison also changes session count and total available time.
 Use `--prepare DIR` to stage a batch or `--summarize DIR` to read its grades.
 The default batch contains 27 trials and writes `summary.json` in its job directory.
 The [November 26 results](results/hint-placement-20261126/README.md) include the
 completed pilot and its derivation-timeout limitation.
+Run `python3 run_hint_placement.py --conditions after-derivation` for nine trials
+with unlimited derivation time.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

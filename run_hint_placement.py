@@ -4,11 +4,12 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
 from benchmark import ROOT, harbor_command
-from physics_audit import CODEX_SHELL, RECOVER_NOTE, RUNTIME
+from physics_audit import CODEX_SHELL, RUNTIME
 from run_audit_pilot import TASKS, prepare, summarize, write_json
 
 
@@ -30,17 +31,24 @@ def prepare_hint(task, condition):
         return
 
     config = task / "task.toml"
-    toml = 'multi_step_reward_strategy = "final"\n' + config.read_text()
+    # Omitted step timeouts inherit the task timeout. Remove that default so
+    # Harbor resolves derivation's timeout to None.
+    content = re.sub(
+        r"(?ms)(^\[agent\]\n)(.*?)(?=^\[|\Z)",
+        lambda match: match[1] + re.sub(r"(?m)^timeout_sec\s*=.*\n", "", match[2]),
+        config.read_text(),
+    )
+    toml = 'multi_step_reward_strategy = "final"\n' + content
     toml += f'\n[environment.env]\nBASH_ENV = "{RUNTIME}/shell.sh"\n'
     toml += (f'\n[[verifier.collect]]\ncommand = "flock {RUNTIME}/lock '
              f'rm -f {RUNTIME}/deadline"\n')
     prompts = (
-        ("derive", 120,
+        ("derive", None,
          "Read /app/task.md, /app/README.md and the calibration data. "
          "You may inspect the starter. Derive the governing equations and assumptions "
          "for the requested predictions. Save your derivation to /app/audit/derivation.md. "
          "Keep the public inputs and starter unchanged. Leave implementation for the next session."),
-        ("repair", 480,
+        ("repair", 600,
          "Read /app/audit/derivation.md from your previous unhinted session. "
          "Use it to solve the task below.\n\n" + hinted),
     )
@@ -48,8 +56,13 @@ def prepare_hint(task, condition):
         step = task / "steps" / name
         workdir = step / "workdir"
         workdir.mkdir(parents=True)
-        (step / "instruction.md").write_text(prompt + f"\nYou have {seconds} seconds for this step.\n")
-        toml += f'\n[[steps]]\nname = "{name}"\n[steps.agent]\ntimeout_sec = {seconds}\n'
+        timing = f"\nYou have {seconds} seconds for this step.\n" if seconds else "\n"
+        (step / "instruction.md").write_text(prompt + timing)
+        toml += f'\n[[steps]]\nname = "{name}"\n'
+        if seconds is None:
+            toml += 'min_reward = { audit_artifact = 1 }\n'
+        else:
+            toml += f"[steps.agent]\ntimeout_sec = {seconds}\n"
         setup = "#!/bin/bash\nset -eu\n"
         if name == "derive":
             (workdir / "task.md").write_text(instruction + "\n")
@@ -62,16 +75,19 @@ def prepare_hint(task, condition):
             tests.mkdir()
             (tests / "test.sh").write_text(
                 "#!/bin/bash\nset -eu\nmkdir -p /logs/verifier\n"
-                "reward=1\nif [ ! -s /app/audit/derivation.md ]; then\n"
-                "    reward=0\n    python - /app/audit/derivation.md <<'NOTE'\n"
-                + RECOVER_NOTE + "NOTE\nfi\n"
+                "reward=0\nif [ -s /app/audit/derivation.md ] "
+                '&& [ "$(cat /logs/agent/phase-closed.txt)" = reaped ] '
+                '&& [ "$(cat /logs/agent/phase-exit-code.txt)" = 0 ]; then\n'
+                "    reward=1\nfi\n"
                 + 'printf \'{"audit_artifact": %s}\\n\' "$reward" > /logs/verifier/reward.json\n'
             )
         else:
             (task / "tests").rename(step / "tests")
             shutil.copyfile(task / "environment/model.py", workdir / "model.py")
-        setup += (f"python -c 'import time; print(time.monotonic() + {seconds - 5})'"
-                  f" > {RUNTIME}/deadline\nrm /app/setup.sh\n")
+        deadline = "printf 'none\\n'" if seconds is None else (
+            f"python -c 'import time; print(time.monotonic() + {seconds - 5})'"
+        )
+        setup += f"{deadline} > {RUNTIME}/deadline\nrm /app/setup.sh\n"
         (workdir / "setup.sh").write_text(setup)
     config.write_text(toml)
 
@@ -93,7 +109,8 @@ def prepare_experiment(directory, tasks, conditions, trials, concurrency, image_
         hint=GENERAL_HINT,
         hint_source="results/hint-comparison-20261014/plan.json",
         instruction_wrapper="\n\nAdditional guidance:\n",
-        stage_seconds={"front": [600], "benchmark": [600], "after-derivation": [120, 480]},
+        stage_seconds={"front": [600], "benchmark": [600], "after-derivation": [None, 600]},
+        derivation_completion="Successful agent exit and a nonempty saved derivation are required.",
         starter_access="available throughout",
         codex_version="0.154.0",
         harbor_version="0.21.0",

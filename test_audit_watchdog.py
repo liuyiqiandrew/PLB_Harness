@@ -12,6 +12,7 @@ HERE = Path(__file__).resolve()
 WATCHDOG = HERE.with_name("audit_watchdog.py")
 CUTOFF = Path("/logs/agent/phase-cutoff.txt")
 CLOSED = CUTOFF.with_name("phase-closed.txt")
+EXIT_CODE = CUTOFF.with_name("phase-exit-code.txt")
 
 
 def fake_cli(mode, work):
@@ -33,7 +34,7 @@ def fake_cli(mode, work):
         time.sleep(.01)
     if mode == "timeout":
         time.sleep(5)
-    return 0
+    return 7 if mode == "failure" else 0
 
 
 @unittest.skipUnless(sys.platform == "linux" and Path("/.dockerenv").is_file(),
@@ -44,6 +45,7 @@ class AuditWatchdogTest(unittest.TestCase):
         self.assertFalse(CUTOFF.exists(), "use a fresh test container")
         self.addCleanup(CUTOFF.unlink, missing_ok=True)
         self.addCleanup(CLOSED.unlink, missing_ok=True)
+        self.addCleanup(EXIT_CODE.unlink, missing_ok=True)
 
     def test_unguarded_writer_runs_after_cli_exits(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -72,6 +74,7 @@ class AuditWatchdogTest(unittest.TestCase):
                         pid = (work / "writer.pid").read_text()
                         self.assertFalse(Path(f"/proc/{pid}").exists(), "detached writer survived")
                         self.assertTrue(CLOSED.exists(), "missing cleanup acknowledgement")
+                        self.assertEqual(EXIT_CODE.read_text(), "124\n" if mode == "timeout" else "0\n")
                         CLOSED.unlink()
                         (work / "verifier-uploaded").touch()
                         time.sleep(.1)
@@ -79,6 +82,25 @@ class AuditWatchdogTest(unittest.TestCase):
                         self.assertIsNone(sibling.poll(), "unrelated process was stopped")
             finally:
                 sibling.terminate()
+
+    def test_no_deadline_reaps_children_and_records_exit_status(self):
+        for mode, expected in (("normal", 0), ("failure", 7)):
+            with self.subTest(mode=mode), tempfile.TemporaryDirectory() as tmp:
+                work = Path(tmp)
+                result = subprocess.run(
+                    [sys.executable, str(WATCHDOG), "none", sys.executable, str(HERE),
+                     "--fake-cli", mode, str(work)],
+                    timeout=8,
+                )
+                self.assertEqual(result.returncode, expected)
+                self.assertEqual(EXIT_CODE.read_text(), f"{expected}\n")
+                self.assertEqual(CLOSED.read_text(), "reaped\n")
+                self.assertFalse(CUTOFF.exists())
+                pid = (work / "writer.pid").read_text()
+                self.assertFalse(Path(f"/proc/{pid}").exists(), "detached writer survived")
+                (work / "verifier-uploaded").touch()
+                time.sleep(.1)
+                self.assertFalse((work / "late-write").exists())
 
 
 if __name__ == "__main__":

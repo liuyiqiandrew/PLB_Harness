@@ -20,7 +20,7 @@ def write_json(path, value):
     path.write_text(json.dumps(value, indent=2) + "\n")
 
 
-def prepare(directory, tasks, conditions, trials, concurrency):
+def prepare(directory, tasks, conditions, trials, concurrency, prepare_task=prepare_audit):
     roster = json.loads((ROOT / "results/task-roster.json").read_text())["tasks"]
     directory.mkdir(parents=True, exist_ok=True)
     if any(directory.iterdir()):
@@ -36,7 +36,7 @@ def prepare(directory, tasks, conditions, trials, concurrency):
             shutil.copytree(source, cell, ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", ".git"))
             restrict_network(cell)
             if condition != "baseline":
-                prepare_audit(cell, condition)
+                prepare_task(cell, condition)
             cells.append({"path": str(cell)})
     auth = os.environ.get("CODEX_AUTH_JSON_PATH", str(Path.home() / ".codex/auth.json"))
     config = {"job_name": "runs", "jobs_dir": str(directory), "n_attempts": trials,
@@ -60,7 +60,7 @@ def elapsed(timing):
 
 def read_trial(path, condition):
     result = json.loads(path.read_text())
-    phases = (result.get("step_results") or []) if condition != "baseline" else [result]
+    phases = result.get("step_results") or [result]
     task = Path(result.get("config", {}).get("task", {}).get("path") or ".")
     guarded = (task / "steps/derive/workdir/.audit-runtime/audit_watchdog.py").is_file()
     errors = set()

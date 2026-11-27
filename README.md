@@ -2,6 +2,17 @@
 
 The [pilot handoff](handoff/README.md) explains how to patch PhysLiteBench and run the harness.
 
+The hint-placement experiment runs three repeats on each development task with
+GPT-5.6 Luna at high effort. From this directory, run `python3 run_hint_placement.py`.
+It compares the same general hint at the front of the task prompt, appended in
+the benchmark's usual position, and after an unhinted derivation in a fresh session.
+The first two conditions receive 600 seconds. The two-session condition receives
+120 seconds for derivation and 480 for solving, with five seconds per stage
+reserved for cleanup. Starter code is available throughout. The latter comparison
+also changes session count and the time available for implementation.
+Use `--prepare DIR` to stage a batch or `--summarize DIR` to read its grades.
+The default batch contains 27 trials and writes `summary.json` in its job directory.
+
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held
 out. Each development task gets five fresh Luna High attempts per condition. The

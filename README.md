@@ -28,6 +28,21 @@ The [full-roster results](results/hint-placement-all-20261127/README.md) record
 7/39 two-shot passes versus 4/39 with the original hint, at 2.87 times the
 median agent time.
 
+To give each saved two-shot implementation one additional review by a fresh
+Luna High agent, run:
+
+```bash
+python3 run_fresh_review.py --source ../PhysLiteBench/jobs/hint-placement-all-20261127
+```
+
+This continues all 39 saved implementations in new containers and sessions.
+Each agent receives only the previous `model.py`, pristine public task files,
+the original task and the general hint. Derivation notes, chat history and
+earlier grades are omitted. Review allows 600 seconds, including five seconds
+for cleanup. The summary pairs each new grade with its original two-shot
+grade and counts hidden-grade fixes and regressions. Use `--prepare DIR` to
+stage the run or `--summarize DIR` to read its results.
+
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held
 out. Each development task gets five fresh Luna High attempts per condition. The

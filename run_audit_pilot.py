@@ -62,7 +62,7 @@ def read_trial(path, condition):
     result = json.loads(path.read_text())
     phases = result.get("step_results") or [result]
     task = Path(result.get("config", {}).get("task", {}).get("path") or ".")
-    guarded = (task / "steps/derive/workdir/.audit-runtime/audit_watchdog.py").is_file()
+    guarded = any((task / "steps").glob("*/workdir/.audit-runtime/audit_watchdog.py"))
     errors = set()
     if result.get("exception_info"):
         errors.add(result["exception_info"]["exception_type"])

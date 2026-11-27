@@ -1,0 +1,200 @@
+"""Offline checks for independent review of completed two-shot checkpoints."""
+from contextlib import redirect_stdout
+from hashlib import sha256
+import io
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from harbor.models.task.task import Task
+
+from benchmark import ROOT
+from run_audit_pilot import read_trial, write_json
+from run_fresh_review import prepare_review, summarize_review
+from run_hint_placement import GENERAL_HINT
+from test_physics_audit import files
+
+
+SOURCE_BATCH = ROOT / "jobs/hint-placement-all-20261127"
+
+
+class FreshReviewTest(unittest.TestCase):
+    @unittest.skipUnless(SOURCE_BATCH.is_dir(), "requires the completed two-shot batch")
+    def test_every_checkpoint_starts_once_without_prior_context(self):
+        source_plan = json.loads((SOURCE_BATCH / "plan.json").read_text())
+        source_results = {}
+        for path in (SOURCE_BATCH / "runs").glob("*/result.json"):
+            result = json.loads(path.read_text())
+            task, condition = Path(result["config"]["task"]["path"]).name.split("--")
+            if condition == "after-derivation":
+                source_results[path.parent.name] = (task, path)
+        self.assertEqual(len(source_results), 39)
+
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "batch"
+            prepare_review(directory, SOURCE_BATCH, concurrency=6)
+            job = json.loads((directory / "job.json").read_text())
+            plan = json.loads((directory / "plan.json").read_text())
+            self.assertEqual(job["n_attempts"], 1)
+            self.assertEqual(job["n_concurrent_trials"], 6)
+            self.assertEqual(len(job["tasks"]), 39)
+            self.assertEqual(plan["tasks"], source_plan["tasks"])
+            self.assertEqual(plan["conditions"], ["fresh-review-1", "fresh-review-2", "fresh-review-3"])
+            self.assertEqual(plan["source_plan_sha256"], sha256((SOURCE_BATCH / "plan.json").read_bytes()).hexdigest())
+            agent = job["agents"][0]
+            self.assertEqual(agent["model_name"], "gpt-5.6-luna")
+            self.assertEqual(agent["kwargs"], {
+                "version": "0.154.0", "reasoning_effort": "high", "web_search": "disabled",
+            })
+            checkpoints = plan["checkpoints"]
+            self.assertEqual(set(checkpoints), {Path(cell["path"]).name for cell in job["tasks"]})
+            self.assertEqual({row["source_trial"] for row in checkpoints.values()}, set(source_results))
+            self.assertEqual(sum(row["before"]["reward"] == 1 for row in checkpoints.values()), 7)
+
+            for cell in job["tasks"]:
+                staged = Path(cell["path"])
+                checkpoint = checkpoints[staged.name]
+                name, source_result = source_results[checkpoint["source_trial"]]
+                source = ROOT / "tasks" / name
+                model = source_result.parent / "steps/repair/artifacts/app/model.py"
+                with self.subTest(cell=staged.name):
+                    self.assertEqual(checkpoint["task"], name)
+                    self.assertEqual(SOURCE_BATCH / checkpoint["source_result"], source_result)
+                    self.assertEqual(checkpoint["model_sha256"], sha256(model.read_bytes()).hexdigest())
+                    self.assertEqual(checkpoint["before"], read_trial(source_result, "after-derivation"))
+                    task = Task(staged)
+                    self.assertEqual([step.name for step in task.config.steps], ["repair"])
+                    self.assertEqual(task.config.steps[0].agent.timeout_sec, 600)
+                    self.assertEqual(task.config.multi_step_reward_strategy.value, "final")
+                    self.assertEqual(task.config.environment.docker_image, source_plan["images"][name])
+                    self.assertEqual(task.config.agent.network_mode.value, "allowlist")
+                    self.assertEqual(files(staged / "environment"), files(source / "environment"))
+                    self.assertFalse((staged / "tests").exists())
+                    self.assertEqual(files(staged / "steps/repair/tests"), files(source / "tests"))
+                    workdir = staged / "steps/repair/workdir"
+                    self.assertEqual(set(files(workdir)), {
+                        Path("model.py"), Path("setup.sh"),
+                        Path(".audit-runtime/shell.sh"), Path(".audit-runtime/audit_watchdog.py"),
+                    })
+                    self.assertEqual((workdir / "model.py").read_bytes(), model.read_bytes())
+                    self.assertIn("time.monotonic() + 595", (workdir / "setup.sh").read_text())
+                    prompt = task.step_instruction("repair")
+                    self.assertIn((source / "instruction.md").read_text().rstrip(), prompt)
+                    self.assertEqual(prompt.count(GENERAL_HINT), 1)
+                    self.assertNotIn("derivation.md", prompt)
+                    self.assertNotIn(checkpoint["source_trial"], prompt)
+                    self.assertNotIn("/logs/", prompt)
+
+            staged_files = {str(p.relative_to(directory)): sha256(p.read_bytes()).hexdigest()
+                            for p in (directory / "tasks").rglob("*") if p.is_file()}
+            self.assertEqual(plan["staged_sha256"], staged_files)
+
+    def test_single_review_stage_requires_cleanup_and_counts_cutoff(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            staged = root / "task"
+            guard = staged / "steps/repair/workdir/.audit-runtime/audit_watchdog.py"
+            guard.parent.mkdir(parents=True)
+            guard.touch()
+            trial = root / "trial"
+            logs = trial / "steps/repair/agent"
+            logs.mkdir(parents=True)
+            (logs / "phase-closed.txt").write_text("reaped\n")
+            (logs / "phase-exit-code.txt").write_text("0\n")
+            timing = {"started_at": "2026-11-27T12:00:00Z", "finished_at": "2026-11-27T12:00:01Z"}
+            result_path = trial / "result.json"
+            write_json(result_path, {
+                **timing, "config": {"task": {"path": str(staged)}},
+                "verifier_result": {"rewards": {"reward": 1}},
+                "step_results": [{"step_name": "repair", "agent_execution": timing,
+                                  "verifier_result": {"rewards": {"reward": 1}}}],
+            })
+            clean = read_trial(result_path, "fresh-review-1")
+            self.assertEqual(clean["status"], "pass")
+            self.assertTrue(clean["steps"][0]["closed"])
+
+            (logs / "phase-cutoff.txt").write_text("deadline\n")
+            cutoff = read_trial(result_path, "fresh-review-1")
+            self.assertEqual((cutoff["status"], cutoff["reward"]), ("timeout", 1))
+            self.assertEqual(cutoff["errors"], ["AgentTimeoutError"])
+
+            (logs / "phase-closed.txt").unlink()
+            missing = read_trial(result_path, "fresh-review-1")
+            self.assertEqual(missing["status"], "error")
+            self.assertIn("MissingPhaseCleanup", missing["errors"])
+
+    def test_summary_keeps_pairs_and_distinguishes_timeout_from_hidden_pass(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            plan = {"tasks": ["example"], "source_batch": "previous-batch", "checkpoints": {},
+                    "staged_sha256": {}, "model": "gpt-5.6-luna", "codex_version": "0.154.0",
+                    "harbor_version": "0.21.0", "original_hint": []}
+            timing = {"started_at": "2026-11-27T12:00:00Z", "finished_at": "2026-11-27T12:00:01Z"}
+            results = []
+            for index, (before_grade, after_grade) in enumerate(((0, 1), (1, 0)), 1):
+                cell = f"example--fresh-review-{index}"
+                staged = directory / "tasks" / cell
+                guard = staged / "steps/repair/workdir/.audit-runtime/audit_watchdog.py"
+                guard.parent.mkdir(parents=True)
+                guard.touch()
+                plan["staged_sha256"][str(guard.relative_to(directory))] = sha256(b"").hexdigest()
+                model_hash = sha256(b"checkpoint\n").hexdigest()
+                before = {"status": "pass" if before_grade else "fail", "reward": before_grade,
+                          "totals": {"seconds": 10 * index}}
+                plan["checkpoints"][cell] = {
+                    "task": "example", "source_trial": f"old-{index}", "before": before,
+                    "model_sha256": model_hash, "input_sha256": {"model.py": model_hash},
+                }
+                plan["original_hint"].append(before)
+                trial = directory / "runs" / cell
+                step = trial / "steps/repair"
+                for part in ("agent", "verifier", "artifacts/app"):
+                    (step / part).mkdir(parents=True)
+                write_json(step / "agent/start-files.json", {"model.py": model_hash})
+                (step / "agent/phase-closed.txt").write_text("reaped\n")
+                (step / "agent/phase-exit-code.txt").write_text("0\n")
+                (step / "artifacts/app/model.py").write_text("reviewed implementation\n")
+                (step / "verifier/reward.txt").write_text(f"{after_grade}\n")
+                result = trial / "result.json"
+                write_json(result, {
+                    **timing, "config": {"task": {"path": str(staged)}, "agent": {
+                        "model_name": plan["model"], "kwargs": {"version": plan["codex_version"],
+                        "reasoning_effort": "high", "web_search": "disabled"}}},
+                    "agent_info": {"version": plan["codex_version"], "model_info": {"name": plan["model"]}},
+                    "verifier_result": {"rewards": {"reward": after_grade}},
+                    "step_results": [{"step_name": "repair", "agent_execution": timing,
+                                      "verifier_result": {"rewards": {"reward": after_grade}}}],
+                })
+                results.append(result)
+            write_json(directory / "plan.json", plan)
+
+            with redirect_stdout(io.StringIO()):
+                self.assertTrue(summarize_review(directory))
+            comparison = json.loads((directory / "summary.json").read_text())["overall"]
+            self.assertEqual((comparison["fixed"], comparison["regressed"]), (1, 1))
+            self.assertEqual((comparison["kept_pass"], comparison["kept_fail"]), (0, 0))
+            self.assertEqual(comparison["hidden_delta_percentage_points"], 0)
+            self.assertEqual(comparison["on_time_delta_percentage_points"], 0)
+            self.assertEqual(comparison["combined_agent_seconds_median"], 16)
+
+            (results[0].parent / "steps/repair/agent/phase-cutoff.txt").write_text("deadline\n")
+            with redirect_stdout(io.StringIO()):
+                self.assertTrue(summarize_review(directory))
+            comparison = json.loads((directory / "summary.json").read_text())["overall"]
+            self.assertEqual(comparison["hidden_delta_percentage_points"], 0)
+            self.assertEqual(comparison["on_time_delta_percentage_points"], -50)
+
+            results[1].unlink()
+            with redirect_stdout(io.StringIO()):
+                self.assertFalse(summarize_review(directory))
+            comparison = json.loads((directory / "summary.json").read_text())["overall"]
+            self.assertEqual(comparison["before"]["hidden_pass_rate"], 0.5)
+            self.assertEqual(comparison["after"]["planned"], 2)
+            self.assertEqual(comparison["after"]["recorded"], 1)
+            self.assertIsNone(comparison["after"]["hidden_pass_rate"])
+            self.assertIsNone(comparison["hidden_delta_percentage_points"])
+
+
+if __name__ == "__main__":
+    unittest.main()

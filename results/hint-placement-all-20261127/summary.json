@@ -1,0 +1,3347 @@
+{
+  "tasks": [
+    "entropy-anomaly",
+    "finite-ion-cloud",
+    "finite-layer-phoresis",
+    "hard-rod-current",
+    "hierarchical-glass-overlaps",
+    "insulating-mhd-duct",
+    "magnetic-tracer",
+    "reaction-diffusion",
+    "ring-current-fluctuations",
+    "rotating-reservoir",
+    "single-file-memory",
+    "superconducting-heat",
+    "swirling-heat-tails"
+  ],
+  "conditions": [
+    "benchmark",
+    "after-derivation"
+  ],
+  "trials_per_cell": 3,
+  "held_out": [],
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "high",
+  "hint": "Check your implementation carefully and test its correctness before finishing.",
+  "hint_source": "results/hint-comparison-20261014/plan.json",
+  "instruction_wrapper": "\n\nAdditional guidance:\n",
+  "stage_seconds": {
+    "front": [
+      600
+    ],
+    "benchmark": [
+      600
+    ],
+    "after-derivation": [
+      null,
+      600
+    ]
+  },
+  "derivation_completion": "Successful agent exit and a nonempty saved derivation are required.",
+  "starter_access": "available throughout",
+  "codex_version": "0.154.0",
+  "harbor_version": "0.21.0",
+  "images": {
+    "finite-ion-cloud": "physlitebench-hints-20261127:finite-ion-cloud",
+    "hierarchical-glass-overlaps": "physlitebench-hints-20261127:hierarchical-glass-overlaps",
+    "entropy-anomaly": "physlitebench-hints-20261127:entropy-anomaly",
+    "magnetic-tracer": "physlitebench-hints-20261127:magnetic-tracer",
+    "finite-layer-phoresis": "physlitebench-hints-20261127:finite-layer-phoresis",
+    "swirling-heat-tails": "physlitebench-hints-20261127:swirling-heat-tails",
+    "insulating-mhd-duct": "physlitebench-hints-20261127:insulating-mhd-duct",
+    "reaction-diffusion": "physlitebench-hints-20261127:reaction-diffusion",
+    "rotating-reservoir": "physlitebench-hints-20261127:rotating-reservoir",
+    "single-file-memory": "physlitebench-hints-20261127:single-file-memory",
+    "superconducting-heat": "physlitebench-hints-20261127:superconducting-heat",
+    "ring-current-fluctuations": "physlitebench-hints-20261127:ring-current-fluctuations",
+    "hard-rod-current": "physlitebench-hints-20261127:hard-rod-current"
+  },
+  "staged_sha256": {
+    "tasks/entropy-anomaly--after-derivation/AUTHOR.md": "c3abc654df253e471e56f45e687dbaf86e471b23960751e5fa4a042b879fef36",
+    "tasks/entropy-anomaly--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/entropy-anomaly--after-derivation/environment/README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+    "tasks/entropy-anomaly--after-derivation/environment/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+    "tasks/entropy-anomaly--after-derivation/environment/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+    "tasks/entropy-anomaly--after-derivation/environment/test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+    "tasks/entropy-anomaly--after-derivation/hint.md": "589008fc438ae73030ac0548532d248586018c9ba174dafddc565ac678ff5688",
+    "tasks/entropy-anomaly--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/entropy-anomaly--after-derivation/solution/model.py": "f7a1fa49183e6dbc5d438f17b3ae2948e3ea5a28ce377707aec90cbfff556692",
+    "tasks/entropy-anomaly--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/entropy-anomaly--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/data/hidden_truth.json": "6a388c7c232db6a862f939f71a0a3ec4da1b60d89d1cfe6ccc1f1aa07910c0f4",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/metadata.json": "873c04795580c6cc154c357ed3dccba2c179fac8c9053e4b1490415b9884fb89",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/reference.py": "cf7ddf5ada15279fd7fcb651cc35a2a45827fc73a582c123d49065a9b041a9b3",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/tests/test_hidden.py": "dd3e4bdd7a6adb0747022f3572db26eeb6ecb576dd983dd61a60d26a1a4532fd",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/workdir/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+    "tasks/entropy-anomaly--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/entropy-anomaly--after-derivation/task.toml": "6c786fe1f305be3b150f662af1aecfd60f0e7915fb666541556b4dec3dcb695d",
+    "tasks/entropy-anomaly--benchmark/AUTHOR.md": "c3abc654df253e471e56f45e687dbaf86e471b23960751e5fa4a042b879fef36",
+    "tasks/entropy-anomaly--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/entropy-anomaly--benchmark/environment/README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+    "tasks/entropy-anomaly--benchmark/environment/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+    "tasks/entropy-anomaly--benchmark/environment/model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+    "tasks/entropy-anomaly--benchmark/environment/test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+    "tasks/entropy-anomaly--benchmark/hint.md": "589008fc438ae73030ac0548532d248586018c9ba174dafddc565ac678ff5688",
+    "tasks/entropy-anomaly--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/entropy-anomaly--benchmark/solution/model.py": "f7a1fa49183e6dbc5d438f17b3ae2948e3ea5a28ce377707aec90cbfff556692",
+    "tasks/entropy-anomaly--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/entropy-anomaly--benchmark/task.toml": "e6ec679e918dc1957cffd0b8c939be56945bae2bb9ce1d6718dabcff4797426f",
+    "tasks/entropy-anomaly--benchmark/tests/data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+    "tasks/entropy-anomaly--benchmark/tests/data/hidden_truth.json": "6a388c7c232db6a862f939f71a0a3ec4da1b60d89d1cfe6ccc1f1aa07910c0f4",
+    "tasks/entropy-anomaly--benchmark/tests/metadata.json": "873c04795580c6cc154c357ed3dccba2c179fac8c9053e4b1490415b9884fb89",
+    "tasks/entropy-anomaly--benchmark/tests/reference.py": "cf7ddf5ada15279fd7fcb651cc35a2a45827fc73a582c123d49065a9b041a9b3",
+    "tasks/entropy-anomaly--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/entropy-anomaly--benchmark/tests/test_hidden.py": "dd3e4bdd7a6adb0747022f3572db26eeb6ecb576dd983dd61a60d26a1a4532fd",
+    "tasks/finite-ion-cloud--after-derivation/AUTHOR.md": "c7f633f12e2218bc72ae33088a3c3204bf27d6b7a2435c6d31ae6d818ecfbf50",
+    "tasks/finite-ion-cloud--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/finite-ion-cloud--after-derivation/environment/README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+    "tasks/finite-ion-cloud--after-derivation/environment/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+    "tasks/finite-ion-cloud--after-derivation/environment/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+    "tasks/finite-ion-cloud--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/finite-ion-cloud--after-derivation/hint.md": "7ed1473866c5b1f4b9d6fda075ad19b5903fefd13229ecb02a40214bd859cbaa",
+    "tasks/finite-ion-cloud--after-derivation/instruction.md": "d45ee4a47bc9a6eac698f1025bbad6e995b7d73b56e5e3bbf7055599642aa94d",
+    "tasks/finite-ion-cloud--after-derivation/solution/model.py": "671eb6a8ec11c8831ab1b14dc29994843932bfcc32dcc21a5ce48921bcb906e3",
+    "tasks/finite-ion-cloud--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/finite-ion-cloud--after-derivation/steps/derive/workdir/task.md": "d45ee4a47bc9a6eac698f1025bbad6e995b7d73b56e5e3bbf7055599642aa94d",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/instruction.md": "f5c63085094e23238f427ad90277ffbe1d1ac6d051050b894698b1443f821daa",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/data/hidden_truth.json": "287783c6a487c5bb0e02c7596fc25992f5f7be29bd9cacf4c6e28d8cf53281a4",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/metadata.json": "5add34437cfa5d8a8d97fd166dab00229aaaf77b7d80ff9345c0abf2a86b7494",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/reference.py": "6f0e2515a4cd118533f6b224307f98019282f591bae0811991f6b7ac0f074d55",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/tests/test_hidden.py": "663c0feb7fe5898f6ffbcdc6ffe12b85b795fc72b728ca970c7f9fd1a03b949d",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/workdir/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+    "tasks/finite-ion-cloud--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/finite-ion-cloud--after-derivation/task.toml": "812af0fab3bf57daeb1fef1a9611e3032215627a0ca08a1bc4c69c537f1cee6c",
+    "tasks/finite-ion-cloud--benchmark/AUTHOR.md": "c7f633f12e2218bc72ae33088a3c3204bf27d6b7a2435c6d31ae6d818ecfbf50",
+    "tasks/finite-ion-cloud--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/finite-ion-cloud--benchmark/environment/README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+    "tasks/finite-ion-cloud--benchmark/environment/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+    "tasks/finite-ion-cloud--benchmark/environment/model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+    "tasks/finite-ion-cloud--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/finite-ion-cloud--benchmark/hint.md": "7ed1473866c5b1f4b9d6fda075ad19b5903fefd13229ecb02a40214bd859cbaa",
+    "tasks/finite-ion-cloud--benchmark/instruction.md": "97e3a41b34fc69f7a1c5f16f36d4978f4c19f77fc9a84b7215b402b8be9efe2c",
+    "tasks/finite-ion-cloud--benchmark/solution/model.py": "671eb6a8ec11c8831ab1b14dc29994843932bfcc32dcc21a5ce48921bcb906e3",
+    "tasks/finite-ion-cloud--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/finite-ion-cloud--benchmark/task.toml": "4a6d986688f77fc555b47f1944221387a1a44fcc993c30f05fb3eb5408ae70c7",
+    "tasks/finite-ion-cloud--benchmark/tests/data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+    "tasks/finite-ion-cloud--benchmark/tests/data/hidden_truth.json": "287783c6a487c5bb0e02c7596fc25992f5f7be29bd9cacf4c6e28d8cf53281a4",
+    "tasks/finite-ion-cloud--benchmark/tests/metadata.json": "5add34437cfa5d8a8d97fd166dab00229aaaf77b7d80ff9345c0abf2a86b7494",
+    "tasks/finite-ion-cloud--benchmark/tests/reference.py": "6f0e2515a4cd118533f6b224307f98019282f591bae0811991f6b7ac0f074d55",
+    "tasks/finite-ion-cloud--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/finite-ion-cloud--benchmark/tests/test_hidden.py": "663c0feb7fe5898f6ffbcdc6ffe12b85b795fc72b728ca970c7f9fd1a03b949d",
+    "tasks/finite-layer-phoresis--after-derivation/AUTHOR.md": "26d303705fc96941253f7c48877bbbae76c6dc6a9aadf98bd7fcf5ecf7feeb8e",
+    "tasks/finite-layer-phoresis--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/finite-layer-phoresis--after-derivation/environment/README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+    "tasks/finite-layer-phoresis--after-derivation/environment/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+    "tasks/finite-layer-phoresis--after-derivation/environment/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+    "tasks/finite-layer-phoresis--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/finite-layer-phoresis--after-derivation/hint.md": "4dbc2f19aba4b96d48b91b11d825a8520aee43ee1ae1c0127161cb86f79a0093",
+    "tasks/finite-layer-phoresis--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/finite-layer-phoresis--after-derivation/solution/model.py": "6f55de352278137e3006cbb078bb272fc3b5529440654dda457c54673fc23657",
+    "tasks/finite-layer-phoresis--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/finite-layer-phoresis--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/metadata.json": "3710f4cb0d0622ce9cce64ffbccfc8fe43f85ccc5372c385ce339888adb6ad27",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/reference.py": "ec289493e30df808099c55633471cadbd58de56baaeb7af4b879ae112a60aa73",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/tests/test_hidden.py": "606ac0417bfed59e53f226530c438b97f5f2c498bb846725a847cc2ca6f5eb3a",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/workdir/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+    "tasks/finite-layer-phoresis--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/finite-layer-phoresis--after-derivation/task.toml": "8e9870d74322afd5063fac0cd05bcbb727885dcb2c6122eb0b0ecd59b13f29c8",
+    "tasks/finite-layer-phoresis--benchmark/AUTHOR.md": "26d303705fc96941253f7c48877bbbae76c6dc6a9aadf98bd7fcf5ecf7feeb8e",
+    "tasks/finite-layer-phoresis--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/finite-layer-phoresis--benchmark/environment/README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+    "tasks/finite-layer-phoresis--benchmark/environment/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+    "tasks/finite-layer-phoresis--benchmark/environment/model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+    "tasks/finite-layer-phoresis--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/finite-layer-phoresis--benchmark/hint.md": "4dbc2f19aba4b96d48b91b11d825a8520aee43ee1ae1c0127161cb86f79a0093",
+    "tasks/finite-layer-phoresis--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/finite-layer-phoresis--benchmark/solution/model.py": "6f55de352278137e3006cbb078bb272fc3b5529440654dda457c54673fc23657",
+    "tasks/finite-layer-phoresis--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/finite-layer-phoresis--benchmark/task.toml": "240ace64414761fbe300fc75474829ba28056c0d88345532602ea9190c546308",
+    "tasks/finite-layer-phoresis--benchmark/tests/data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+    "tasks/finite-layer-phoresis--benchmark/tests/metadata.json": "3710f4cb0d0622ce9cce64ffbccfc8fe43f85ccc5372c385ce339888adb6ad27",
+    "tasks/finite-layer-phoresis--benchmark/tests/reference.py": "ec289493e30df808099c55633471cadbd58de56baaeb7af4b879ae112a60aa73",
+    "tasks/finite-layer-phoresis--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/finite-layer-phoresis--benchmark/tests/test_hidden.py": "606ac0417bfed59e53f226530c438b97f5f2c498bb846725a847cc2ca6f5eb3a",
+    "tasks/hard-rod-current--after-derivation/AUTHOR.md": "320cde22bc362e5399a5eb200ef171886d67f3da819218f73216615e281d4550",
+    "tasks/hard-rod-current--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/hard-rod-current--after-derivation/environment/README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+    "tasks/hard-rod-current--after-derivation/environment/data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+    "tasks/hard-rod-current--after-derivation/environment/model.py": "6e30faf4748ba885e1cc2a978d36d37064b40e7cc4f71e65b2aedaadf084e4b4",
+    "tasks/hard-rod-current--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/hard-rod-current--after-derivation/instruction.md": "23107674ba10df1627ec8f35865c78bef2eab82477351ab18d507ab9327cbe40",
+    "tasks/hard-rod-current--after-derivation/solution/model.py": "f1d4c0f0a53303bd69dfd372b6807974d1d1210bd6bd87229f4ff7b3cabe461d",
+    "tasks/hard-rod-current--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/hard-rod-current--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/hard-rod-current--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/hard-rod-current--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/hard-rod-current--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/hard-rod-current--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/hard-rod-current--after-derivation/steps/derive/workdir/task.md": "23107674ba10df1627ec8f35865c78bef2eab82477351ab18d507ab9327cbe40",
+    "tasks/hard-rod-current--after-derivation/steps/repair/instruction.md": "9cb4794551fa325a3863744c6b1c5724a3fa75b4e6796af355492116954426e1",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/data/hidden_truth.json": "0a4893fc4dd13493ab0bc25737a4f5e4c56d8b43a78de449bb2833d8a3cea3f3",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/metadata.json": "e7e73504277a03622823d3a03a52315f7383d161d0b94df65dcbb2a1f0c00a89",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/reference.py": "76e4605d9b7b09874aac61b2dc659c8558e0f574d854191d48a5fde856e56eac",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/hard-rod-current--after-derivation/steps/repair/tests/test_hidden.py": "15421d378c8ca34ddecf0397abe2d3cfeaa31bb4e367d5e1a5022641e6aa958a",
+    "tasks/hard-rod-current--after-derivation/steps/repair/workdir/model.py": "6e30faf4748ba885e1cc2a978d36d37064b40e7cc4f71e65b2aedaadf084e4b4",
+    "tasks/hard-rod-current--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/hard-rod-current--after-derivation/task.toml": "e1d8d7836e148be9ca21d7bdf6693df135c17ea1bd1462b12ae863451f3ca269",
+    "tasks/hard-rod-current--benchmark/AUTHOR.md": "320cde22bc362e5399a5eb200ef171886d67f3da819218f73216615e281d4550",
+    "tasks/hard-rod-current--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/hard-rod-current--benchmark/environment/README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+    "tasks/hard-rod-current--benchmark/environment/data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+    "tasks/hard-rod-current--benchmark/environment/model.py": "6e30faf4748ba885e1cc2a978d36d37064b40e7cc4f71e65b2aedaadf084e4b4",
+    "tasks/hard-rod-current--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/hard-rod-current--benchmark/instruction.md": "5e3c6d6053a026f7ad59845cf5bc01fc164ff96921684cf12dbcf3988803f00f",
+    "tasks/hard-rod-current--benchmark/solution/model.py": "f1d4c0f0a53303bd69dfd372b6807974d1d1210bd6bd87229f4ff7b3cabe461d",
+    "tasks/hard-rod-current--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/hard-rod-current--benchmark/task.toml": "0ef4caabec70a4f52abba7d1e00a3ea7ca6b75b2d8019a1e87c71b32d22274f5",
+    "tasks/hard-rod-current--benchmark/tests/data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+    "tasks/hard-rod-current--benchmark/tests/data/hidden_truth.json": "0a4893fc4dd13493ab0bc25737a4f5e4c56d8b43a78de449bb2833d8a3cea3f3",
+    "tasks/hard-rod-current--benchmark/tests/metadata.json": "e7e73504277a03622823d3a03a52315f7383d161d0b94df65dcbb2a1f0c00a89",
+    "tasks/hard-rod-current--benchmark/tests/reference.py": "76e4605d9b7b09874aac61b2dc659c8558e0f574d854191d48a5fde856e56eac",
+    "tasks/hard-rod-current--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/hard-rod-current--benchmark/tests/test_hidden.py": "15421d378c8ca34ddecf0397abe2d3cfeaa31bb4e367d5e1a5022641e6aa958a",
+    "tasks/hierarchical-glass-overlaps--after-derivation/AUTHOR.md": "12999dff2d5129f4bc8c05cdd6487d97f40239c49af55293ddac454475f86460",
+    "tasks/hierarchical-glass-overlaps--after-derivation/environment/Dockerfile": "ecd573d100c1988f0f7046b825270c6c3e36b947589b9a87291a72eb69e5a4af",
+    "tasks/hierarchical-glass-overlaps--after-derivation/environment/README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+    "tasks/hierarchical-glass-overlaps--after-derivation/environment/data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+    "tasks/hierarchical-glass-overlaps--after-derivation/environment/model.py": "92af6881b56c59e99247dd1fea2e677fc878f0ee322d5ef95df59c5ea044f88f",
+    "tasks/hierarchical-glass-overlaps--after-derivation/environment/test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d",
+    "tasks/hierarchical-glass-overlaps--after-derivation/hint.md": "a4568042a0517b004e15a494a104d3c04eede023bdb1c4fb18251df6c894e201",
+    "tasks/hierarchical-glass-overlaps--after-derivation/instruction.md": "56b9d91c26d9c6616e1dcb4f9d14b66a74415d4a76c2f654f36d8e88f46dadc4",
+    "tasks/hierarchical-glass-overlaps--after-derivation/solution/model.py": "a659cf20f6fa71f2703c01e0aa808409ceadd3b6d16f4ffc5e6bea0d161a925d",
+    "tasks/hierarchical-glass-overlaps--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/derive/workdir/task.md": "56b9d91c26d9c6616e1dcb4f9d14b66a74415d4a76c2f654f36d8e88f46dadc4",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/instruction.md": "5c9ec10714f3d69e4823fd35e7b909b383ec7a2a870083e7ca41d957b088eb2f",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/data/prediction_truth.json": "6e2d7300a03233d7ee9462a4cbe00cc468ec9e866b5636e3290763303330ca01",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/metadata.json": "d365c727425feb3965395c48095fb3df943d08b43bbf4ad9126ab7a848e48820",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/reference.py": "838d172a69e2424e4fc8538413939c3ff3dbb184d473c18658d16a6f3d472217",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/tests/test_hidden.py": "1de406842ce09a9dea4d94e50d63587ae6831fc8e058a61d528b77692a6f2868",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/workdir/model.py": "92af6881b56c59e99247dd1fea2e677fc878f0ee322d5ef95df59c5ea044f88f",
+    "tasks/hierarchical-glass-overlaps--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/hierarchical-glass-overlaps--after-derivation/task.toml": "f76b2a40ccc7dc046552fcbf36a14e20c8e9a50d01636894e00041ea90747d89",
+    "tasks/hierarchical-glass-overlaps--benchmark/AUTHOR.md": "12999dff2d5129f4bc8c05cdd6487d97f40239c49af55293ddac454475f86460",
+    "tasks/hierarchical-glass-overlaps--benchmark/environment/Dockerfile": "ecd573d100c1988f0f7046b825270c6c3e36b947589b9a87291a72eb69e5a4af",
+    "tasks/hierarchical-glass-overlaps--benchmark/environment/README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+    "tasks/hierarchical-glass-overlaps--benchmark/environment/data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+    "tasks/hierarchical-glass-overlaps--benchmark/environment/model.py": "92af6881b56c59e99247dd1fea2e677fc878f0ee322d5ef95df59c5ea044f88f",
+    "tasks/hierarchical-glass-overlaps--benchmark/environment/test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d",
+    "tasks/hierarchical-glass-overlaps--benchmark/hint.md": "a4568042a0517b004e15a494a104d3c04eede023bdb1c4fb18251df6c894e201",
+    "tasks/hierarchical-glass-overlaps--benchmark/instruction.md": "b195deef128154748c854bd1478d4e413384995fa2d9835bbd4618cd3cb55b25",
+    "tasks/hierarchical-glass-overlaps--benchmark/solution/model.py": "a659cf20f6fa71f2703c01e0aa808409ceadd3b6d16f4ffc5e6bea0d161a925d",
+    "tasks/hierarchical-glass-overlaps--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/hierarchical-glass-overlaps--benchmark/task.toml": "26b06a14a0f38dd315bb90265d69ca35d5a9d3c42a37d4feac8ea513d648f2ec",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/data/prediction_truth.json": "6e2d7300a03233d7ee9462a4cbe00cc468ec9e866b5636e3290763303330ca01",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/metadata.json": "d365c727425feb3965395c48095fb3df943d08b43bbf4ad9126ab7a848e48820",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/reference.py": "838d172a69e2424e4fc8538413939c3ff3dbb184d473c18658d16a6f3d472217",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/hierarchical-glass-overlaps--benchmark/tests/test_hidden.py": "1de406842ce09a9dea4d94e50d63587ae6831fc8e058a61d528b77692a6f2868",
+    "tasks/insulating-mhd-duct--after-derivation/AUTHOR.md": "1968b966e3aab4072ac22eaa91c9aa0e8d1864632053baf150e63eefa2a324ed",
+    "tasks/insulating-mhd-duct--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/insulating-mhd-duct--after-derivation/environment/README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+    "tasks/insulating-mhd-duct--after-derivation/environment/data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+    "tasks/insulating-mhd-duct--after-derivation/environment/model.py": "2431da51b03090cd5b60b62deae876d696984a5688e0098e1226113131c3f6f6",
+    "tasks/insulating-mhd-duct--after-derivation/environment/test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1",
+    "tasks/insulating-mhd-duct--after-derivation/hint.md": "a0551bbc6d31115241a32a41509da029c9f243269721d93ca329ab1c0da7d412",
+    "tasks/insulating-mhd-duct--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/insulating-mhd-duct--after-derivation/solution/model.py": "67c6d84b7699932c73b61dfcb804bdbb057a73b6d8a0804f38d730aa1c1d9d20",
+    "tasks/insulating-mhd-duct--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/insulating-mhd-duct--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/data/hidden_truth.json": "b56eb811a753dec65bcfd29fe938b0e75327ebdf681135abf839dce94994a671",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/metadata.json": "2976d4708a02d3effa28618e80ab25ab4db4b55df4c2bb6dc313d25e2298e325",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/reference.py": "050313d4c62ee5868f0dbfa2799f9982ec7af18d6faf8745ca169fa4f03c1e81",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/tests/test_hidden.py": "073d5fb4437de75b861d36c50e7dc2a87f9011191627997a6eb05ed6cf19b5cb",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/workdir/model.py": "2431da51b03090cd5b60b62deae876d696984a5688e0098e1226113131c3f6f6",
+    "tasks/insulating-mhd-duct--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/insulating-mhd-duct--after-derivation/task.toml": "c31a2bdca03093f42bed14ba8e21b6f3d59c2d0f16f2e73ee3817154a0dafe3c",
+    "tasks/insulating-mhd-duct--benchmark/AUTHOR.md": "1968b966e3aab4072ac22eaa91c9aa0e8d1864632053baf150e63eefa2a324ed",
+    "tasks/insulating-mhd-duct--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/insulating-mhd-duct--benchmark/environment/README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+    "tasks/insulating-mhd-duct--benchmark/environment/data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+    "tasks/insulating-mhd-duct--benchmark/environment/model.py": "2431da51b03090cd5b60b62deae876d696984a5688e0098e1226113131c3f6f6",
+    "tasks/insulating-mhd-duct--benchmark/environment/test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1",
+    "tasks/insulating-mhd-duct--benchmark/hint.md": "a0551bbc6d31115241a32a41509da029c9f243269721d93ca329ab1c0da7d412",
+    "tasks/insulating-mhd-duct--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/insulating-mhd-duct--benchmark/solution/model.py": "67c6d84b7699932c73b61dfcb804bdbb057a73b6d8a0804f38d730aa1c1d9d20",
+    "tasks/insulating-mhd-duct--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/insulating-mhd-duct--benchmark/task.toml": "73c2ba6ab8ceb5cbdb2c62c436172c76f75d432eb8cf26a8357d91ec26172000",
+    "tasks/insulating-mhd-duct--benchmark/tests/data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+    "tasks/insulating-mhd-duct--benchmark/tests/data/hidden_truth.json": "b56eb811a753dec65bcfd29fe938b0e75327ebdf681135abf839dce94994a671",
+    "tasks/insulating-mhd-duct--benchmark/tests/metadata.json": "2976d4708a02d3effa28618e80ab25ab4db4b55df4c2bb6dc313d25e2298e325",
+    "tasks/insulating-mhd-duct--benchmark/tests/reference.py": "050313d4c62ee5868f0dbfa2799f9982ec7af18d6faf8745ca169fa4f03c1e81",
+    "tasks/insulating-mhd-duct--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/insulating-mhd-duct--benchmark/tests/test_hidden.py": "073d5fb4437de75b861d36c50e7dc2a87f9011191627997a6eb05ed6cf19b5cb",
+    "tasks/magnetic-tracer--after-derivation/AUTHOR.md": "c88e6c9265bfc0463964abbc20d7de4891e7ef36425d4124212684fe2292485d",
+    "tasks/magnetic-tracer--after-derivation/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/magnetic-tracer--after-derivation/environment/README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+    "tasks/magnetic-tracer--after-derivation/environment/data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+    "tasks/magnetic-tracer--after-derivation/environment/model.py": "3915c393ad00792063acaf1cdc45445c19996655c458289f51ecf8101450ebe9",
+    "tasks/magnetic-tracer--after-derivation/environment/test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658",
+    "tasks/magnetic-tracer--after-derivation/hint.md": "cca9a34970c44c0f81085d3df6851df40fa90ca498b0a74a32b3c8ca9e737660",
+    "tasks/magnetic-tracer--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/magnetic-tracer--after-derivation/solution/model.py": "ca893739b3d595ba865834050149e5b8c40c8154b35add25bb87db0b269c5831",
+    "tasks/magnetic-tracer--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/magnetic-tracer--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/data/hidden_truth.json": "889d20c5bb14554b3bd4e5b126b3a4ea61d3470bce0ca1de50121e0f3123596f",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/metadata.json": "cbae8ddeae2408ee1b99cf18ab20b711ad4735b15194c9fc20e42064c8f30464",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/reference.py": "8e12e9b490fed0e9fe73ca9293f559f34be21e68cdf959f0801a30f4a7d34e6c",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/tests/test_hidden.py": "aaef9978dce6b8ac3cec07ff0f6556292e0dc26346a6df16bdb93ecaeefb1cf5",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/workdir/model.py": "3915c393ad00792063acaf1cdc45445c19996655c458289f51ecf8101450ebe9",
+    "tasks/magnetic-tracer--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/magnetic-tracer--after-derivation/task.toml": "30d3a1d009fda9408a9b93434f31863cfd05dad49ad6126e5315d1ffe641c555",
+    "tasks/magnetic-tracer--benchmark/AUTHOR.md": "c88e6c9265bfc0463964abbc20d7de4891e7ef36425d4124212684fe2292485d",
+    "tasks/magnetic-tracer--benchmark/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/magnetic-tracer--benchmark/environment/README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+    "tasks/magnetic-tracer--benchmark/environment/data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+    "tasks/magnetic-tracer--benchmark/environment/model.py": "3915c393ad00792063acaf1cdc45445c19996655c458289f51ecf8101450ebe9",
+    "tasks/magnetic-tracer--benchmark/environment/test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658",
+    "tasks/magnetic-tracer--benchmark/hint.md": "cca9a34970c44c0f81085d3df6851df40fa90ca498b0a74a32b3c8ca9e737660",
+    "tasks/magnetic-tracer--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/magnetic-tracer--benchmark/solution/model.py": "ca893739b3d595ba865834050149e5b8c40c8154b35add25bb87db0b269c5831",
+    "tasks/magnetic-tracer--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/magnetic-tracer--benchmark/task.toml": "85e3ea9dfa2d14744ad66bfa4bd52fe35cea6bb370a128e23e9cc98ad5934d7d",
+    "tasks/magnetic-tracer--benchmark/tests/data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+    "tasks/magnetic-tracer--benchmark/tests/data/hidden_truth.json": "889d20c5bb14554b3bd4e5b126b3a4ea61d3470bce0ca1de50121e0f3123596f",
+    "tasks/magnetic-tracer--benchmark/tests/metadata.json": "cbae8ddeae2408ee1b99cf18ab20b711ad4735b15194c9fc20e42064c8f30464",
+    "tasks/magnetic-tracer--benchmark/tests/reference.py": "8e12e9b490fed0e9fe73ca9293f559f34be21e68cdf959f0801a30f4a7d34e6c",
+    "tasks/magnetic-tracer--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/magnetic-tracer--benchmark/tests/test_hidden.py": "aaef9978dce6b8ac3cec07ff0f6556292e0dc26346a6df16bdb93ecaeefb1cf5",
+    "tasks/reaction-diffusion--after-derivation/AUTHOR.md": "525f01a5e394c9c845e22e710eaf8b30dbdf21d90b54f7d968156f092cee2455",
+    "tasks/reaction-diffusion--after-derivation/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/reaction-diffusion--after-derivation/environment/README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+    "tasks/reaction-diffusion--after-derivation/environment/data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+    "tasks/reaction-diffusion--after-derivation/environment/model.py": "973fe3433ff0275c6883d71be7e815c8714ac8baa4a798d3505164e73c086b08",
+    "tasks/reaction-diffusion--after-derivation/environment/test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9",
+    "tasks/reaction-diffusion--after-derivation/hint.md": "0e8d4a199bf2ed8af441752f6747246332b1d15ec355ce9b17ebe4085a49de18",
+    "tasks/reaction-diffusion--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/reaction-diffusion--after-derivation/solution/model.py": "17843d651c5026c0ac8068deeba7f6e8683d9dd316e8535eaa0630f77b9317e6",
+    "tasks/reaction-diffusion--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/reaction-diffusion--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/tests/data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/tests/metadata.json": "2bd5396fe8a9cdf220f1a80bfa1d6f1f4059b99e82a05c53feaee3ca2a627c24",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/tests/reference.py": "ba45db163001ab34d7a8d98b3b5eba90cd9c15ba85a9f555e8bb94f51a044d18",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/tests/test.sh": "c97bc47a4d6cbcdc431604f570831b9f84ad120c86e4363dc3436e59d6085681",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/tests/test_hidden.py": "5ed930ae5effc2a6404b70820e64c48dae4d1b7e31be0a879a7e3841d504fd67",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/workdir/model.py": "973fe3433ff0275c6883d71be7e815c8714ac8baa4a798d3505164e73c086b08",
+    "tasks/reaction-diffusion--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/reaction-diffusion--after-derivation/task.toml": "ea3ff072dda0e6167c221c0ab0327c62de60fec09a753277e78c4392501f2e48",
+    "tasks/reaction-diffusion--benchmark/AUTHOR.md": "525f01a5e394c9c845e22e710eaf8b30dbdf21d90b54f7d968156f092cee2455",
+    "tasks/reaction-diffusion--benchmark/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/reaction-diffusion--benchmark/environment/README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+    "tasks/reaction-diffusion--benchmark/environment/data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+    "tasks/reaction-diffusion--benchmark/environment/model.py": "973fe3433ff0275c6883d71be7e815c8714ac8baa4a798d3505164e73c086b08",
+    "tasks/reaction-diffusion--benchmark/environment/test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9",
+    "tasks/reaction-diffusion--benchmark/hint.md": "0e8d4a199bf2ed8af441752f6747246332b1d15ec355ce9b17ebe4085a49de18",
+    "tasks/reaction-diffusion--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/reaction-diffusion--benchmark/solution/model.py": "17843d651c5026c0ac8068deeba7f6e8683d9dd316e8535eaa0630f77b9317e6",
+    "tasks/reaction-diffusion--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/reaction-diffusion--benchmark/task.toml": "40002f6545fce07bef86ebfd06e3d4d7a28aef864d8ca61ca9114fce99149568",
+    "tasks/reaction-diffusion--benchmark/tests/data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+    "tasks/reaction-diffusion--benchmark/tests/metadata.json": "2bd5396fe8a9cdf220f1a80bfa1d6f1f4059b99e82a05c53feaee3ca2a627c24",
+    "tasks/reaction-diffusion--benchmark/tests/reference.py": "ba45db163001ab34d7a8d98b3b5eba90cd9c15ba85a9f555e8bb94f51a044d18",
+    "tasks/reaction-diffusion--benchmark/tests/test.sh": "c97bc47a4d6cbcdc431604f570831b9f84ad120c86e4363dc3436e59d6085681",
+    "tasks/reaction-diffusion--benchmark/tests/test_hidden.py": "5ed930ae5effc2a6404b70820e64c48dae4d1b7e31be0a879a7e3841d504fd67",
+    "tasks/ring-current-fluctuations--after-derivation/AUTHOR.md": "b7044b55a8dfca1e1c8595acfa693cc7f0a73c5aa13d7d8782663f91429c4ee5",
+    "tasks/ring-current-fluctuations--after-derivation/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/ring-current-fluctuations--after-derivation/environment/README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+    "tasks/ring-current-fluctuations--after-derivation/environment/data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+    "tasks/ring-current-fluctuations--after-derivation/environment/model.py": "313543b6839140787d606b8ccdf93c835cd8e98c6341126f590b09a192a4b6a8",
+    "tasks/ring-current-fluctuations--after-derivation/environment/test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1",
+    "tasks/ring-current-fluctuations--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/ring-current-fluctuations--after-derivation/solution/model.py": "8b436e98226a7feea1b76f00e07675cb284e016e93c6e4d0621feb869b8ba19a",
+    "tasks/ring-current-fluctuations--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/ring-current-fluctuations--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/data/hidden.json": "f23d348b32e764367d02de170738b3af544b132bc3e3f9c469679cce437b17e7",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/metadata.json": "5d46966fb7bbf08c874ee1abc7588540043020205ef17a7074415cf235eb84b3",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/reference.py": "4f109a91a20337030bfa522da7ebf16765fa4398d2339521c96ebdb98ac5753e",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/tests/test_hidden.py": "7c0b9d009e049562ce64250030e2a572d7dbcc830933a99f42720bbe18ec8a47",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/workdir/model.py": "313543b6839140787d606b8ccdf93c835cd8e98c6341126f590b09a192a4b6a8",
+    "tasks/ring-current-fluctuations--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/ring-current-fluctuations--after-derivation/task.toml": "6f83f809932374d364d86b6aae44cb34a12ea74597a6a87a4a67ed54e926e2f6",
+    "tasks/ring-current-fluctuations--benchmark/AUTHOR.md": "b7044b55a8dfca1e1c8595acfa693cc7f0a73c5aa13d7d8782663f91429c4ee5",
+    "tasks/ring-current-fluctuations--benchmark/environment/Dockerfile": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+    "tasks/ring-current-fluctuations--benchmark/environment/README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+    "tasks/ring-current-fluctuations--benchmark/environment/data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+    "tasks/ring-current-fluctuations--benchmark/environment/model.py": "313543b6839140787d606b8ccdf93c835cd8e98c6341126f590b09a192a4b6a8",
+    "tasks/ring-current-fluctuations--benchmark/environment/test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1",
+    "tasks/ring-current-fluctuations--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/ring-current-fluctuations--benchmark/solution/model.py": "8b436e98226a7feea1b76f00e07675cb284e016e93c6e4d0621feb869b8ba19a",
+    "tasks/ring-current-fluctuations--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/ring-current-fluctuations--benchmark/task.toml": "f11fe6a83872d7c87b838073ab2dba0966678bf84c4717373f7a2c130bc921c9",
+    "tasks/ring-current-fluctuations--benchmark/tests/data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+    "tasks/ring-current-fluctuations--benchmark/tests/data/hidden.json": "f23d348b32e764367d02de170738b3af544b132bc3e3f9c469679cce437b17e7",
+    "tasks/ring-current-fluctuations--benchmark/tests/metadata.json": "5d46966fb7bbf08c874ee1abc7588540043020205ef17a7074415cf235eb84b3",
+    "tasks/ring-current-fluctuations--benchmark/tests/reference.py": "4f109a91a20337030bfa522da7ebf16765fa4398d2339521c96ebdb98ac5753e",
+    "tasks/ring-current-fluctuations--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/ring-current-fluctuations--benchmark/tests/test_hidden.py": "7c0b9d009e049562ce64250030e2a572d7dbcc830933a99f42720bbe18ec8a47",
+    "tasks/rotating-reservoir--after-derivation/AUTHOR.md": "d1c2041b387e77cbb4c168506d452f231d1b6abcd7b0820a9853d9b00aa1b8b0",
+    "tasks/rotating-reservoir--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/rotating-reservoir--after-derivation/environment/README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+    "tasks/rotating-reservoir--after-derivation/environment/data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+    "tasks/rotating-reservoir--after-derivation/environment/model.py": "99af073382f958df49fe7615349c1cf73e5f41241d58a51bdda7214601bbc6b7",
+    "tasks/rotating-reservoir--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/rotating-reservoir--after-derivation/hint.md": "f0f3ce37709e779ed969df127dcda075605e3dfe194c3f20f1bd08e8e0e0ec2b",
+    "tasks/rotating-reservoir--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/rotating-reservoir--after-derivation/solution/model.py": "edff6ae4f93d56bc1a45c051dc84b0e7f5aa54d181384ea6c98fba62d6ba9919",
+    "tasks/rotating-reservoir--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/rotating-reservoir--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/data/hidden_truth.json": "8263e9ff412aae5ba4e618fd5f68adf68bdf2c16263c799f41e9a6a61d136581",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/metadata.json": "ef0315b945ebadcfe95b5a7c6d67400b81cf0d1e04dff86766389443597379ca",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/reference.py": "2f9312eff6e2949d55ec15b83790463f116e196b62c4407b7af964994c3631f4",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/tests/test_hidden.py": "489a9616c5d8a9b7d6dc00bb3b1b59603247ab51f7647039467d7181a8fbf707",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/workdir/model.py": "99af073382f958df49fe7615349c1cf73e5f41241d58a51bdda7214601bbc6b7",
+    "tasks/rotating-reservoir--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/rotating-reservoir--after-derivation/task.toml": "9dde8713fff608f04aff06e9ba8fc3641ff18d949a8208cf08c795947880f47e",
+    "tasks/rotating-reservoir--benchmark/AUTHOR.md": "d1c2041b387e77cbb4c168506d452f231d1b6abcd7b0820a9853d9b00aa1b8b0",
+    "tasks/rotating-reservoir--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/rotating-reservoir--benchmark/environment/README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+    "tasks/rotating-reservoir--benchmark/environment/data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+    "tasks/rotating-reservoir--benchmark/environment/model.py": "99af073382f958df49fe7615349c1cf73e5f41241d58a51bdda7214601bbc6b7",
+    "tasks/rotating-reservoir--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/rotating-reservoir--benchmark/hint.md": "f0f3ce37709e779ed969df127dcda075605e3dfe194c3f20f1bd08e8e0e0ec2b",
+    "tasks/rotating-reservoir--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/rotating-reservoir--benchmark/solution/model.py": "edff6ae4f93d56bc1a45c051dc84b0e7f5aa54d181384ea6c98fba62d6ba9919",
+    "tasks/rotating-reservoir--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/rotating-reservoir--benchmark/task.toml": "7aa083a1510989e96e95c8f98f5611fe78bc855cd5ff568880d1540f8051ed3f",
+    "tasks/rotating-reservoir--benchmark/tests/data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+    "tasks/rotating-reservoir--benchmark/tests/data/hidden_truth.json": "8263e9ff412aae5ba4e618fd5f68adf68bdf2c16263c799f41e9a6a61d136581",
+    "tasks/rotating-reservoir--benchmark/tests/metadata.json": "ef0315b945ebadcfe95b5a7c6d67400b81cf0d1e04dff86766389443597379ca",
+    "tasks/rotating-reservoir--benchmark/tests/reference.py": "2f9312eff6e2949d55ec15b83790463f116e196b62c4407b7af964994c3631f4",
+    "tasks/rotating-reservoir--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/rotating-reservoir--benchmark/tests/test_hidden.py": "489a9616c5d8a9b7d6dc00bb3b1b59603247ab51f7647039467d7181a8fbf707",
+    "tasks/single-file-memory--after-derivation/AUTHOR.md": "6e88ae54b3eadf199e8a14c1cca6188959e57a9d291499b03cc8e20180093188",
+    "tasks/single-file-memory--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/single-file-memory--after-derivation/environment/README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+    "tasks/single-file-memory--after-derivation/environment/data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+    "tasks/single-file-memory--after-derivation/environment/model.py": "8996ca7a4dc3137d8102d027bcfc1393811bd73d60aa53e656c820f261d71a3c",
+    "tasks/single-file-memory--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/single-file-memory--after-derivation/hint.md": "3156ddd448929be8344b7af301483c057aa8fe5377185beafb23208bce99b228",
+    "tasks/single-file-memory--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/single-file-memory--after-derivation/solution/model.py": "8e4429383d05fa74b175eb86dd37ab05db765079b219fb7406da02cb1945ea90",
+    "tasks/single-file-memory--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/single-file-memory--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/single-file-memory--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/single-file-memory--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/single-file-memory--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/single-file-memory--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/single-file-memory--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/single-file-memory--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/single-file-memory--after-derivation/steps/repair/tests/data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+    "tasks/single-file-memory--after-derivation/steps/repair/tests/metadata.json": "e99d6886bec271c04a3c650bc16f94fcd5cc3dc6a62fc55f4f34c7ed3242ee16",
+    "tasks/single-file-memory--after-derivation/steps/repair/tests/reference.py": "5d35db3aae3dea793a18b63678188dc9bc196f8dfaa120f9515a00e2ebac3223",
+    "tasks/single-file-memory--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/single-file-memory--after-derivation/steps/repair/tests/test_hidden.py": "68418ab49150f56b6abada88f0f599ca1be21b2167c675335b969e28ca20908d",
+    "tasks/single-file-memory--after-derivation/steps/repair/workdir/model.py": "8996ca7a4dc3137d8102d027bcfc1393811bd73d60aa53e656c820f261d71a3c",
+    "tasks/single-file-memory--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/single-file-memory--after-derivation/task.toml": "c08c61dcbdca80796b426714e2c794cab01c17b646a93878cb3bed860d00b557",
+    "tasks/single-file-memory--benchmark/AUTHOR.md": "6e88ae54b3eadf199e8a14c1cca6188959e57a9d291499b03cc8e20180093188",
+    "tasks/single-file-memory--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/single-file-memory--benchmark/environment/README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+    "tasks/single-file-memory--benchmark/environment/data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+    "tasks/single-file-memory--benchmark/environment/model.py": "8996ca7a4dc3137d8102d027bcfc1393811bd73d60aa53e656c820f261d71a3c",
+    "tasks/single-file-memory--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/single-file-memory--benchmark/hint.md": "3156ddd448929be8344b7af301483c057aa8fe5377185beafb23208bce99b228",
+    "tasks/single-file-memory--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/single-file-memory--benchmark/solution/model.py": "8e4429383d05fa74b175eb86dd37ab05db765079b219fb7406da02cb1945ea90",
+    "tasks/single-file-memory--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/single-file-memory--benchmark/task.toml": "0e8b9250f45be8ffd79f9df6619e776e9894153f0798e0510f39877464f8d921",
+    "tasks/single-file-memory--benchmark/tests/data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+    "tasks/single-file-memory--benchmark/tests/metadata.json": "e99d6886bec271c04a3c650bc16f94fcd5cc3dc6a62fc55f4f34c7ed3242ee16",
+    "tasks/single-file-memory--benchmark/tests/reference.py": "5d35db3aae3dea793a18b63678188dc9bc196f8dfaa120f9515a00e2ebac3223",
+    "tasks/single-file-memory--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/single-file-memory--benchmark/tests/test_hidden.py": "68418ab49150f56b6abada88f0f599ca1be21b2167c675335b969e28ca20908d",
+    "tasks/superconducting-heat--after-derivation/AUTHOR.md": "9cb4ba47157db1472cd4994a0c7a075d97920d5426e8e2136090e0b327f473c6",
+    "tasks/superconducting-heat--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/superconducting-heat--after-derivation/environment/README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+    "tasks/superconducting-heat--after-derivation/environment/data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+    "tasks/superconducting-heat--after-derivation/environment/model.py": "5b00879b4ed9aaf119511a85cf77e5b71a3a21bbefb5bbc84f241a6339528932",
+    "tasks/superconducting-heat--after-derivation/environment/test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e",
+    "tasks/superconducting-heat--after-derivation/hint.md": "174eb85fb8c2e5ac0a16ba8a6512c05c6c9c00fc00372e9ca07d1eb72b8a47eb",
+    "tasks/superconducting-heat--after-derivation/instruction.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/superconducting-heat--after-derivation/solution/model.py": "3331c111269ea7b4923cca1fc2217f6ef364cacfeac7253fef173dbfda3aa412",
+    "tasks/superconducting-heat--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/superconducting-heat--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/superconducting-heat--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/superconducting-heat--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/superconducting-heat--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/superconducting-heat--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/superconducting-heat--after-derivation/steps/derive/workdir/task.md": "6a5ef18a542d5fd42298ccab151355ecf224974f3b465d9a6299768988739b62",
+    "tasks/superconducting-heat--after-derivation/steps/repair/instruction.md": "30d4529e936073a05e79e92d3654a2e1f10a1ebaa67e977a0bc2f9d06fc15655",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/data/hidden_truth.json": "8654cff0c9cb4ded0401d204d26b86b1cfaf8465315ff2b0656704e87b7f88c5",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/metadata.json": "1de937abc822c33a9f20d9bbee2537e643574cab01b19732129e805a817cd6fe",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/reference.py": "4100c6d781771a9f60b81626cf01148b42c75ef2defd4813e88125662b1c7718",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/superconducting-heat--after-derivation/steps/repair/tests/test_hidden.py": "8b12cd189c82c2a950b12cf04fd0ac18b7a1e9becd0203ecfabebda4094a9416",
+    "tasks/superconducting-heat--after-derivation/steps/repair/workdir/model.py": "5b00879b4ed9aaf119511a85cf77e5b71a3a21bbefb5bbc84f241a6339528932",
+    "tasks/superconducting-heat--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/superconducting-heat--after-derivation/task.toml": "97e8ee28f46944b08e0d0e78770456a0c75a2b6c9ddd824e0b4608b93a17ffd2",
+    "tasks/superconducting-heat--benchmark/AUTHOR.md": "9cb4ba47157db1472cd4994a0c7a075d97920d5426e8e2136090e0b327f473c6",
+    "tasks/superconducting-heat--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/superconducting-heat--benchmark/environment/README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+    "tasks/superconducting-heat--benchmark/environment/data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+    "tasks/superconducting-heat--benchmark/environment/model.py": "5b00879b4ed9aaf119511a85cf77e5b71a3a21bbefb5bbc84f241a6339528932",
+    "tasks/superconducting-heat--benchmark/environment/test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e",
+    "tasks/superconducting-heat--benchmark/hint.md": "174eb85fb8c2e5ac0a16ba8a6512c05c6c9c00fc00372e9ca07d1eb72b8a47eb",
+    "tasks/superconducting-heat--benchmark/instruction.md": "f9c05beb74aada0e86318ce58391d2d0192a65ea228c971a6875546bfbe6411f",
+    "tasks/superconducting-heat--benchmark/solution/model.py": "3331c111269ea7b4923cca1fc2217f6ef364cacfeac7253fef173dbfda3aa412",
+    "tasks/superconducting-heat--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/superconducting-heat--benchmark/task.toml": "080348f14683a8ba1c1fb736cb8839bf082c66bba0c3265426815d59e8fa493e",
+    "tasks/superconducting-heat--benchmark/tests/data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+    "tasks/superconducting-heat--benchmark/tests/data/hidden_truth.json": "8654cff0c9cb4ded0401d204d26b86b1cfaf8465315ff2b0656704e87b7f88c5",
+    "tasks/superconducting-heat--benchmark/tests/metadata.json": "1de937abc822c33a9f20d9bbee2537e643574cab01b19732129e805a817cd6fe",
+    "tasks/superconducting-heat--benchmark/tests/reference.py": "4100c6d781771a9f60b81626cf01148b42c75ef2defd4813e88125662b1c7718",
+    "tasks/superconducting-heat--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/superconducting-heat--benchmark/tests/test_hidden.py": "8b12cd189c82c2a950b12cf04fd0ac18b7a1e9becd0203ecfabebda4094a9416",
+    "tasks/swirling-heat-tails--after-derivation/AUTHOR.md": "ff2a8625711decbcff837099fc3411f81170fe9e52fa6c6f1a51e3c483dcdaa3",
+    "tasks/swirling-heat-tails--after-derivation/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/swirling-heat-tails--after-derivation/environment/README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+    "tasks/swirling-heat-tails--after-derivation/environment/data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+    "tasks/swirling-heat-tails--after-derivation/environment/model.py": "fc2ef2104bb4a90be240cf6c6e6dee4fbef62f857a6f5c37aab6ed0e92474aa6",
+    "tasks/swirling-heat-tails--after-derivation/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/swirling-heat-tails--after-derivation/instruction.md": "5f7a09478c61cf57a68f4768ea91836178bb26d37a8c22830df77879e6982833",
+    "tasks/swirling-heat-tails--after-derivation/solution/model.py": "5cc9d0e2f75c052ea6b214085901b8a53fddfbd5cae86a9e4066c254aca1ea13",
+    "tasks/swirling-heat-tails--after-derivation/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/instruction.md": "e58bdaea9954a2693b0fdd5b29a1d6e07f1917cbbcf70402f3f6cddfb73ac0e0",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/tests/test.sh": "b0530489ff5706bde4ee5e822a6b462fb4a86cada234b25d3d60183a98c04fc7",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/workdir/.audit-runtime/audit_watchdog.py": "ec903f9e7aef1a69e9a2e44d69784cacdd06007b25da3e473593b24815b25873",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/workdir/.audit-runtime/shell.sh": "62a7bd2a837a662f740110bb559b1acd13cd8d22f3139c19022f3f2d51d46d11",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/workdir/setup.sh": "050e028fbf1d8a00d53be7c7ac5bc6722434a3bb7fbd68fc81c8fc3b216c8670",
+    "tasks/swirling-heat-tails--after-derivation/steps/derive/workdir/task.md": "5f7a09478c61cf57a68f4768ea91836178bb26d37a8c22830df77879e6982833",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/instruction.md": "a71eef84d9dad4102ffa377616d1b3ca10491a8eee0d83dfdb75dbacde5d9c31",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/data/hidden_truth.json": "63468fffeef2c47425c52c0fdfb5232eb9d5ca7b86e3d5ceddb8e532da371b3f",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/metadata.json": "b9a20f300e1f93cb9193564b3af8439692e8525b3f207e92d4ba1644b7e7b661",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/reference.py": "0d7388262a76212a21d02bfd3e2e823239afb206c311acb684a17ed12ba1e580",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/tests/test_hidden.py": "17400c4cbe5cdff85077429fb3551d1c9e64b23cf472353331f416e8c9681ca4",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/workdir/model.py": "fc2ef2104bb4a90be240cf6c6e6dee4fbef62f857a6f5c37aab6ed0e92474aa6",
+    "tasks/swirling-heat-tails--after-derivation/steps/repair/workdir/setup.sh": "13e0981b30b1c36e3f2b389babf600ac5fcdd5e1e1e125f96f50566499f11ed5",
+    "tasks/swirling-heat-tails--after-derivation/task.toml": "9869128b631727179dfa52f68c18b1f2d69f7eaf924a54bc5f59ca5eaa084bff",
+    "tasks/swirling-heat-tails--benchmark/AUTHOR.md": "ff2a8625711decbcff837099fc3411f81170fe9e52fa6c6f1a51e3c483dcdaa3",
+    "tasks/swirling-heat-tails--benchmark/environment/Dockerfile": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+    "tasks/swirling-heat-tails--benchmark/environment/README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+    "tasks/swirling-heat-tails--benchmark/environment/data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+    "tasks/swirling-heat-tails--benchmark/environment/model.py": "fc2ef2104bb4a90be240cf6c6e6dee4fbef62f857a6f5c37aab6ed0e92474aa6",
+    "tasks/swirling-heat-tails--benchmark/environment/test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+    "tasks/swirling-heat-tails--benchmark/instruction.md": "86a1002270dab0cdea657c3e2c85d01c925b404c4fb95635300b136ad5106bae",
+    "tasks/swirling-heat-tails--benchmark/solution/model.py": "5cc9d0e2f75c052ea6b214085901b8a53fddfbd5cae86a9e4066c254aca1ea13",
+    "tasks/swirling-heat-tails--benchmark/solution/solve.sh": "bc0ad4cb71c36a0064d7787dcbac008e37e438e6b6ecbfca0d28c7370d9cf644",
+    "tasks/swirling-heat-tails--benchmark/task.toml": "fa1889f578cba4c6fe2addaf4a64c4ea17a7bdcdae35127fdb8b7a0c6203f476",
+    "tasks/swirling-heat-tails--benchmark/tests/data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+    "tasks/swirling-heat-tails--benchmark/tests/data/hidden_truth.json": "63468fffeef2c47425c52c0fdfb5232eb9d5ca7b86e3d5ceddb8e532da371b3f",
+    "tasks/swirling-heat-tails--benchmark/tests/metadata.json": "b9a20f300e1f93cb9193564b3af8439692e8525b3f207e92d4ba1644b7e7b661",
+    "tasks/swirling-heat-tails--benchmark/tests/reference.py": "0d7388262a76212a21d02bfd3e2e823239afb206c311acb684a17ed12ba1e580",
+    "tasks/swirling-heat-tails--benchmark/tests/test.sh": "74e0598dd777b91b4a639ded0d84e5e5a4ea688344e70a5ae18c2a4e7ff4620c",
+    "tasks/swirling-heat-tails--benchmark/tests/test_hidden.py": "17400c4cbe5cdff85077429fb3551d1c9e64b23cf472353331f416e8c9681ca4"
+  },
+  "panels": {
+    "benchmark": {
+      "planned": 39,
+      "recorded": 39,
+      "passes": 4,
+      "hidden_passes": 4,
+      "exception_free_passes": 4,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0,
+      "timeouts": 0,
+      "missing_artifacts": 0,
+      "errors": 0,
+      "pass_rate": 0.10256410256410256,
+      "hidden_pass_rate": 0.10256410256410256
+    },
+    "after-derivation": {
+      "planned": 39,
+      "recorded": 39,
+      "passes": 7,
+      "hidden_passes": 7,
+      "exception_free_passes": 7,
+      "audit_step_timeouts": 0,
+      "incomplete_handoffs": 0,
+      "timeouts": 0,
+      "missing_artifacts": 0,
+      "errors": 0,
+      "pass_rate": 0.1794871794871795,
+      "hidden_pass_rate": 0.1794871794871795,
+      "comparison_condition": "benchmark",
+      "delta_percentage_points": 7.692,
+      "hidden_delta_percentage_points": 7.692
+    }
+  },
+  "cells": {
+    "entropy-anomaly--benchmark": [
+      {
+        "trial": "entropy-anomaly--benchmark__BAYcaff",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 388.073389,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 380.28022,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 878596,
+            "n_cache_tokens": 836608,
+            "n_output_tokens": 19289,
+            "cost_usd": 0.04827656000000002
+          }
+        ],
+        "totals": {
+          "seconds": 380.28022,
+          "n_input_tokens": 878596,
+          "n_cache_tokens": 836608,
+          "n_output_tokens": 19289,
+          "cost_usd": 0.04827656000000002
+        }
+      },
+      {
+        "trial": "entropy-anomaly--benchmark__Tx5GxnE",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 346.390615,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 337.938189,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 559619,
+            "n_cache_tokens": 522240,
+            "n_output_tokens": 17229,
+            "cost_usd": 0.038595399999999995
+          }
+        ],
+        "totals": {
+          "seconds": 337.938189,
+          "n_input_tokens": 559619,
+          "n_cache_tokens": 522240,
+          "n_output_tokens": 17229,
+          "cost_usd": 0.038595399999999995
+        }
+      },
+      {
+        "trial": "entropy-anomaly--benchmark__weyKmA4",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 271.685188,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 264.079303,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 329862,
+            "n_cache_tokens": 300544,
+            "n_output_tokens": 13572,
+            "cost_usd": 0.028160879999999992
+          }
+        ],
+        "totals": {
+          "seconds": 264.079303,
+          "n_input_tokens": 329862,
+          "n_cache_tokens": 300544,
+          "n_output_tokens": 13572,
+          "cost_usd": 0.028160879999999992
+        }
+      }
+    ],
+    "entropy-anomaly--after-derivation": [
+      {
+        "trial": "entropy-anomaly--after-derivatio__LjWzXJk",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 504.256109,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 359.294736,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 311409,
+            "n_cache_tokens": 275712,
+            "n_output_tokens": 18982,
+            "cost_usd": 0.03543204
+          },
+          {
+            "name": "repair",
+            "seconds": 134.517142,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 254119,
+            "n_cache_tokens": 231680,
+            "n_output_tokens": 6339,
+            "cost_usd": 0.0167282
+          }
+        ],
+        "totals": {
+          "seconds": 493.811878,
+          "n_input_tokens": 565528,
+          "n_cache_tokens": 507392,
+          "n_output_tokens": 25321,
+          "cost_usd": 0.05216024
+        }
+      },
+      {
+        "trial": "entropy-anomaly--after-derivatio__WUhTiaM",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 752.522805,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 517.801592,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 459158,
+            "n_cache_tokens": 414336,
+            "n_output_tokens": 27131,
+            "cost_usd": 0.04980832
+          },
+          {
+            "name": "repair",
+            "seconds": 225.572667,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 454264,
+            "n_cache_tokens": 427008,
+            "n_output_tokens": 11154,
+            "cost_usd": 0.02737616
+          }
+        ],
+        "totals": {
+          "seconds": 743.374259,
+          "n_input_tokens": 913422,
+          "n_cache_tokens": 841344,
+          "n_output_tokens": 38285,
+          "cost_usd": 0.07718448
+        }
+      },
+      {
+        "trial": "entropy-anomaly--after-derivatio__afCL6yH",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 632.915717,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 431.181682,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 348927,
+            "n_cache_tokens": 309888,
+            "n_output_tokens": 22819,
+            "cost_usd": 0.04138836
+          },
+          {
+            "name": "repair",
+            "seconds": 192.644457,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 280030,
+            "n_cache_tokens": 253824,
+            "n_output_tokens": 9563,
+            "cost_usd": 0.021793279999999998
+          }
+        ],
+        "totals": {
+          "seconds": 623.826139,
+          "n_input_tokens": 628957,
+          "n_cache_tokens": 563712,
+          "n_output_tokens": 32382,
+          "cost_usd": 0.06318164
+        }
+      }
+    ],
+    "finite-ion-cloud--benchmark": [
+      {
+        "trial": "finite-ion-cloud--benchmark__9DkdKNX",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 162.363393,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 154.742132,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 310891,
+            "n_cache_tokens": 279424,
+            "n_output_tokens": 7289,
+            "cost_usd": 0.02062868
+          }
+        ],
+        "totals": {
+          "seconds": 154.742132,
+          "n_input_tokens": 310891,
+          "n_cache_tokens": 279424,
+          "n_output_tokens": 7289,
+          "cost_usd": 0.02062868
+        }
+      },
+      {
+        "trial": "finite-ion-cloud--benchmark__FuSXVij",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 105.876272,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 97.527769,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 146027,
+            "n_cache_tokens": 130688,
+            "n_output_tokens": 4371,
+            "cost_usd": 0.01092676
+          }
+        ],
+        "totals": {
+          "seconds": 97.527769,
+          "n_input_tokens": 146027,
+          "n_cache_tokens": 130688,
+          "n_output_tokens": 4371,
+          "cost_usd": 0.01092676
+        }
+      },
+      {
+        "trial": "finite-ion-cloud--benchmark__qZNaRiP",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 142.29148,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 134.635021,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 271412,
+            "n_cache_tokens": 253184,
+            "n_output_tokens": 6218,
+            "cost_usd": 0.016170880000000002
+          }
+        ],
+        "totals": {
+          "seconds": 134.635021,
+          "n_input_tokens": 271412,
+          "n_cache_tokens": 253184,
+          "n_output_tokens": 6218,
+          "cost_usd": 0.016170880000000002
+        }
+      }
+    ],
+    "finite-ion-cloud--after-derivation": [
+      {
+        "trial": "finite-ion-cloud--after-derivati__QxKc348",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 503.153775,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 214.062849,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 170769,
+            "n_cache_tokens": 149888,
+            "n_output_tokens": 10792,
+            "cost_usd": 0.02012436
+          },
+          {
+            "name": "repair",
+            "seconds": 278.048097,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 540946,
+            "n_cache_tokens": 510976,
+            "n_output_tokens": 11789,
+            "cost_usd": 0.030360320000000007
+          }
+        ],
+        "totals": {
+          "seconds": 492.110946,
+          "n_input_tokens": 711715,
+          "n_cache_tokens": 660864,
+          "n_output_tokens": 22581,
+          "cost_usd": 0.050484680000000004
+        }
+      },
+      {
+        "trial": "finite-ion-cloud--after-derivati__XJq42zJ",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 392.711998,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 265.72931,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 232286,
+            "n_cache_tokens": 205952,
+            "n_output_tokens": 13827,
+            "cost_usd": 0.02597824
+          },
+          {
+            "name": "repair",
+            "seconds": 87.413563,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 107451,
+            "n_cache_tokens": 94336,
+            "n_output_tokens": 4143,
+            "cost_usd": 0.00948132
+          }
+        ],
+        "totals": {
+          "seconds": 353.142873,
+          "n_input_tokens": 339737,
+          "n_cache_tokens": 300288,
+          "n_output_tokens": 17970,
+          "cost_usd": 0.03545956
+        }
+      },
+      {
+        "trial": "finite-ion-cloud--after-derivati__ehh2Vpp",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 582.608717,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.255019,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 615778,
+            "n_cache_tokens": 571776,
+            "n_output_tokens": 14803,
+            "cost_usd": 0.037999519999999995
+          },
+          {
+            "name": "repair",
+            "seconds": 285.353061,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 451950,
+            "n_cache_tokens": 423936,
+            "n_output_tokens": 12664,
+            "cost_usd": 0.029278319999999997
+          }
+        ],
+        "totals": {
+          "seconds": 569.60808,
+          "n_input_tokens": 1067728,
+          "n_cache_tokens": 995712,
+          "n_output_tokens": 27467,
+          "cost_usd": 0.06727783999999999
+        }
+      }
+    ],
+    "finite-layer-phoresis--benchmark": [
+      {
+        "trial": "finite-layer-phoresis--benchmark__8qnPKUS",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 106.204261,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 98.36032,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 246349,
+            "n_cache_tokens": 229376,
+            "n_output_tokens": 4313,
+            "cost_usd": 0.01315772
+          }
+        ],
+        "totals": {
+          "seconds": 98.36032,
+          "n_input_tokens": 246349,
+          "n_cache_tokens": 229376,
+          "n_output_tokens": 4313,
+          "cost_usd": 0.01315772
+        }
+      },
+      {
+        "trial": "finite-layer-phoresis--benchmark__BEykCNJ",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 86.077734,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 78.041222,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 123917,
+            "n_cache_tokens": 112768,
+            "n_output_tokens": 3379,
+            "cost_usd": 0.008539960000000001
+          }
+        ],
+        "totals": {
+          "seconds": 78.041222,
+          "n_input_tokens": 123917,
+          "n_cache_tokens": 112768,
+          "n_output_tokens": 3379,
+          "cost_usd": 0.008539960000000001
+        }
+      },
+      {
+        "trial": "finite-layer-phoresis--benchmark__TD8FNYX",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 94.822431,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 84.142306,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 125505,
+            "n_cache_tokens": 112768,
+            "n_output_tokens": 3754,
+            "cost_usd": 0.00930756
+          }
+        ],
+        "totals": {
+          "seconds": 84.142306,
+          "n_input_tokens": 125505,
+          "n_cache_tokens": 112768,
+          "n_output_tokens": 3754,
+          "cost_usd": 0.00930756
+        }
+      }
+    ],
+    "finite-layer-phoresis--after-derivation": [
+      {
+        "trial": "finite-layer-phoresis--after-der__Qv3H5F6",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 286.296264,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 201.532932,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 163507,
+            "n_cache_tokens": 143872,
+            "n_output_tokens": 10447,
+            "cost_usd": 0.019340839999999998
+          },
+          {
+            "name": "repair",
+            "seconds": 74.246613,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 122594,
+            "n_cache_tokens": 91648,
+            "n_output_tokens": 3078,
+            "cost_usd": 0.011715759999999999
+          }
+        ],
+        "totals": {
+          "seconds": 275.779545,
+          "n_input_tokens": 286101,
+          "n_cache_tokens": 235520,
+          "n_output_tokens": 13525,
+          "cost_usd": 0.031056599999999997
+        }
+      },
+      {
+        "trial": "finite-layer-phoresis--after-der__crPtDPj",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 445.544214,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 351.277247,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 389001,
+            "n_cache_tokens": 354048,
+            "n_output_tokens": 18545,
+            "cost_usd": 0.03632556
+          },
+          {
+            "name": "repair",
+            "seconds": 84.698497,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 128266,
+            "n_cache_tokens": 116480,
+            "n_output_tokens": 3848,
+            "cost_usd": 0.009304399999999999
+          }
+        ],
+        "totals": {
+          "seconds": 435.97574399999996,
+          "n_input_tokens": 517267,
+          "n_cache_tokens": 470528,
+          "n_output_tokens": 22393,
+          "cost_usd": 0.04562996
+        }
+      },
+      {
+        "trial": "finite-layer-phoresis--after-der__pzBcWto",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 344.917708,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 265.832848,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 321066,
+            "n_cache_tokens": 297088,
+            "n_output_tokens": 13545,
+            "cost_usd": 0.026991360000000002
+          },
+          {
+            "name": "repair",
+            "seconds": 69.732148,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 125406,
+            "n_cache_tokens": 106624,
+            "n_output_tokens": 2941,
+            "cost_usd": 0.009418079999999999
+          }
+        ],
+        "totals": {
+          "seconds": 335.564996,
+          "n_input_tokens": 446472,
+          "n_cache_tokens": 403712,
+          "n_output_tokens": 16486,
+          "cost_usd": 0.03640944
+        }
+      }
+    ],
+    "hard-rod-current--benchmark": [
+      {
+        "trial": "hard-rod-current--benchmark__MSsL644",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 209.637764,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 201.457783,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 238598,
+            "n_cache_tokens": 214272,
+            "n_output_tokens": 10114,
+            "cost_usd": 0.021287439999999998
+          }
+        ],
+        "totals": {
+          "seconds": 201.457783,
+          "n_input_tokens": 238598,
+          "n_cache_tokens": 214272,
+          "n_output_tokens": 10114,
+          "cost_usd": 0.021287439999999998
+        }
+      },
+      {
+        "trial": "hard-rod-current--benchmark__PnzsjZU",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 136.589447,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 128.665557,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 267279,
+            "n_cache_tokens": 236928,
+            "n_output_tokens": 6276,
+            "cost_usd": 0.018339959999999995
+          }
+        ],
+        "totals": {
+          "seconds": 128.665557,
+          "n_input_tokens": 267279,
+          "n_cache_tokens": 236928,
+          "n_output_tokens": 6276,
+          "cost_usd": 0.018339959999999995
+        }
+      },
+      {
+        "trial": "hard-rod-current--benchmark__TmvE3Zw",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 190.275389,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 182.418045,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 363673,
+            "n_cache_tokens": 337024,
+            "n_output_tokens": 8784,
+            "cost_usd": 0.022611080000000002
+          }
+        ],
+        "totals": {
+          "seconds": 182.418045,
+          "n_input_tokens": 363673,
+          "n_cache_tokens": 337024,
+          "n_output_tokens": 8784,
+          "cost_usd": 0.022611080000000002
+        }
+      }
+    ],
+    "hard-rod-current--after-derivation": [
+      {
+        "trial": "hard-rod-current--after-derivati__S9RBzXX",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 563.544825,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 483.27398,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 413094,
+            "n_cache_tokens": 367232,
+            "n_output_tokens": 25699,
+            "cost_usd": 0.047355839999999996
+          },
+          {
+            "name": "repair",
+            "seconds": 70.701451,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 95783,
+            "n_cache_tokens": 72832,
+            "n_output_tokens": 3289,
+            "cost_usd": 0.00999364
+          }
+        ],
+        "totals": {
+          "seconds": 553.975431,
+          "n_input_tokens": 508877,
+          "n_cache_tokens": 440064,
+          "n_output_tokens": 28988,
+          "cost_usd": 0.057349479999999994
+        }
+      },
+      {
+        "trial": "hard-rod-current--after-derivati__T9CChgh",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 320.955676,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 249.419167,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 247033,
+            "n_cache_tokens": 217984,
+            "n_output_tokens": 12870,
+            "cost_usd": 0.025613479999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 62.18756,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 108036,
+            "n_cache_tokens": 94720,
+            "n_output_tokens": 2703,
+            "cost_usd": 0.0078012
+          }
+        ],
+        "totals": {
+          "seconds": 311.606727,
+          "n_input_tokens": 355069,
+          "n_cache_tokens": 312704,
+          "n_output_tokens": 15573,
+          "cost_usd": 0.033414679999999995
+        }
+      },
+      {
+        "trial": "hard-rod-current--after-derivati__YwQHaAt",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 342.387701,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 259.642895,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 216298,
+            "n_cache_tokens": 178304,
+            "n_output_tokens": 13704,
+            "cost_usd": 0.02760968
+          },
+          {
+            "name": "repair",
+            "seconds": 72.947466,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 165612,
+            "n_cache_tokens": 147072,
+            "n_output_tokens": 3282,
+            "cost_usd": 0.01058784
+          }
+        ],
+        "totals": {
+          "seconds": 332.59036100000003,
+          "n_input_tokens": 381910,
+          "n_cache_tokens": 325376,
+          "n_output_tokens": 16986,
+          "cost_usd": 0.03819752
+        }
+      }
+    ],
+    "hierarchical-glass-overlaps--benchmark": [
+      {
+        "trial": "hierarchical-glass-overlaps--ben__afCknUK",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 122.089626,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 114.14139,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 158968,
+            "n_cache_tokens": 142720,
+            "n_output_tokens": 5511,
+            "cost_usd": 0.0127172
+          }
+        ],
+        "totals": {
+          "seconds": 114.14139,
+          "n_input_tokens": 158968,
+          "n_cache_tokens": 142720,
+          "n_output_tokens": 5511,
+          "cost_usd": 0.0127172
+        }
+      },
+      {
+        "trial": "hierarchical-glass-overlaps--ben__s5GTzqi",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 160.201868,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 152.757776,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 129633,
+            "n_cache_tokens": 114048,
+            "n_output_tokens": 7657,
+            "cost_usd": 0.014586359999999998
+          }
+        ],
+        "totals": {
+          "seconds": 152.757776,
+          "n_input_tokens": 129633,
+          "n_cache_tokens": 114048,
+          "n_output_tokens": 7657,
+          "cost_usd": 0.014586359999999998
+        }
+      },
+      {
+        "trial": "hierarchical-glass-overlaps--ben__vSXRhft",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 141.547206,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 133.90289,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 128160,
+            "n_cache_tokens": 113792,
+            "n_output_tokens": 6670,
+            "cost_usd": 0.013153439999999999
+          }
+        ],
+        "totals": {
+          "seconds": 133.90289,
+          "n_input_tokens": 128160,
+          "n_cache_tokens": 113792,
+          "n_output_tokens": 6670,
+          "cost_usd": 0.013153439999999999
+        }
+      }
+    ],
+    "hierarchical-glass-overlaps--after-derivation": [
+      {
+        "trial": "hierarchical-glass-overlaps--aft__MnLDgUe",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 263.376786,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 170.895584,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 145397,
+            "n_cache_tokens": 127744,
+            "n_output_tokens": 8673,
+            "cost_usd": 0.01649308
+          },
+          {
+            "name": "repair",
+            "seconds": 83.404422,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 122219,
+            "n_cache_tokens": 106240,
+            "n_output_tokens": 3958,
+            "cost_usd": 0.0100702
+          }
+        ],
+        "totals": {
+          "seconds": 254.300006,
+          "n_input_tokens": 267616,
+          "n_cache_tokens": 233984,
+          "n_output_tokens": 12631,
+          "cost_usd": 0.02656328
+        }
+      },
+      {
+        "trial": "hierarchical-glass-overlaps--aft__g9mEYJE",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 334.78875,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 191.614397,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 137987,
+            "n_cache_tokens": 120064,
+            "n_output_tokens": 9863,
+            "cost_usd": 0.017821479999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 133.220465,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 224784,
+            "n_cache_tokens": 207488,
+            "n_output_tokens": 6497,
+            "cost_usd": 0.015405359999999998
+          }
+        ],
+        "totals": {
+          "seconds": 324.834862,
+          "n_input_tokens": 362771,
+          "n_cache_tokens": 327552,
+          "n_output_tokens": 16360,
+          "cost_usd": 0.033226839999999994
+        }
+      },
+      {
+        "trial": "hierarchical-glass-overlaps--aft__uD4n55D",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 225.477866,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 138.277498,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 124492,
+            "n_cache_tokens": 108800,
+            "n_output_tokens": 6985,
+            "cost_usd": 0.013696400000000001
+          },
+          {
+            "name": "repair",
+            "seconds": 78.383068,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 177308,
+            "n_cache_tokens": 158336,
+            "n_output_tokens": 3627,
+            "cost_usd": 0.011313519999999999
+          }
+        ],
+        "totals": {
+          "seconds": 216.66056600000002,
+          "n_input_tokens": 301800,
+          "n_cache_tokens": 267136,
+          "n_output_tokens": 10612,
+          "cost_usd": 0.025009919999999998
+        }
+      }
+    ],
+    "insulating-mhd-duct--benchmark": [
+      {
+        "trial": "insulating-mhd-duct--benchmark__CLtrW36",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 177.894858,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 169.655754,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 290414,
+            "n_cache_tokens": 258688,
+            "n_output_tokens": 8468,
+            "cost_usd": 0.021680559999999998
+          }
+        ],
+        "totals": {
+          "seconds": 169.655754,
+          "n_input_tokens": 290414,
+          "n_cache_tokens": 258688,
+          "n_output_tokens": 8468,
+          "cost_usd": 0.021680559999999998
+        }
+      },
+      {
+        "trial": "insulating-mhd-duct--benchmark__mLZUmE2",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 412.908613,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 404.078896,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 362992,
+            "n_cache_tokens": 331904,
+            "n_output_tokens": 18871,
+            "cost_usd": 0.03550088
+          }
+        ],
+        "totals": {
+          "seconds": 404.078896,
+          "n_input_tokens": 362992,
+          "n_cache_tokens": 331904,
+          "n_output_tokens": 18871,
+          "cost_usd": 0.03550088
+        }
+      },
+      {
+        "trial": "insulating-mhd-duct--benchmark__qjjsMxj",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 334.236606,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 325.480883,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 643203,
+            "n_cache_tokens": 599552,
+            "n_output_tokens": 16247,
+            "cost_usd": 0.040217640000000006
+          }
+        ],
+        "totals": {
+          "seconds": 325.480883,
+          "n_input_tokens": 643203,
+          "n_cache_tokens": 599552,
+          "n_output_tokens": 16247,
+          "cost_usd": 0.040217640000000006
+        }
+      }
+    ],
+    "insulating-mhd-duct--after-derivation": [
+      {
+        "trial": "insulating-mhd-duct--after-deriv__4f83dRk",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 608.584055,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 343.783155,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 577333,
+            "n_cache_tokens": 534656,
+            "n_output_tokens": 17163,
+            "cost_usd": 0.03982411999999999
+          },
+          {
+            "name": "repair",
+            "seconds": 254.376968,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 259342,
+            "n_cache_tokens": 237952,
+            "n_output_tokens": 13029,
+            "cost_usd": 0.024671839999999997
+          }
+        ],
+        "totals": {
+          "seconds": 598.160123,
+          "n_input_tokens": 836675,
+          "n_cache_tokens": 772608,
+          "n_output_tokens": 30192,
+          "cost_usd": 0.06449595999999999
+        }
+      },
+      {
+        "trial": "insulating-mhd-duct--after-deriv__Az8iLgW",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 648.724899,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 492.595187,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 466044,
+            "n_cache_tokens": 425344,
+            "n_output_tokens": 23603,
+            "cost_usd": 0.04497047999999999
+          },
+          {
+            "name": "repair",
+            "seconds": 146.328071,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 205333,
+            "n_cache_tokens": 185472,
+            "n_output_tokens": 7070,
+            "cost_usd": 0.01616564
+          }
+        ],
+        "totals": {
+          "seconds": 638.923258,
+          "n_input_tokens": 671377,
+          "n_cache_tokens": 610816,
+          "n_output_tokens": 30673,
+          "cost_usd": 0.06113611999999999
+        }
+      },
+      {
+        "trial": "insulating-mhd-duct--after-deriv__gxNYa7c",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 675.422645,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 410.173309,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 576720,
+            "n_cache_tokens": 539392,
+            "n_output_tokens": 20845,
+            "cost_usd": 0.04326744
+          },
+          {
+            "name": "repair",
+            "seconds": 254.820404,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 290488,
+            "n_cache_tokens": 264192,
+            "n_output_tokens": 12698,
+            "cost_usd": 0.02578064
+          }
+        ],
+        "totals": {
+          "seconds": 664.9937130000001,
+          "n_input_tokens": 867208,
+          "n_cache_tokens": 803584,
+          "n_output_tokens": 33543,
+          "cost_usd": 0.06904808
+        }
+      }
+    ],
+    "magnetic-tracer--benchmark": [
+      {
+        "trial": "magnetic-tracer--benchmark__52drgoy",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 420.489652,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 412.426734,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 940293,
+            "n_cache_tokens": 897920,
+            "n_output_tokens": 20695,
+            "cost_usd": 0.05126699999999999
+          }
+        ],
+        "totals": {
+          "seconds": 412.426734,
+          "n_input_tokens": 940293,
+          "n_cache_tokens": 897920,
+          "n_output_tokens": 20695,
+          "cost_usd": 0.05126699999999999
+        }
+      },
+      {
+        "trial": "magnetic-tracer--benchmark__RQTsGjN",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 323.558691,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 315.409351,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 894373,
+            "n_cache_tokens": 854528,
+            "n_output_tokens": 15180,
+            "cost_usd": 0.04327556000000001
+          }
+        ],
+        "totals": {
+          "seconds": 315.409351,
+          "n_input_tokens": 894373,
+          "n_cache_tokens": 854528,
+          "n_output_tokens": 15180,
+          "cost_usd": 0.04327556000000001
+        }
+      },
+      {
+        "trial": "magnetic-tracer--benchmark__fATa8pL",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 349.09361,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 340.91781,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 717718,
+            "n_cache_tokens": 682240,
+            "n_output_tokens": 16667,
+            "cost_usd": 0.04074079999999999
+          }
+        ],
+        "totals": {
+          "seconds": 340.91781,
+          "n_input_tokens": 717718,
+          "n_cache_tokens": 682240,
+          "n_output_tokens": 16667,
+          "cost_usd": 0.04074079999999999
+        }
+      }
+    ],
+    "magnetic-tracer--after-derivation": [
+      {
+        "trial": "magnetic-tracer--after-derivatio__3RV2TPB",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 866.432021,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 325.43815,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 408828,
+            "n_cache_tokens": 375936,
+            "n_output_tokens": 17095,
+            "cost_usd": 0.03461112
+          },
+          {
+            "name": "repair",
+            "seconds": 531.373812,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1039081,
+            "n_cache_tokens": 972800,
+            "n_output_tokens": 28021,
+            "cost_usd": 0.0663374
+          }
+        ],
+        "totals": {
+          "seconds": 856.811962,
+          "n_input_tokens": 1447909,
+          "n_cache_tokens": 1348736,
+          "n_output_tokens": 45116,
+          "cost_usd": 0.10094852000000001
+        }
+      },
+      {
+        "trial": "magnetic-tracer--after-derivatio__VhGUvX6",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 724.581057,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 384.032716,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 532491,
+            "n_cache_tokens": 488064,
+            "n_output_tokens": 19913,
+            "cost_usd": 0.042542279999999995
+          },
+          {
+            "name": "repair",
+            "seconds": 330.854796,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 893089,
+            "n_cache_tokens": 848128,
+            "n_output_tokens": 15989,
+            "cost_usd": 0.04514155999999999
+          }
+        ],
+        "totals": {
+          "seconds": 714.887512,
+          "n_input_tokens": 1425580,
+          "n_cache_tokens": 1336192,
+          "n_output_tokens": 35902,
+          "cost_usd": 0.08768383999999999
+        }
+      },
+      {
+        "trial": "magnetic-tracer--after-derivatio__zzxho4a",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1008.314506,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 481.050833,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 760453,
+            "n_cache_tokens": 714112,
+            "n_output_tokens": 25344,
+            "cost_usd": 0.05396324
+          },
+          {
+            "name": "repair",
+            "seconds": 516.41235,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 886056,
+            "n_cache_tokens": 840192,
+            "n_output_tokens": 27125,
+            "cost_usd": 0.05852664000000001
+          }
+        ],
+        "totals": {
+          "seconds": 997.463183,
+          "n_input_tokens": 1646509,
+          "n_cache_tokens": 1554304,
+          "n_output_tokens": 52469,
+          "cost_usd": 0.11248988000000001
+        }
+      }
+    ],
+    "reaction-diffusion--benchmark": [
+      {
+        "trial": "reaction-diffusion--benchmark__HGtnzbg",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 335.038947,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 326.257005,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 338062,
+            "n_cache_tokens": 309504,
+            "n_output_tokens": 16902,
+            "cost_usd": 0.03218408
+          }
+        ],
+        "totals": {
+          "seconds": 326.257005,
+          "n_input_tokens": 338062,
+          "n_cache_tokens": 309504,
+          "n_output_tokens": 16902,
+          "cost_usd": 0.03218408
+        }
+      },
+      {
+        "trial": "reaction-diffusion--benchmark__ax6CxmJ",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 332.531305,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 323.765566,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 452855,
+            "n_cache_tokens": 426112,
+            "n_output_tokens": 16523,
+            "cost_usd": 0.033698439999999996
+          }
+        ],
+        "totals": {
+          "seconds": 323.765566,
+          "n_input_tokens": 452855,
+          "n_cache_tokens": 426112,
+          "n_output_tokens": 16523,
+          "cost_usd": 0.033698439999999996
+        }
+      },
+      {
+        "trial": "reaction-diffusion--benchmark__ndVYFjr",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 232.381421,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 223.706699,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 347226,
+            "n_cache_tokens": 320768,
+            "n_output_tokens": 11114,
+            "cost_usd": 0.025043759999999998
+          }
+        ],
+        "totals": {
+          "seconds": 223.706699,
+          "n_input_tokens": 347226,
+          "n_cache_tokens": 320768,
+          "n_output_tokens": 11114,
+          "cost_usd": 0.025043759999999998
+        }
+      }
+    ],
+    "reaction-diffusion--after-derivation": [
+      {
+        "trial": "reaction-diffusion--after-deriva__F8QrosS",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 680.247712,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 307.253916,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 472845,
+            "n_cache_tokens": 420480,
+            "n_output_tokens": 16075,
+            "cost_usd": 0.0381726
+          },
+          {
+            "name": "repair",
+            "seconds": 360.126602,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 622357,
+            "n_cache_tokens": 576384,
+            "n_output_tokens": 17013,
+            "cost_usd": 0.04113787999999999
+          }
+        ],
+        "totals": {
+          "seconds": 667.3805179999999,
+          "n_input_tokens": 1095202,
+          "n_cache_tokens": 996864,
+          "n_output_tokens": 33088,
+          "cost_usd": 0.07931047999999999
+        }
+      },
+      {
+        "trial": "reaction-diffusion--after-deriva__Wwi4Vwb",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 628.813724,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.27531,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 297385,
+            "n_cache_tokens": 268672,
+            "n_output_tokens": 14722,
+            "cost_usd": 0.028782440000000003
+          },
+          {
+            "name": "repair",
+            "seconds": 334.219088,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 629386,
+            "n_cache_tokens": 596096,
+            "n_output_tokens": 16608,
+            "cost_usd": 0.03850952
+          }
+        ],
+        "totals": {
+          "seconds": 618.494398,
+          "n_input_tokens": 926771,
+          "n_cache_tokens": 864768,
+          "n_output_tokens": 31330,
+          "cost_usd": 0.06729196
+        }
+      },
+      {
+        "trial": "reaction-diffusion--after-deriva__ereu2Ei",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 658.622415,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 332.223003,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 287466,
+            "n_cache_tokens": 251520,
+            "n_output_tokens": 17488,
+            "cost_usd": 0.0332052
+          },
+          {
+            "name": "repair",
+            "seconds": 316.133036,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 324787,
+            "n_cache_tokens": 298112,
+            "n_output_tokens": 16431,
+            "cost_usd": 0.031014439999999997
+          }
+        ],
+        "totals": {
+          "seconds": 648.356039,
+          "n_input_tokens": 612253,
+          "n_cache_tokens": 549632,
+          "n_output_tokens": 33919,
+          "cost_usd": 0.06421964
+        }
+      }
+    ],
+    "ring-current-fluctuations--benchmark": [
+      {
+        "trial": "ring-current-fluctuations--bench__PYjiMgS",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 111.118451,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 102.765709,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 125583,
+            "n_cache_tokens": 112640,
+            "n_output_tokens": 4858,
+            "cost_usd": 0.010671
+          }
+        ],
+        "totals": {
+          "seconds": 102.765709,
+          "n_input_tokens": 125583,
+          "n_cache_tokens": 112640,
+          "n_output_tokens": 4858,
+          "cost_usd": 0.010671
+        }
+      },
+      {
+        "trial": "ring-current-fluctuations--bench__WhXN8sy",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 94.786812,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 86.379395,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 157684,
+            "n_cache_tokens": 141568,
+            "n_output_tokens": 4052,
+            "cost_usd": 0.01091696
+          }
+        ],
+        "totals": {
+          "seconds": 86.379395,
+          "n_input_tokens": 157684,
+          "n_cache_tokens": 141568,
+          "n_output_tokens": 4052,
+          "cost_usd": 0.01091696
+        }
+      },
+      {
+        "trial": "ring-current-fluctuations--bench__rH7XYHG",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 123.982464,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 115.579727,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 115215,
+            "n_cache_tokens": 102528,
+            "n_output_tokens": 5641,
+            "cost_usd": 0.011357159999999998
+          }
+        ],
+        "totals": {
+          "seconds": 115.579727,
+          "n_input_tokens": 115215,
+          "n_cache_tokens": 102528,
+          "n_output_tokens": 5641,
+          "cost_usd": 0.011357159999999998
+        }
+      }
+    ],
+    "ring-current-fluctuations--after-derivation": [
+      {
+        "trial": "ring-current-fluctuations--after__7y5ZvAb",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 302.341891,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 215.903361,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 236940,
+            "n_cache_tokens": 212736,
+            "n_output_tokens": 11176,
+            "cost_usd": 0.022506719999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 76.381991,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 117814,
+            "n_cache_tokens": 106624,
+            "n_output_tokens": 3452,
+            "cost_usd": 0.00851288
+          }
+        ],
+        "totals": {
+          "seconds": 292.285352,
+          "n_input_tokens": 354754,
+          "n_cache_tokens": 319360,
+          "n_output_tokens": 14628,
+          "cost_usd": 0.031019599999999998
+        }
+      },
+      {
+        "trial": "ring-current-fluctuations--after__X5eCjaP",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 243.198613,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 180.554853,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 327872,
+            "n_cache_tokens": 306432,
+            "n_output_tokens": 8683,
+            "cost_usd": 0.02083624
+          },
+          {
+            "name": "repair",
+            "seconds": 52.500561,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 79391,
+            "n_cache_tokens": 69504,
+            "n_output_tokens": 2244,
+            "cost_usd": 0.00606028
+          }
+        ],
+        "totals": {
+          "seconds": 233.055414,
+          "n_input_tokens": 407263,
+          "n_cache_tokens": 375936,
+          "n_output_tokens": 10927,
+          "cost_usd": 0.02689652
+        }
+      },
+      {
+        "trial": "ring-current-fluctuations--after__wBUBj8B",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 245.411231,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 179.047328,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 186614,
+            "n_cache_tokens": 163072,
+            "n_output_tokens": 9127,
+            "cost_usd": 0.018922239999999996
+          },
+          {
+            "name": "repair",
+            "seconds": 56.420267,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 110923,
+            "n_cache_tokens": 101504,
+            "n_output_tokens": 2430,
+            "cost_usd": 0.006829879999999998
+          }
+        ],
+        "totals": {
+          "seconds": 235.467595,
+          "n_input_tokens": 297537,
+          "n_cache_tokens": 264576,
+          "n_output_tokens": 11557,
+          "cost_usd": 0.025752119999999996
+        }
+      }
+    ],
+    "rotating-reservoir--benchmark": [
+      {
+        "trial": "rotating-reservoir--benchmark__RBCNjgd",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 408.073179,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 396.738766,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 403240,
+            "n_cache_tokens": 371840,
+            "n_output_tokens": 20542,
+            "cost_usd": 0.0383672
+          }
+        ],
+        "totals": {
+          "seconds": 396.738766,
+          "n_input_tokens": 403240,
+          "n_cache_tokens": 371840,
+          "n_output_tokens": 20542,
+          "cost_usd": 0.0383672
+        }
+      },
+      {
+        "trial": "rotating-reservoir--benchmark__k6NHHNL",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 391.42971,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 381.699502,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 572288,
+            "n_cache_tokens": 527616,
+            "n_output_tokens": 19486,
+            "cost_usd": 0.04286992
+          }
+        ],
+        "totals": {
+          "seconds": 381.699502,
+          "n_input_tokens": 572288,
+          "n_cache_tokens": 527616,
+          "n_output_tokens": 19486,
+          "cost_usd": 0.04286992
+        }
+      },
+      {
+        "trial": "rotating-reservoir--benchmark__zcammEd",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 351.558383,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 330.481704,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 455517,
+            "n_cache_tokens": 425600,
+            "n_output_tokens": 14674,
+            "cost_usd": 0.03210419999999999
+          }
+        ],
+        "totals": {
+          "seconds": 330.481704,
+          "n_input_tokens": 455517,
+          "n_cache_tokens": 425600,
+          "n_output_tokens": 14674,
+          "cost_usd": 0.03210419999999999
+        }
+      }
+    ],
+    "rotating-reservoir--after-derivation": [
+      {
+        "trial": "rotating-reservoir--after-deriva__QnaEqdx",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 591.018812,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 189.5339,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 198876,
+            "n_cache_tokens": 178176,
+            "n_output_tokens": 9423,
+            "cost_usd": 0.01901112
+          },
+          {
+            "name": "repair",
+            "seconds": 391.135299,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 530136,
+            "n_cache_tokens": 488064,
+            "n_output_tokens": 19999,
+            "cost_usd": 0.04217448000000001
+          }
+        ],
+        "totals": {
+          "seconds": 580.6691989999999,
+          "n_input_tokens": 729012,
+          "n_cache_tokens": 666240,
+          "n_output_tokens": 29422,
+          "cost_usd": 0.06118560000000001
+        }
+      },
+      {
+        "trial": "rotating-reservoir--after-deriva__eyTngau",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 588.549013,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 194.804318,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 142838,
+            "n_cache_tokens": 124032,
+            "n_output_tokens": 10127,
+            "cost_usd": 0.01839424
+          },
+          {
+            "name": "repair",
+            "seconds": 375.700099,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 371441,
+            "n_cache_tokens": 336768,
+            "n_output_tokens": 19325,
+            "cost_usd": 0.036859960000000004
+          }
+        ],
+        "totals": {
+          "seconds": 570.504417,
+          "n_input_tokens": 514279,
+          "n_cache_tokens": 460800,
+          "n_output_tokens": 29452,
+          "cost_usd": 0.0552542
+        }
+      },
+      {
+        "trial": "rotating-reservoir--after-deriva__sNgu9TV",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 712.916198,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 220.306731,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 377139,
+            "n_cache_tokens": 339584,
+            "n_output_tokens": 11278,
+            "cost_usd": 0.027836279999999994
+          },
+          {
+            "name": "repair",
+            "seconds": 476.505436,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 783057,
+            "n_cache_tokens": 739072,
+            "n_output_tokens": 21773,
+            "cost_usd": 0.049706040000000014
+          }
+        ],
+        "totals": {
+          "seconds": 696.812167,
+          "n_input_tokens": 1160196,
+          "n_cache_tokens": 1078656,
+          "n_output_tokens": 33051,
+          "cost_usd": 0.07754232000000001
+        }
+      }
+    ],
+    "single-file-memory--benchmark": [
+      {
+        "trial": "single-file-memory--benchmark__fV7CPaZ",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 76.335446,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 68.672198,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 75331,
+            "n_cache_tokens": 66176,
+            "n_output_tokens": 3179,
+            "cost_usd": 0.006969319999999999
+          }
+        ],
+        "totals": {
+          "seconds": 68.672198,
+          "n_input_tokens": 75331,
+          "n_cache_tokens": 66176,
+          "n_output_tokens": 3179,
+          "cost_usd": 0.006969319999999999
+        }
+      },
+      {
+        "trial": "single-file-memory--benchmark__nFHhaFL",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 67.94232,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 60.139344,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 72942,
+            "n_cache_tokens": 65920,
+            "n_output_tokens": 2707,
+            "cost_usd": 0.005971199999999999
+          }
+        ],
+        "totals": {
+          "seconds": 60.139344,
+          "n_input_tokens": 72942,
+          "n_cache_tokens": 65920,
+          "n_output_tokens": 2707,
+          "cost_usd": 0.005971199999999999
+        }
+      },
+      {
+        "trial": "single-file-memory--benchmark__pDs28Es",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 82.961148,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 75.182661,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 76672,
+            "n_cache_tokens": 68480,
+            "n_output_tokens": 3436,
+            "cost_usd": 0.007131199999999999
+          }
+        ],
+        "totals": {
+          "seconds": 75.182661,
+          "n_input_tokens": 76672,
+          "n_cache_tokens": 68480,
+          "n_output_tokens": 3436,
+          "cost_usd": 0.007131199999999999
+        }
+      }
+    ],
+    "single-file-memory--after-derivation": [
+      {
+        "trial": "single-file-memory--after-deriva__MGwj5yc",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 329.97109,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 252.643944,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 152481,
+            "n_cache_tokens": 132096,
+            "n_output_tokens": 13242,
+            "cost_usd": 0.022609320000000002
+          },
+          {
+            "name": "repair",
+            "seconds": 67.942241,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 81041,
+            "n_cache_tokens": 71424,
+            "n_output_tokens": 3150,
+            "cost_usd": 0.00713188
+          }
+        ],
+        "totals": {
+          "seconds": 320.586185,
+          "n_input_tokens": 233522,
+          "n_cache_tokens": 203520,
+          "n_output_tokens": 16392,
+          "cost_usd": 0.029741200000000002
+        }
+      },
+      {
+        "trial": "single-file-memory--after-deriva__NBrH26U",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 235.217252,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 160.643526,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 144099,
+            "n_cache_tokens": 128128,
+            "n_output_tokens": 8173,
+            "cost_usd": 0.01556436
+          },
+          {
+            "name": "repair",
+            "seconds": 65.195139,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 102430,
+            "n_cache_tokens": 91648,
+            "n_output_tokens": 2856,
+            "cost_usd": 0.007416560000000001
+          }
+        ],
+        "totals": {
+          "seconds": 225.838665,
+          "n_input_tokens": 246529,
+          "n_cache_tokens": 219776,
+          "n_output_tokens": 11029,
+          "cost_usd": 0.022980920000000002
+        }
+      },
+      {
+        "trial": "single-file-memory--after-deriva__hj9uf7x",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 532.137689,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 348.077116,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 250033,
+            "n_cache_tokens": 223104,
+            "n_output_tokens": 17532,
+            "cost_usd": 0.03088628
+          },
+          {
+            "name": "repair",
+            "seconds": 174.934944,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 206568,
+            "n_cache_tokens": 188160,
+            "n_output_tokens": 8726,
+            "cost_usd": 0.017916
+          }
+        ],
+        "totals": {
+          "seconds": 523.01206,
+          "n_input_tokens": 456601,
+          "n_cache_tokens": 411264,
+          "n_output_tokens": 26258,
+          "cost_usd": 0.04880228
+        }
+      }
+    ],
+    "superconducting-heat--benchmark": [
+      {
+        "trial": "superconducting-heat--benchmark__HR2znxs",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 271.64143,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 249.508648,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 669027,
+            "n_cache_tokens": 633216,
+            "n_output_tokens": 11688,
+            "cost_usd": 0.03385212000000001
+          }
+        ],
+        "totals": {
+          "seconds": 249.508648,
+          "n_input_tokens": 669027,
+          "n_cache_tokens": 633216,
+          "n_output_tokens": 11688,
+          "cost_usd": 0.03385212000000001
+        }
+      },
+      {
+        "trial": "superconducting-heat--benchmark__J5zvPae",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 469.341197,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 448.284523,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 1380591,
+            "n_cache_tokens": 1319040,
+            "n_output_tokens": 22847,
+            "cost_usd": 0.06610739999999998
+          }
+        ],
+        "totals": {
+          "seconds": 448.284523,
+          "n_input_tokens": 1380591,
+          "n_cache_tokens": 1319040,
+          "n_output_tokens": 22847,
+          "cost_usd": 0.06610739999999998
+        }
+      },
+      {
+        "trial": "superconducting-heat--benchmark__UM6rCW6",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 344.989481,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 323.077171,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 757569,
+            "n_cache_tokens": 713984,
+            "n_output_tokens": 16078,
+            "cost_usd": 0.04229028
+          }
+        ],
+        "totals": {
+          "seconds": 323.077171,
+          "n_input_tokens": 757569,
+          "n_cache_tokens": 713984,
+          "n_output_tokens": 16078,
+          "cost_usd": 0.04229028
+        }
+      }
+    ],
+    "superconducting-heat--after-derivation": [
+      {
+        "trial": "superconducting-heat--after-deri__bwx5EwB",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1050.576823,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 455.079044,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 281036,
+            "n_cache_tokens": 236032,
+            "n_output_tokens": 24558,
+            "cost_usd": 0.04319104
+          },
+          {
+            "name": "repair",
+            "seconds": 573.345218,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1881517,
+            "n_cache_tokens": 1812224,
+            "n_output_tokens": 29356,
+            "cost_usd": 0.08533027999999998
+          }
+        ],
+        "totals": {
+          "seconds": 1028.424262,
+          "n_input_tokens": 2162553,
+          "n_cache_tokens": 2048256,
+          "n_output_tokens": 53914,
+          "cost_usd": 0.12852132
+        }
+      },
+      {
+        "trial": "superconducting-heat--after-deri__fZpQdBT",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1044.669701,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 430.742723,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 232189,
+            "n_cache_tokens": 190592,
+            "n_output_tokens": 23083,
+            "cost_usd": 0.03983084
+          },
+          {
+            "name": "repair",
+            "seconds": 591.331299,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 2789093,
+            "n_cache_tokens": 2708992,
+            "n_output_tokens": 29162,
+            "cost_usd": 0.10519444000000003
+          }
+        ],
+        "totals": {
+          "seconds": 1022.074022,
+          "n_input_tokens": 3021282,
+          "n_cache_tokens": 2899584,
+          "n_output_tokens": 52245,
+          "cost_usd": 0.14502528000000003
+        }
+      },
+      {
+        "trial": "superconducting-heat--after-deri__zdwu78o",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 998.596278,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 528.426207,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 1660497,
+            "n_cache_tokens": 1602176,
+            "n_output_tokens": 27000,
+            "cost_usd": 0.07610772
+          },
+          {
+            "name": "repair",
+            "seconds": 448.035972,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1436877,
+            "n_cache_tokens": 1384832,
+            "n_output_tokens": 21477,
+            "cost_usd": 0.06387804
+          }
+        ],
+        "totals": {
+          "seconds": 976.462179,
+          "n_input_tokens": 3097374,
+          "n_cache_tokens": 2987008,
+          "n_output_tokens": 48477,
+          "cost_usd": 0.13998576000000001
+        }
+      }
+    ],
+    "swirling-heat-tails--benchmark": [
+      {
+        "trial": "swirling-heat-tails--benchmark__ffQ6eVv",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 140.439002,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 132.561092,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 153454,
+            "n_cache_tokens": 134656,
+            "n_output_tokens": 6545,
+            "cost_usd": 0.01430672
+          }
+        ],
+        "totals": {
+          "seconds": 132.561092,
+          "n_input_tokens": 153454,
+          "n_cache_tokens": 134656,
+          "n_output_tokens": 6545,
+          "cost_usd": 0.01430672
+        }
+      },
+      {
+        "trial": "swirling-heat-tails--benchmark__kf6p2L8",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 92.380051,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 84.530164,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 102761,
+            "n_cache_tokens": 90240,
+            "n_output_tokens": 4050,
+            "cost_usd": 0.009169
+          }
+        ],
+        "totals": {
+          "seconds": 84.530164,
+          "n_input_tokens": 102761,
+          "n_cache_tokens": 90240,
+          "n_output_tokens": 4050,
+          "cost_usd": 0.009169
+        }
+      },
+      {
+        "trial": "swirling-heat-tails--benchmark__zFk7fR7",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 400.385103,
+        "steps": [
+          {
+            "name": "baseline",
+            "seconds": 392.484529,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": null,
+            "handoff": null,
+            "n_input_tokens": 401578,
+            "n_cache_tokens": 369408,
+            "n_output_tokens": 20701,
+            "cost_usd": 0.03866336
+          }
+        ],
+        "totals": {
+          "seconds": 392.484529,
+          "n_input_tokens": 401578,
+          "n_cache_tokens": 369408,
+          "n_output_tokens": 20701,
+          "cost_usd": 0.03866336
+        }
+      }
+    ],
+    "swirling-heat-tails--after-derivation": [
+      {
+        "trial": "swirling-heat-tails--after-deriv__2uGTbgJ",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 454.486349,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 390.268605,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 167738,
+            "n_cache_tokens": 138880,
+            "n_output_tokens": 20783,
+            "cost_usd": 0.0334888
+          },
+          {
+            "name": "repair",
+            "seconds": 54.809664,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 94729,
+            "n_cache_tokens": 80256,
+            "n_output_tokens": 2415,
+            "cost_usd": 0.007397719999999999
+          }
+        ],
+        "totals": {
+          "seconds": 445.078269,
+          "n_input_tokens": 262467,
+          "n_cache_tokens": 219136,
+          "n_output_tokens": 23198,
+          "cost_usd": 0.040886519999999996
+        }
+      },
+      {
+        "trial": "swirling-heat-tails--after-deriv__LVuv2YL",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 302.336768,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 235.951614,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 200107,
+            "n_cache_tokens": 175360,
+            "n_output_tokens": 12288,
+            "cost_usd": 0.0232022
+          },
+          {
+            "name": "repair",
+            "seconds": 57.019818,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 80054,
+            "n_cache_tokens": 70912,
+            "n_output_tokens": 2479,
+            "cost_usd": 0.00622144
+          }
+        ],
+        "totals": {
+          "seconds": 292.971432,
+          "n_input_tokens": 280161,
+          "n_cache_tokens": 246272,
+          "n_output_tokens": 14767,
+          "cost_usd": 0.02942364
+        }
+      },
+      {
+        "trial": "swirling-heat-tails--after-deriv__SyKZJC4",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 360.08755,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.035225,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 233039,
+            "n_cache_tokens": 206592,
+            "n_output_tokens": 14812,
+            "cost_usd": 0.027195639999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 66.687325,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 96498,
+            "n_cache_tokens": 86528,
+            "n_output_tokens": 3055,
+            "cost_usd": 0.00739056
+          }
+        ],
+        "totals": {
+          "seconds": 350.72255,
+          "n_input_tokens": 329537,
+          "n_cache_tokens": 293120,
+          "n_output_tokens": 17867,
+          "cost_usd": 0.0345862
+        }
+      }
+    ]
+  }
+}

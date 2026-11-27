@@ -24,6 +24,9 @@ To compare the original general hint with the two-shot workflow across all
 13 roster tasks, run `python3 run_hint_placement.py --all-tasks --conditions benchmark after-derivation`.
 This runs three attempts per task and condition, for 78 trials. The summary
 includes the difference in pass rates against the benchmark condition.
+The [full-roster results](results/hint-placement-all-20261127/README.md) record
+7/39 two-shot passes versus 4/39 with the original hint, at 2.87 times the
+median agent time.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

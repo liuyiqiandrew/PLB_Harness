@@ -1,0 +1,686 @@
+{
+  "created_at": "2026-11-27T06:11:17.728895+00:00",
+  "image_template": "physlitebench-hints-20261127:{task}",
+  "images": {
+    "entropy-anomaly": {
+      "tag": "physlitebench-hints-20261127:entropy-anomaly",
+      "public_sha256": {
+        "model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:791ad60b3471140bbff027f7c11625ed232952cb008014aded45b115286df7f6",
+      "verified": true,
+      "verification": {
+        "task": "entropy-anomaly",
+        "public_sha256": {
+          "model.py": "3518cf8644e27be47c902789730912939499b529b5b470e19dc2914045e309a2",
+          "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4",
+          "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+          "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "finite-ion-cloud": {
+      "tag": "physlitebench-hints-20261127:finite-ion-cloud",
+      "public_sha256": {
+        "model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:58b02e7a526e6786804afe2452b1fdc46c618cd76ac4a48b6fd65e70be396824",
+      "verified": true,
+      "verification": {
+        "task": "finite-ion-cloud",
+        "public_sha256": {
+          "model.py": "23b294599c3ed5516834c61252eac1735a9c82c20155e45008f9b2425b8a6f91",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+          "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "finite-layer-phoresis": {
+      "tag": "physlitebench-hints-20261127:finite-layer-phoresis",
+      "public_sha256": {
+        "model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:b08f50bae00840960b612bfb24a4ea63340c57aabae7a4a959caae325105c93a",
+      "verified": true,
+      "verification": {
+        "task": "finite-layer-phoresis",
+        "public_sha256": {
+          "model.py": "eda59f20e4650467bf4c12c380c53bc9ea1f4418727cadc92dd5682ceea9b629",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+          "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "hard-rod-current": {
+      "tag": "physlitebench-hints-20261127:hard-rod-current",
+      "public_sha256": {
+        "model.py": "6e30faf4748ba885e1cc2a978d36d37064b40e7cc4f71e65b2aedaadf084e4b4",
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:55e22678060a705f4a080b11139b9e1ce425482362631b57e53959956efee458",
+      "verified": true,
+      "verification": {
+        "task": "hard-rod-current",
+        "public_sha256": {
+          "model.py": "6e30faf4748ba885e1cc2a978d36d37064b40e7cc4f71e65b2aedaadf084e4b4",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+          "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "hierarchical-glass-overlaps": {
+      "tag": "physlitebench-hints-20261127:hierarchical-glass-overlaps",
+      "public_sha256": {
+        "model.py": "92af6881b56c59e99247dd1fea2e677fc878f0ee322d5ef95df59c5ea044f88f",
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082"
+      },
+      "source_dockerfile_sha256": "ecd573d100c1988f0f7046b825270c6c3e36b947589b9a87291a72eb69e5a4af",
+      "build_dockerfile_sha256": "445331be7841648ad4574d6a24a5fbf148fd76db164243d4abc41b45eaaf4d18",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:ae31be7f960e37be1f9ffdae3805471a92e42b0fcdfc404968b9bced4935e940",
+      "verified": true,
+      "verification": {
+        "task": "hierarchical-glass-overlaps",
+        "public_sha256": {
+          "model.py": "92af6881b56c59e99247dd1fea2e677fc878f0ee322d5ef95df59c5ea044f88f",
+          "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d",
+          "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+          "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "NUMEXPR_NUM_THREADS=1",
+        "VECLIB_MAXIMUM_THREADS=1"
+      ]
+    },
+    "insulating-mhd-duct": {
+      "tag": "physlitebench-hints-20261127:insulating-mhd-duct",
+      "public_sha256": {
+        "model.py": "2431da51b03090cd5b60b62deae876d696984a5688e0098e1226113131c3f6f6",
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:6e542eacf2662c7703f6f119735a86538969b675bee1b6f42db22c45a8288bc6",
+      "verified": true,
+      "verification": {
+        "task": "insulating-mhd-duct",
+        "public_sha256": {
+          "model.py": "2431da51b03090cd5b60b62deae876d696984a5688e0098e1226113131c3f6f6",
+          "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1",
+          "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+          "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "magnetic-tracer": {
+      "tag": "physlitebench-hints-20261127:magnetic-tracer",
+      "public_sha256": {
+        "model.py": "3915c393ad00792063acaf1cdc45445c19996655c458289f51ecf8101450ebe9",
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f"
+      },
+      "source_dockerfile_sha256": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+      "build_dockerfile_sha256": "2a54700b8e9b1a7b94cb14435177067977d0a105557fed1af7fd63ea5788db91",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:cc4f7c3b69b6567eea090f9779d126bbe7210894eee5cbbab6de9247053a1d7d",
+      "verified": true,
+      "verification": {
+        "task": "magnetic-tracer",
+        "public_sha256": {
+          "model.py": "3915c393ad00792063acaf1cdc45445c19996655c458289f51ecf8101450ebe9",
+          "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658",
+          "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+          "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {},
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+      ]
+    },
+    "reaction-diffusion": {
+      "tag": "physlitebench-hints-20261127:reaction-diffusion",
+      "public_sha256": {
+        "model.py": "973fe3433ff0275c6883d71be7e815c8714ac8baa4a798d3505164e73c086b08",
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431"
+      },
+      "source_dockerfile_sha256": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+      "build_dockerfile_sha256": "2a54700b8e9b1a7b94cb14435177067977d0a105557fed1af7fd63ea5788db91",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:6f14acd592d4ae021ca03109b75ecf9ce9cc4e4daa4c1fb56b4eb856a59db994",
+      "verified": true,
+      "verification": {
+        "task": "reaction-diffusion",
+        "public_sha256": {
+          "model.py": "973fe3433ff0275c6883d71be7e815c8714ac8baa4a798d3505164e73c086b08",
+          "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9",
+          "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+          "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {},
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+      ]
+    },
+    "ring-current-fluctuations": {
+      "tag": "physlitebench-hints-20261127:ring-current-fluctuations",
+      "public_sha256": {
+        "model.py": "313543b6839140787d606b8ccdf93c835cd8e98c6341126f590b09a192a4b6a8",
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24"
+      },
+      "source_dockerfile_sha256": "98d640471edaaab70bafe7e27ab4023a1e1de11cf20e08196ee32a2abc93716b",
+      "build_dockerfile_sha256": "2a54700b8e9b1a7b94cb14435177067977d0a105557fed1af7fd63ea5788db91",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:a5efa531b32567be984789a880d88c22e3b75d44279e858e9835f2d235602a20",
+      "verified": true,
+      "verification": {
+        "task": "ring-current-fluctuations",
+        "public_sha256": {
+          "model.py": "313543b6839140787d606b8ccdf93c835cd8e98c6341126f590b09a192a4b6a8",
+          "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1",
+          "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+          "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {},
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+      ]
+    },
+    "rotating-reservoir": {
+      "tag": "physlitebench-hints-20261127:rotating-reservoir",
+      "public_sha256": {
+        "model.py": "99af073382f958df49fe7615349c1cf73e5f41241d58a51bdda7214601bbc6b7",
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:71c447d8e7206c76991ed1b3b00837a6cc6676e499c8d7e09edcd0510ae6bf70",
+      "verified": true,
+      "verification": {
+        "task": "rotating-reservoir",
+        "public_sha256": {
+          "model.py": "99af073382f958df49fe7615349c1cf73e5f41241d58a51bdda7214601bbc6b7",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+          "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "single-file-memory": {
+      "tag": "physlitebench-hints-20261127:single-file-memory",
+      "public_sha256": {
+        "model.py": "8996ca7a4dc3137d8102d027bcfc1393811bd73d60aa53e656c820f261d71a3c",
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:90d270fdaec18ce570571866c7e79171deec7f9f1385ab10b91eaa2ce977cbb2",
+      "verified": true,
+      "verification": {
+        "task": "single-file-memory",
+        "public_sha256": {
+          "model.py": "8996ca7a4dc3137d8102d027bcfc1393811bd73d60aa53e656c820f261d71a3c",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+          "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "superconducting-heat": {
+      "tag": "physlitebench-hints-20261127:superconducting-heat",
+      "public_sha256": {
+        "model.py": "5b00879b4ed9aaf119511a85cf77e5b71a3a21bbefb5bbc84f241a6339528932",
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:b9198a1e212ae865b11864817c1565a007da0aa40fdb34d582e569c5dc87581c",
+      "verified": true,
+      "verification": {
+        "task": "superconducting-heat",
+        "public_sha256": {
+          "model.py": "5b00879b4ed9aaf119511a85cf77e5b71a3a21bbefb5bbc84f241a6339528932",
+          "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e",
+          "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+          "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    },
+    "swirling-heat-tails": {
+      "tag": "physlitebench-hints-20261127:swirling-heat-tails",
+      "public_sha256": {
+        "model.py": "fc2ef2104bb4a90be240cf6c6e6dee4fbef62f857a6f5c37aab6ed0e92474aa6",
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c"
+      },
+      "source_dockerfile_sha256": "375a34ee073c6cb5cb31cf35811cf0ae93156f315efd3747575b06fb97deeb70",
+      "build_dockerfile_sha256": "0941cfd961f979bcf56d27c6d6b53c857b3fe87c629d98b0645ad0bc1e9c721c",
+      "source_dockerfile": "FROM python:3.13-slim-bookworm\nCOPY --from=ghcr.io/astral-sh/uv:0.12.5 /uv /usr/local/bin/uv\nRUN uv pip install --system --no-cache numpy==2.3.3 scipy==1.16.3 pytest==8.4.2\nENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\nWORKDIR /app\nCOPY README.md model.py test_public.py ./\nCOPY data/ ./data/\n",
+      "base_image": "physlitebench-audit-20261120:runtime-matched",
+      "base_image_id": "sha256:aa1a2254d0364de13d466b575aa7ed1ac68d3d4bc5a7125fac0d06e41f33d8df",
+      "image_id": "sha256:c3b7466d010c18519b572c1be55b8b59a810137b10fdb6244118a1b116bcc01e",
+      "verified": true,
+      "verification": {
+        "task": "swirling-heat-tails",
+        "public_sha256": {
+          "model.py": "fc2ef2104bb4a90be240cf6c6e6dee4fbef62f857a6f5c37aab6ed0e92474aa6",
+          "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9",
+          "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+          "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c"
+        },
+        "versions": {
+          "numpy": "2.3.3",
+          "scipy": "1.16.3",
+          "pytest": "8.4.2"
+        },
+        "codex_version": "codex-cli 0.154.0",
+        "environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "absent_private_paths": [
+          "/tests",
+          "/solution",
+          "/solutions",
+          "/app/hint.md",
+          "/app/AUTHOR.md",
+          "/root/.codex/auth.json",
+          "/tmp/codex-home/auth.json"
+        ],
+        "verified": true
+      },
+      "image_environment": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "PYTHON_VERSION=3.13.16",
+        "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1"
+      ]
+    }
+  }
+}

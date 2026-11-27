@@ -42,6 +42,8 @@ earlier grades are omitted. Review allows 600 seconds, including five seconds
 for cleanup. The summary pairs each new grade with its original two-shot
 grade and counts hidden-grade fixes and regressions. Use `--prepare DIR` to
 stage the run or `--summarize DIR` to read its results.
+The [fresh-review results](results/fresh-review-all-20261127/README.md) record
+13/39 passes, up from 7/39, with six fixes and no regressions.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

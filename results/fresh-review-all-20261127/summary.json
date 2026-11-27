@@ -1,0 +1,3964 @@
+{
+  "complete": true,
+  "created_at": "2026-11-27T15:44:05.380687+00:00",
+  "source_batch": "/Users/andrewliu/Documents/Courses/AI_Agent/project2/PhysLiteBench/jobs/hint-placement-all-20261127",
+  "plan_sha256": "8d7ff3cbcdb3a7c891a30791030e1ddfeaab91a8cf0d91320eb3e40a5c5f9d14",
+  "frozen_source_files_checked": 840,
+  "verification_errors": [],
+  "overall": {
+    "before": {
+      "planned": 39,
+      "recorded": 39,
+      "on_time_passes": 7,
+      "hidden_passes": 7,
+      "hidden_pass_rate": 0.1794871794871795,
+      "on_time_pass_rate": 0.1794871794871795,
+      "outcomes": {
+        "fail": 32,
+        "pass": 7
+      },
+      "agent_seconds": {
+        "median": 523.01206,
+        "recorded": 39,
+        "missing": 0
+      }
+    },
+    "after": {
+      "planned": 39,
+      "recorded": 39,
+      "on_time_passes": 13,
+      "hidden_passes": 13,
+      "hidden_pass_rate": 0.3333333333333333,
+      "on_time_pass_rate": 0.3333333333333333,
+      "outcomes": {
+        "pass": 13,
+        "fail": 26
+      },
+      "agent_seconds": {
+        "median": 305.980101,
+        "recorded": 39,
+        "missing": 0
+      }
+    },
+    "hidden_delta_percentage_points": 15.384615,
+    "on_time_delta_percentage_points": 15.384615,
+    "fixed": 6,
+    "regressed": 0,
+    "kept_pass": 7,
+    "kept_fail": 26,
+    "combined_agent_seconds_median": 885.047597
+  },
+  "original_hint": {
+    "planned": 39,
+    "recorded": 39,
+    "on_time_passes": 4,
+    "hidden_passes": 4,
+    "hidden_pass_rate": 0.10256410256410256,
+    "on_time_pass_rate": 0.10256410256410256,
+    "outcomes": {
+      "pass": 4,
+      "fail": 35
+    },
+    "agent_seconds": {
+      "median": 182.418045,
+      "recorded": 39,
+      "missing": 0
+    }
+  },
+  "per_task": {
+    "entropy-anomaly": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 623.826139,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 2,
+        "hidden_passes": 2,
+        "hidden_pass_rate": 0.6666666666666666,
+        "on_time_pass_rate": 0.6666666666666666,
+        "outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "agent_seconds": {
+          "median": 377.315923,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 66.666667,
+      "on_time_delta_percentage_points": 66.666667,
+      "fixed": 2,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 1,
+      "combined_agent_seconds_median": 1001.142062
+    },
+    "finite-ion-cloud": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 2,
+        "hidden_passes": 2,
+        "hidden_pass_rate": 0.6666666666666666,
+        "on_time_pass_rate": 0.6666666666666666,
+        "outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "agent_seconds": {
+          "median": 492.110946,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 3,
+        "hidden_passes": 3,
+        "hidden_pass_rate": 1.0,
+        "on_time_pass_rate": 1.0,
+        "outcomes": {
+          "pass": 3
+        },
+        "agent_seconds": {
+          "median": 315.439517,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 33.333333,
+      "on_time_delta_percentage_points": 33.333333,
+      "fixed": 1,
+      "regressed": 0,
+      "kept_pass": 2,
+      "kept_fail": 0,
+      "combined_agent_seconds_median": 803.560694
+    },
+    "finite-layer-phoresis": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 1,
+        "hidden_passes": 1,
+        "hidden_pass_rate": 0.3333333333333333,
+        "on_time_pass_rate": 0.3333333333333333,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "agent_seconds": {
+          "median": 335.564996,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 3,
+        "hidden_passes": 3,
+        "hidden_pass_rate": 1.0,
+        "on_time_pass_rate": 1.0,
+        "outcomes": {
+          "pass": 3
+        },
+        "agent_seconds": {
+          "median": 253.197618,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 66.666667,
+      "on_time_delta_percentage_points": 66.666667,
+      "fixed": 2,
+      "regressed": 0,
+      "kept_pass": 1,
+      "kept_fail": 0,
+      "combined_agent_seconds_median": 666.2100889999999
+    },
+    "hard-rod-current": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 332.59036100000003,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 265.585182,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 598.1755430000001
+    },
+    "hierarchical-glass-overlaps": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 254.300006,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 192.092601,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 446.392607
+    },
+    "insulating-mhd-duct": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 1,
+        "hidden_passes": 1,
+        "hidden_pass_rate": 0.3333333333333333,
+        "on_time_pass_rate": 0.3333333333333333,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "agent_seconds": {
+          "median": 638.923258,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 2,
+        "hidden_passes": 2,
+        "hidden_pass_rate": 0.6666666666666666,
+        "on_time_pass_rate": 0.6666666666666666,
+        "outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "agent_seconds": {
+          "median": 401.013444,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 33.333333,
+      "on_time_delta_percentage_points": 33.333333,
+      "fixed": 1,
+      "regressed": 0,
+      "kept_pass": 1,
+      "kept_fail": 1,
+      "combined_agent_seconds_median": 1039.936702
+    },
+    "magnetic-tracer": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 856.811962,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 438.28954,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 1295.101502
+    },
+    "reaction-diffusion": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 648.356039,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 253.933988,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 911.4721239999999
+    },
+    "ring-current-fluctuations": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 235.467595,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 119.076045,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 399.24014
+    },
+    "rotating-reservoir": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 580.6691989999999,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 387.049645,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 977.092044
+    },
+    "single-file-memory": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 2,
+        "hidden_passes": 2,
+        "hidden_pass_rate": 0.6666666666666666,
+        "on_time_pass_rate": 0.6666666666666666,
+        "outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "agent_seconds": {
+          "median": 320.586185,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 2,
+        "hidden_passes": 2,
+        "hidden_pass_rate": 0.6666666666666666,
+        "on_time_pass_rate": 0.6666666666666666,
+        "outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "agent_seconds": {
+          "median": 166.737269,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 2,
+      "kept_fail": 1,
+      "combined_agent_seconds_median": 437.742238
+    },
+    "superconducting-heat": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 1022.074022,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 0,
+        "hidden_passes": 0,
+        "hidden_pass_rate": 0.0,
+        "on_time_pass_rate": 0.0,
+        "outcomes": {
+          "fail": 3
+        },
+        "agent_seconds": {
+          "median": 427.525336,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 0,
+      "kept_fail": 3,
+      "combined_agent_seconds_median": 1442.830365
+    },
+    "swirling-heat-tails": {
+      "before": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 1,
+        "hidden_passes": 1,
+        "hidden_pass_rate": 0.3333333333333333,
+        "on_time_pass_rate": 0.3333333333333333,
+        "outcomes": {
+          "pass": 1,
+          "fail": 2
+        },
+        "agent_seconds": {
+          "median": 350.72255,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "after": {
+        "planned": 3,
+        "recorded": 3,
+        "on_time_passes": 1,
+        "hidden_passes": 1,
+        "hidden_pass_rate": 0.3333333333333333,
+        "on_time_pass_rate": 0.3333333333333333,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "agent_seconds": {
+          "median": 125.2762,
+          "recorded": 3,
+          "missing": 0
+        }
+      },
+      "hidden_delta_percentage_points": 0.0,
+      "on_time_delta_percentage_points": 0.0,
+      "fixed": 0,
+      "regressed": 0,
+      "kept_pass": 1,
+      "kept_fail": 2,
+      "combined_agent_seconds_median": 475.99875000000003
+    }
+  },
+  "trials": [
+    {
+      "trial": "entropy-anomaly--fresh-review-1__CNRLhar",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 488.953773,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 478.66114,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 817978,
+          "n_cache_tokens": 767616,
+          "n_output_tokens": 21537,
+          "cost_usd": 0.05126912
+        }
+      ],
+      "totals": {
+        "seconds": 478.66114,
+        "n_input_tokens": 817978,
+        "n_cache_tokens": 767616,
+        "n_output_tokens": 21537,
+        "cost_usd": 0.05126912
+      },
+      "cell": "entropy-anomaly--fresh-review-1",
+      "task": "entropy-anomaly",
+      "source_trial": "entropy-anomaly--after-derivatio__LjWzXJk",
+      "before": {
+        "trial": "entropy-anomaly--after-derivatio__LjWzXJk",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 504.256109,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 359.294736,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 311409,
+            "n_cache_tokens": 275712,
+            "n_output_tokens": 18982,
+            "cost_usd": 0.03543204
+          },
+          {
+            "name": "repair",
+            "seconds": 134.517142,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 254119,
+            "n_cache_tokens": 231680,
+            "n_output_tokens": 6339,
+            "cost_usd": 0.0167282
+          }
+        ],
+        "totals": {
+          "seconds": 493.811878,
+          "n_input_tokens": 565528,
+          "n_cache_tokens": 507392,
+          "n_output_tokens": 25321,
+          "cost_usd": 0.05216024
+        }
+      },
+      "result_path": "runs/entropy-anomaly--fresh-review-1__CNRLhar/result.json",
+      "result_sha256": "be759d3623d6932d6746a6e5e4ec72116d5cef997ad5f7267cf907c8b639c169",
+      "model_sha256": "1f3dd7e4ff9f3824ba09c3f0397aa2c63a7df20529b767c3cc496eea7de149fd",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/entropy-anomaly--fresh-review-1/before.py",
+      "after_model_file": "models/entropy-anomaly--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "4df85fbddb278201c22367462e92419f56fd0e033e44963bdc8641985d3b8de6",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "entropy-anomaly--fresh-review-2__eFaXhhw",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 353.677674,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 343.252075,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 424175,
+          "n_cache_tokens": 391680,
+          "n_output_tokens": 16859,
+          "cost_usd": 0.034563399999999994
+        }
+      ],
+      "totals": {
+        "seconds": 343.252075,
+        "n_input_tokens": 424175,
+        "n_cache_tokens": 391680,
+        "n_output_tokens": 16859,
+        "cost_usd": 0.034563399999999994
+      },
+      "cell": "entropy-anomaly--fresh-review-2",
+      "task": "entropy-anomaly",
+      "source_trial": "entropy-anomaly--after-derivatio__WUhTiaM",
+      "before": {
+        "trial": "entropy-anomaly--after-derivatio__WUhTiaM",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 752.522805,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 517.801592,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 459158,
+            "n_cache_tokens": 414336,
+            "n_output_tokens": 27131,
+            "cost_usd": 0.04980832
+          },
+          {
+            "name": "repair",
+            "seconds": 225.572667,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 454264,
+            "n_cache_tokens": 427008,
+            "n_output_tokens": 11154,
+            "cost_usd": 0.02737616
+          }
+        ],
+        "totals": {
+          "seconds": 743.374259,
+          "n_input_tokens": 913422,
+          "n_cache_tokens": 841344,
+          "n_output_tokens": 38285,
+          "cost_usd": 0.07718448
+        }
+      },
+      "result_path": "runs/entropy-anomaly--fresh-review-2__eFaXhhw/result.json",
+      "result_sha256": "a4ad7f3f67a946bfe3e73e1db263c98fb0fee448789d5d94ff9ebe22a106e8e5",
+      "model_sha256": "41265b445b9edab1957e5a269f844598205688b42a18fcc848996bcc1388879b",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/entropy-anomaly--fresh-review-2/before.py",
+      "after_model_file": "models/entropy-anomaly--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "108120e694736a0bcbd09b03b7320a8ae32d9cf92e4878b6dc442ac5369233af",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "entropy-anomaly--fresh-review-3__B3qSXNK",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 387.853777,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 377.315923,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 854641,
+          "n_cache_tokens": 815232,
+          "n_output_tokens": 18093,
+          "cost_usd": 0.04589804
+        }
+      ],
+      "totals": {
+        "seconds": 377.315923,
+        "n_input_tokens": 854641,
+        "n_cache_tokens": 815232,
+        "n_output_tokens": 18093,
+        "cost_usd": 0.04589804
+      },
+      "cell": "entropy-anomaly--fresh-review-3",
+      "task": "entropy-anomaly",
+      "source_trial": "entropy-anomaly--after-derivatio__afCL6yH",
+      "before": {
+        "trial": "entropy-anomaly--after-derivatio__afCL6yH",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 632.915717,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 431.181682,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 348927,
+            "n_cache_tokens": 309888,
+            "n_output_tokens": 22819,
+            "cost_usd": 0.04138836
+          },
+          {
+            "name": "repair",
+            "seconds": 192.644457,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 280030,
+            "n_cache_tokens": 253824,
+            "n_output_tokens": 9563,
+            "cost_usd": 0.021793279999999998
+          }
+        ],
+        "totals": {
+          "seconds": 623.826139,
+          "n_input_tokens": 628957,
+          "n_cache_tokens": 563712,
+          "n_output_tokens": 32382,
+          "cost_usd": 0.06318164
+        }
+      },
+      "result_path": "runs/entropy-anomaly--fresh-review-3__B3qSXNK/result.json",
+      "result_sha256": "490287b2ac0f37d5184369ec8e3968c282572fab26af4a731662db2e60853c85",
+      "model_sha256": "5569919aa12250a12d5767f3b841b325138e6cb3eb772af6a88637febee7a212",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/entropy-anomaly--fresh-review-3/before.py",
+      "after_model_file": "models/entropy-anomaly--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "b4d1cd423c691273b2e83b4d086efffe53db98af825989e926e76c6de0df6a0d",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-ion-cloud--fresh-review-1__poVRPVc",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 326.663972,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 311.449748,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 463986,
+          "n_cache_tokens": 427264,
+          "n_output_tokens": 11286,
+          "cost_usd": 0.029432879999999998
+        }
+      ],
+      "totals": {
+        "seconds": 311.449748,
+        "n_input_tokens": 463986,
+        "n_cache_tokens": 427264,
+        "n_output_tokens": 11286,
+        "cost_usd": 0.029432879999999998
+      },
+      "cell": "finite-ion-cloud--fresh-review-1",
+      "task": "finite-ion-cloud",
+      "source_trial": "finite-ion-cloud--after-derivati__QxKc348",
+      "before": {
+        "trial": "finite-ion-cloud--after-derivati__QxKc348",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 503.153775,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 214.062849,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 170769,
+            "n_cache_tokens": 149888,
+            "n_output_tokens": 10792,
+            "cost_usd": 0.02012436
+          },
+          {
+            "name": "repair",
+            "seconds": 278.048097,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 540946,
+            "n_cache_tokens": 510976,
+            "n_output_tokens": 11789,
+            "cost_usd": 0.030360320000000007
+          }
+        ],
+        "totals": {
+          "seconds": 492.110946,
+          "n_input_tokens": 711715,
+          "n_cache_tokens": 660864,
+          "n_output_tokens": 22581,
+          "cost_usd": 0.050484680000000004
+        }
+      },
+      "result_path": "runs/finite-ion-cloud--fresh-review-1__poVRPVc/result.json",
+      "result_sha256": "54674f90382e36807b6cd00ef477ed4ed73c152cd5a9e945e978d6bafa855b7f",
+      "model_sha256": "f56d6b7f01aa1577408ea899eafd62b9e277788527a21ec4dc4b186529361254",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-ion-cloud--fresh-review-1/before.py",
+      "after_model_file": "models/finite-ion-cloud--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "10b29d362575a13c554720c9fee8af4074b05db729b2f7af202850c4e0b358a8",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-ion-cloud--fresh-review-2__LMzQNRH",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 450.458866,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 437.692606,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 510472,
+          "n_cache_tokens": 476544,
+          "n_output_tokens": 16679,
+          "cost_usd": 0.03633128
+        }
+      ],
+      "totals": {
+        "seconds": 437.692606,
+        "n_input_tokens": 510472,
+        "n_cache_tokens": 476544,
+        "n_output_tokens": 16679,
+        "cost_usd": 0.03633128
+      },
+      "cell": "finite-ion-cloud--fresh-review-2",
+      "task": "finite-ion-cloud",
+      "source_trial": "finite-ion-cloud--after-derivati__XJq42zJ",
+      "before": {
+        "trial": "finite-ion-cloud--after-derivati__XJq42zJ",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 392.711998,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 265.72931,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 232286,
+            "n_cache_tokens": 205952,
+            "n_output_tokens": 13827,
+            "cost_usd": 0.02597824
+          },
+          {
+            "name": "repair",
+            "seconds": 87.413563,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 107451,
+            "n_cache_tokens": 94336,
+            "n_output_tokens": 4143,
+            "cost_usd": 0.00948132
+          }
+        ],
+        "totals": {
+          "seconds": 353.142873,
+          "n_input_tokens": 339737,
+          "n_cache_tokens": 300288,
+          "n_output_tokens": 17970,
+          "cost_usd": 0.03545956
+        }
+      },
+      "result_path": "runs/finite-ion-cloud--fresh-review-2__LMzQNRH/result.json",
+      "result_sha256": "6857970f398a86cb9d19af89ec495f4c2dd97b2eccf4af96139a8cefff07b580",
+      "model_sha256": "2102771a2042908f976c80153c29d324ca147aaaae6fb08d3ccccf09708c0823",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-ion-cloud--fresh-review-2/before.py",
+      "after_model_file": "models/finite-ion-cloud--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "dceb764f085eaef54cb3fd1ee55e2af23f02482789f2e53ec74f6545d4c9d974",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-ion-cloud--fresh-review-3__hgttu7v",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 331.187596,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 315.439517,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 419522,
+          "n_cache_tokens": 393856,
+          "n_output_tokens": 10899,
+          "cost_usd": 0.02608912
+        }
+      ],
+      "totals": {
+        "seconds": 315.439517,
+        "n_input_tokens": 419522,
+        "n_cache_tokens": 393856,
+        "n_output_tokens": 10899,
+        "cost_usd": 0.02608912
+      },
+      "cell": "finite-ion-cloud--fresh-review-3",
+      "task": "finite-ion-cloud",
+      "source_trial": "finite-ion-cloud--after-derivati__ehh2Vpp",
+      "before": {
+        "trial": "finite-ion-cloud--after-derivati__ehh2Vpp",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 582.608717,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.255019,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 615778,
+            "n_cache_tokens": 571776,
+            "n_output_tokens": 14803,
+            "cost_usd": 0.037999519999999995
+          },
+          {
+            "name": "repair",
+            "seconds": 285.353061,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 451950,
+            "n_cache_tokens": 423936,
+            "n_output_tokens": 12664,
+            "cost_usd": 0.029278319999999997
+          }
+        ],
+        "totals": {
+          "seconds": 569.60808,
+          "n_input_tokens": 1067728,
+          "n_cache_tokens": 995712,
+          "n_output_tokens": 27467,
+          "cost_usd": 0.06727783999999999
+        }
+      },
+      "result_path": "runs/finite-ion-cloud--fresh-review-3__hgttu7v/result.json",
+      "result_sha256": "7376cecb39bc0f85f0405e1422c39c8341d0cca49e9ecda2d8b0aa58a5403dc8",
+      "model_sha256": "ee6dc2177dc19ae320a7067074b22ac41d530b5a64b0b1f7c25b098bd075f1fd",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-ion-cloud--fresh-review-3/before.py",
+      "after_model_file": "models/finite-ion-cloud--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "3c83018e585e878eecfd02be84f232ebb9ba78bbe6161385aec82d37c4e0c12b",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-layer-phoresis--fresh-rev__4JrLZqQ",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 340.138348,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 330.645093,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 347687,
+          "n_cache_tokens": 316800,
+          "n_output_tokens": 16593,
+          "cost_usd": 0.032425
+        }
+      ],
+      "totals": {
+        "seconds": 330.645093,
+        "n_input_tokens": 347687,
+        "n_cache_tokens": 316800,
+        "n_output_tokens": 16593,
+        "cost_usd": 0.032425
+      },
+      "cell": "finite-layer-phoresis--fresh-review-3",
+      "task": "finite-layer-phoresis",
+      "source_trial": "finite-layer-phoresis--after-der__pzBcWto",
+      "before": {
+        "trial": "finite-layer-phoresis--after-der__pzBcWto",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 344.917708,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 265.832848,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 321066,
+            "n_cache_tokens": 297088,
+            "n_output_tokens": 13545,
+            "cost_usd": 0.026991360000000002
+          },
+          {
+            "name": "repair",
+            "seconds": 69.732148,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 125406,
+            "n_cache_tokens": 106624,
+            "n_output_tokens": 2941,
+            "cost_usd": 0.009418079999999999
+          }
+        ],
+        "totals": {
+          "seconds": 335.564996,
+          "n_input_tokens": 446472,
+          "n_cache_tokens": 403712,
+          "n_output_tokens": 16486,
+          "cost_usd": 0.03640944
+        }
+      },
+      "result_path": "runs/finite-layer-phoresis--fresh-rev__4JrLZqQ/result.json",
+      "result_sha256": "f68f46bffdf40883e8319a8d1da526a76c227f12ab1050467b3d802a30867eed",
+      "model_sha256": "f73cdae14cb8ed500b04ebc154bb3ec01e4b47806a87222ae261f554b957d6d9",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-layer-phoresis--fresh-review-3/before.py",
+      "after_model_file": "models/finite-layer-phoresis--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "659075d7619db7ac27a00adb6a0a287aec43cac0c276b7ed223bcfa2345931a0",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-layer-phoresis--fresh-rev__dHwoKRF",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 238.466831,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 228.593322,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 352559,
+          "n_cache_tokens": 322432,
+          "n_output_tokens": 11323,
+          "cost_usd": 0.026061640000000004
+        }
+      ],
+      "totals": {
+        "seconds": 228.593322,
+        "n_input_tokens": 352559,
+        "n_cache_tokens": 322432,
+        "n_output_tokens": 11323,
+        "cost_usd": 0.026061640000000004
+      },
+      "cell": "finite-layer-phoresis--fresh-review-1",
+      "task": "finite-layer-phoresis",
+      "source_trial": "finite-layer-phoresis--after-der__Qv3H5F6",
+      "before": {
+        "trial": "finite-layer-phoresis--after-der__Qv3H5F6",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 286.296264,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 201.532932,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 163507,
+            "n_cache_tokens": 143872,
+            "n_output_tokens": 10447,
+            "cost_usd": 0.019340839999999998
+          },
+          {
+            "name": "repair",
+            "seconds": 74.246613,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 122594,
+            "n_cache_tokens": 91648,
+            "n_output_tokens": 3078,
+            "cost_usd": 0.011715759999999999
+          }
+        ],
+        "totals": {
+          "seconds": 275.779545,
+          "n_input_tokens": 286101,
+          "n_cache_tokens": 235520,
+          "n_output_tokens": 13525,
+          "cost_usd": 0.031056599999999997
+        }
+      },
+      "result_path": "runs/finite-layer-phoresis--fresh-rev__dHwoKRF/result.json",
+      "result_sha256": "64d9767022b2f76957485541c2472059f0ff1aff10a2eeb741b4cb2cdaa4db55",
+      "model_sha256": "59fc91e5474c75a2baf73aec9fa2715b7e7e25b60c7ecf2025069b6596f8e55d",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-layer-phoresis--fresh-review-1/before.py",
+      "after_model_file": "models/finite-layer-phoresis--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "ccb12cc78483e0a566130231f911df12e1ac693d8662e74b26424b0c03795994",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "finite-layer-phoresis--fresh-rev__eXJZwvh",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 263.067659,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 253.197618,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 272696,
+          "n_cache_tokens": 243328,
+          "n_output_tokens": 12749,
+          "cost_usd": 0.02603896
+        }
+      ],
+      "totals": {
+        "seconds": 253.197618,
+        "n_input_tokens": 272696,
+        "n_cache_tokens": 243328,
+        "n_output_tokens": 12749,
+        "cost_usd": 0.02603896
+      },
+      "cell": "finite-layer-phoresis--fresh-review-2",
+      "task": "finite-layer-phoresis",
+      "source_trial": "finite-layer-phoresis--after-der__crPtDPj",
+      "before": {
+        "trial": "finite-layer-phoresis--after-der__crPtDPj",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 445.544214,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 351.277247,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 389001,
+            "n_cache_tokens": 354048,
+            "n_output_tokens": 18545,
+            "cost_usd": 0.03632556
+          },
+          {
+            "name": "repair",
+            "seconds": 84.698497,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 128266,
+            "n_cache_tokens": 116480,
+            "n_output_tokens": 3848,
+            "cost_usd": 0.009304399999999999
+          }
+        ],
+        "totals": {
+          "seconds": 435.97574399999996,
+          "n_input_tokens": 517267,
+          "n_cache_tokens": 470528,
+          "n_output_tokens": 22393,
+          "cost_usd": 0.04562996
+        }
+      },
+      "result_path": "runs/finite-layer-phoresis--fresh-rev__eXJZwvh/result.json",
+      "result_sha256": "2c0ed602808321d37c95356f5a4386ec0f2ce557cd752b600dc7392cba24836c",
+      "model_sha256": "de35ee9918822246cab188a1ba50f086c75a086dcdd3b8e6f62b00c692ddf54f",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/finite-layer-phoresis--fresh-review-2/before.py",
+      "after_model_file": "models/finite-layer-phoresis--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "377af73115cd4ef4ab012c84564ccb92f0d486265eaf28fb0b8e815734af9811",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hard-rod-current--fresh-review-1__7ZCXrCn",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 582.046133,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 570.907319,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 858363,
+          "n_cache_tokens": 806656,
+          "n_output_tokens": 25365,
+          "cost_usd": 0.05691251999999999
+        }
+      ],
+      "totals": {
+        "seconds": 570.907319,
+        "n_input_tokens": 858363,
+        "n_cache_tokens": 806656,
+        "n_output_tokens": 25365,
+        "cost_usd": 0.05691251999999999
+      },
+      "cell": "hard-rod-current--fresh-review-1",
+      "task": "hard-rod-current",
+      "source_trial": "hard-rod-current--after-derivati__S9RBzXX",
+      "before": {
+        "trial": "hard-rod-current--after-derivati__S9RBzXX",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 563.544825,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 483.27398,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 413094,
+            "n_cache_tokens": 367232,
+            "n_output_tokens": 25699,
+            "cost_usd": 0.047355839999999996
+          },
+          {
+            "name": "repair",
+            "seconds": 70.701451,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 95783,
+            "n_cache_tokens": 72832,
+            "n_output_tokens": 3289,
+            "cost_usd": 0.00999364
+          }
+        ],
+        "totals": {
+          "seconds": 553.975431,
+          "n_input_tokens": 508877,
+          "n_cache_tokens": 440064,
+          "n_output_tokens": 28988,
+          "cost_usd": 0.057349479999999994
+        }
+      },
+      "result_path": "runs/hard-rod-current--fresh-review-1__7ZCXrCn/result.json",
+      "result_sha256": "e657574d36ccaf086f3e50308f5e7802eff7ef500db4962515eb8f54d5d06c57",
+      "model_sha256": "01005d78653b0f50a87e7ea8b8f3f7e0be06f85744332226661590cc2983b036",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hard-rod-current--fresh-review-1/before.py",
+      "after_model_file": "models/hard-rod-current--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "3bd30181f0394ca61f1a7284e0a0933052768736ce2d888da3ea1f15bdd357a9",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hard-rod-current--fresh-review-2__4Z5SonA",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 211.018607,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 201.447437,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 325037,
+          "n_cache_tokens": 293120,
+          "n_output_tokens": 10019,
+          "cost_usd": 0.024268599999999998
+        }
+      ],
+      "totals": {
+        "seconds": 201.447437,
+        "n_input_tokens": 325037,
+        "n_cache_tokens": 293120,
+        "n_output_tokens": 10019,
+        "cost_usd": 0.024268599999999998
+      },
+      "cell": "hard-rod-current--fresh-review-2",
+      "task": "hard-rod-current",
+      "source_trial": "hard-rod-current--after-derivati__T9CChgh",
+      "before": {
+        "trial": "hard-rod-current--after-derivati__T9CChgh",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 320.955676,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 249.419167,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 247033,
+            "n_cache_tokens": 217984,
+            "n_output_tokens": 12870,
+            "cost_usd": 0.025613479999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 62.18756,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 108036,
+            "n_cache_tokens": 94720,
+            "n_output_tokens": 2703,
+            "cost_usd": 0.0078012
+          }
+        ],
+        "totals": {
+          "seconds": 311.606727,
+          "n_input_tokens": 355069,
+          "n_cache_tokens": 312704,
+          "n_output_tokens": 15573,
+          "cost_usd": 0.033414679999999995
+        }
+      },
+      "result_path": "runs/hard-rod-current--fresh-review-2__4Z5SonA/result.json",
+      "result_sha256": "813c3577a064cfd302071f1a2743d3766a513168b48d5c8847f09ab0b6c74bf4",
+      "model_sha256": "f0840dcdc0665cfc3d5cb37abdde690b5793bfcfc2bd08b0c1d2301a6c52ba28",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hard-rod-current--fresh-review-2/before.py",
+      "after_model_file": "models/hard-rod-current--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "442d3549b204ba8e0ebaba7f7cb7b3acc79a2d81b25147613bceb867a7086bac",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hard-rod-current--fresh-review-3__LXPrxEF",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 274.962009,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 265.585182,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 328607,
+          "n_cache_tokens": 299648,
+          "n_output_tokens": 13041,
+          "cost_usd": 0.027433960000000004
+        }
+      ],
+      "totals": {
+        "seconds": 265.585182,
+        "n_input_tokens": 328607,
+        "n_cache_tokens": 299648,
+        "n_output_tokens": 13041,
+        "cost_usd": 0.027433960000000004
+      },
+      "cell": "hard-rod-current--fresh-review-3",
+      "task": "hard-rod-current",
+      "source_trial": "hard-rod-current--after-derivati__YwQHaAt",
+      "before": {
+        "trial": "hard-rod-current--after-derivati__YwQHaAt",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 342.387701,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 259.642895,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 216298,
+            "n_cache_tokens": 178304,
+            "n_output_tokens": 13704,
+            "cost_usd": 0.02760968
+          },
+          {
+            "name": "repair",
+            "seconds": 72.947466,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 165612,
+            "n_cache_tokens": 147072,
+            "n_output_tokens": 3282,
+            "cost_usd": 0.01058784
+          }
+        ],
+        "totals": {
+          "seconds": 332.59036100000003,
+          "n_input_tokens": 381910,
+          "n_cache_tokens": 325376,
+          "n_output_tokens": 16986,
+          "cost_usd": 0.03819752
+        }
+      },
+      "result_path": "runs/hard-rod-current--fresh-review-3__LXPrxEF/result.json",
+      "result_sha256": "253eecc783876a8aa44f66ef77747e7d49ee5c3ef05b5dd5b65a2a1870395b1b",
+      "model_sha256": "cefbaec97b35b83a4da8f75f9879890646659eab3cbf25ded5aedd53bf8f2507",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hard-rod-current--fresh-review-3/before.py",
+      "after_model_file": "models/hard-rod-current--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "17c2b89b0f9b507c012981af50722393ca15a1f674cc57c30b5f0f40e85675ad",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hierarchical-glass-overlaps--fre__8PnDaqY",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 200.745943,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 192.092601,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 197964,
+          "n_cache_tokens": 171136,
+          "n_output_tokens": 9927,
+          "cost_usd": 0.02070072
+        }
+      ],
+      "totals": {
+        "seconds": 192.092601,
+        "n_input_tokens": 197964,
+        "n_cache_tokens": 171136,
+        "n_output_tokens": 9927,
+        "cost_usd": 0.02070072
+      },
+      "cell": "hierarchical-glass-overlaps--fresh-review-1",
+      "task": "hierarchical-glass-overlaps",
+      "source_trial": "hierarchical-glass-overlaps--aft__MnLDgUe",
+      "before": {
+        "trial": "hierarchical-glass-overlaps--aft__MnLDgUe",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 263.376786,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 170.895584,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 145397,
+            "n_cache_tokens": 127744,
+            "n_output_tokens": 8673,
+            "cost_usd": 0.01649308
+          },
+          {
+            "name": "repair",
+            "seconds": 83.404422,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 122219,
+            "n_cache_tokens": 106240,
+            "n_output_tokens": 3958,
+            "cost_usd": 0.0100702
+          }
+        ],
+        "totals": {
+          "seconds": 254.300006,
+          "n_input_tokens": 267616,
+          "n_cache_tokens": 233984,
+          "n_output_tokens": 12631,
+          "cost_usd": 0.02656328
+        }
+      },
+      "result_path": "runs/hierarchical-glass-overlaps--fre__8PnDaqY/result.json",
+      "result_sha256": "bffc55136e6ab8666ed3bad14f4dad00515f34d90a13940f48f38096a3f46feb",
+      "model_sha256": "36e1019daf7dddd932b281f2793e41d9040fa5a28e1f0aef27044a9bc3eaa790",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hierarchical-glass-overlaps--fresh-review-1/before.py",
+      "after_model_file": "models/hierarchical-glass-overlaps--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "22f896f55e31cf56dd1784cd08c80bfe7daebe58e7a5751d813e4cf55b3a1d01",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hierarchical-glass-overlaps--fre__CPjV78G",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 161.097899,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 152.407025,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 153700,
+          "n_cache_tokens": 136064,
+          "n_output_tokens": 7547,
+          "cost_usd": 0.015304879999999998
+        }
+      ],
+      "totals": {
+        "seconds": 152.407025,
+        "n_input_tokens": 153700,
+        "n_cache_tokens": 136064,
+        "n_output_tokens": 7547,
+        "cost_usd": 0.015304879999999998
+      },
+      "cell": "hierarchical-glass-overlaps--fresh-review-3",
+      "task": "hierarchical-glass-overlaps",
+      "source_trial": "hierarchical-glass-overlaps--aft__uD4n55D",
+      "before": {
+        "trial": "hierarchical-glass-overlaps--aft__uD4n55D",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 225.477866,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 138.277498,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 124492,
+            "n_cache_tokens": 108800,
+            "n_output_tokens": 6985,
+            "cost_usd": 0.013696400000000001
+          },
+          {
+            "name": "repair",
+            "seconds": 78.383068,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 177308,
+            "n_cache_tokens": 158336,
+            "n_output_tokens": 3627,
+            "cost_usd": 0.011313519999999999
+          }
+        ],
+        "totals": {
+          "seconds": 216.66056600000002,
+          "n_input_tokens": 301800,
+          "n_cache_tokens": 267136,
+          "n_output_tokens": 10612,
+          "cost_usd": 0.025009919999999998
+        }
+      },
+      "result_path": "runs/hierarchical-glass-overlaps--fre__CPjV78G/result.json",
+      "result_sha256": "b2e330a8d3beae5c392c441d010f8e6f49f5ecde6eece0de8ebfdfd01d57f6ed",
+      "model_sha256": "9783c9c460e3c60a051e0be6283cdea5d21a892d90ab882222c57e7aa6dbde69",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hierarchical-glass-overlaps--fresh-review-3/before.py",
+      "after_model_file": "models/hierarchical-glass-overlaps--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "1058985b082f117761c08a85ca5915eab1eee0b1bde286708011f1ae8facb0fd",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "hierarchical-glass-overlaps--fre__DW5rudm",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 226.87302,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 217.907433,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 245597,
+          "n_cache_tokens": 222720,
+          "n_output_tokens": 11098,
+          "cost_usd": 0.0223474
+        }
+      ],
+      "totals": {
+        "seconds": 217.907433,
+        "n_input_tokens": 245597,
+        "n_cache_tokens": 222720,
+        "n_output_tokens": 11098,
+        "cost_usd": 0.0223474
+      },
+      "cell": "hierarchical-glass-overlaps--fresh-review-2",
+      "task": "hierarchical-glass-overlaps",
+      "source_trial": "hierarchical-glass-overlaps--aft__g9mEYJE",
+      "before": {
+        "trial": "hierarchical-glass-overlaps--aft__g9mEYJE",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 334.78875,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 191.614397,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 137987,
+            "n_cache_tokens": 120064,
+            "n_output_tokens": 9863,
+            "cost_usd": 0.017821479999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 133.220465,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 224784,
+            "n_cache_tokens": 207488,
+            "n_output_tokens": 6497,
+            "cost_usd": 0.015405359999999998
+          }
+        ],
+        "totals": {
+          "seconds": 324.834862,
+          "n_input_tokens": 362771,
+          "n_cache_tokens": 327552,
+          "n_output_tokens": 16360,
+          "cost_usd": 0.033226839999999994
+        }
+      },
+      "result_path": "runs/hierarchical-glass-overlaps--fre__DW5rudm/result.json",
+      "result_sha256": "16e814587a948a7959e1cd41a8cd441e6d146188cbacacfae2ae76246f7359c3",
+      "model_sha256": "ded2654ca4a54507b958523e3f60db590304b1a92cdef3a90e990033f6774969",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/hierarchical-glass-overlaps--fresh-review-2/before.py",
+      "after_model_file": "models/hierarchical-glass-overlaps--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "8c01060c3b9514d992b5ccb6723a47d014f7cab76ce39c91ea6f773953ba1b73",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "insulating-mhd-duct--fresh-revie__RzunZHY",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 301.092227,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 289.552178,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 418574,
+          "n_cache_tokens": 380544,
+          "n_output_tokens": 13771,
+          "cost_usd": 0.03174208
+        }
+      ],
+      "totals": {
+        "seconds": 289.552178,
+        "n_input_tokens": 418574,
+        "n_cache_tokens": 380544,
+        "n_output_tokens": 13771,
+        "cost_usd": 0.03174208
+      },
+      "cell": "insulating-mhd-duct--fresh-review-1",
+      "task": "insulating-mhd-duct",
+      "source_trial": "insulating-mhd-duct--after-deriv__4f83dRk",
+      "before": {
+        "trial": "insulating-mhd-duct--after-deriv__4f83dRk",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 608.584055,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 343.783155,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 577333,
+            "n_cache_tokens": 534656,
+            "n_output_tokens": 17163,
+            "cost_usd": 0.03982411999999999
+          },
+          {
+            "name": "repair",
+            "seconds": 254.376968,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 259342,
+            "n_cache_tokens": 237952,
+            "n_output_tokens": 13029,
+            "cost_usd": 0.024671839999999997
+          }
+        ],
+        "totals": {
+          "seconds": 598.160123,
+          "n_input_tokens": 836675,
+          "n_cache_tokens": 772608,
+          "n_output_tokens": 30192,
+          "cost_usd": 0.06449595999999999
+        }
+      },
+      "result_path": "runs/insulating-mhd-duct--fresh-revie__RzunZHY/result.json",
+      "result_sha256": "5c9aef08f1a76a7abc9d108e704d6308ac5fd876c657819ea5ee723da10538de",
+      "model_sha256": "acda55ebbd8dc4e54b823c32760f6f86ec4b6c889ca0e4e7a2964931ddc63fc9",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/insulating-mhd-duct--fresh-review-1/before.py",
+      "after_model_file": "models/insulating-mhd-duct--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "168d1f61154f0a1a56ac54818da2a51ab6f4bf2ea8381a14e979178a04b9f934",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "insulating-mhd-duct--fresh-revie__ZNPpWQ7",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 411.505636,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 401.013444,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 777845,
+          "n_cache_tokens": 730368,
+          "n_output_tokens": 16510,
+          "cost_usd": 0.043914760000000004
+        }
+      ],
+      "totals": {
+        "seconds": 401.013444,
+        "n_input_tokens": 777845,
+        "n_cache_tokens": 730368,
+        "n_output_tokens": 16510,
+        "cost_usd": 0.043914760000000004
+      },
+      "cell": "insulating-mhd-duct--fresh-review-2",
+      "task": "insulating-mhd-duct",
+      "source_trial": "insulating-mhd-duct--after-deriv__Az8iLgW",
+      "before": {
+        "trial": "insulating-mhd-duct--after-deriv__Az8iLgW",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 648.724899,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 492.595187,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 466044,
+            "n_cache_tokens": 425344,
+            "n_output_tokens": 23603,
+            "cost_usd": 0.04497047999999999
+          },
+          {
+            "name": "repair",
+            "seconds": 146.328071,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 205333,
+            "n_cache_tokens": 185472,
+            "n_output_tokens": 7070,
+            "cost_usd": 0.01616564
+          }
+        ],
+        "totals": {
+          "seconds": 638.923258,
+          "n_input_tokens": 671377,
+          "n_cache_tokens": 610816,
+          "n_output_tokens": 30673,
+          "cost_usd": 0.06113611999999999
+        }
+      },
+      "result_path": "runs/insulating-mhd-duct--fresh-revie__ZNPpWQ7/result.json",
+      "result_sha256": "26612863090816793ebbac07e463aed4d34f1ea0643d4ecd215e6aa7f0b6e90f",
+      "model_sha256": "0ec22afc55f7dc001df5d504aa423146794aa92279b53bc2490bf197fd57b41b",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/insulating-mhd-duct--fresh-review-2/before.py",
+      "after_model_file": "models/insulating-mhd-duct--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "26d811bd12dd163ad0ac72416f85d18141136a597a27b491256f9c75ce48ad58",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "insulating-mhd-duct--fresh-revie__nMzwPU7",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 571.586948,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 560.51494,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 927748,
+          "n_cache_tokens": 875520,
+          "n_output_tokens": 18861,
+          "cost_usd": 0.05058919999999999
+        }
+      ],
+      "totals": {
+        "seconds": 560.51494,
+        "n_input_tokens": 927748,
+        "n_cache_tokens": 875520,
+        "n_output_tokens": 18861,
+        "cost_usd": 0.05058919999999999
+      },
+      "cell": "insulating-mhd-duct--fresh-review-3",
+      "task": "insulating-mhd-duct",
+      "source_trial": "insulating-mhd-duct--after-deriv__gxNYa7c",
+      "before": {
+        "trial": "insulating-mhd-duct--after-deriv__gxNYa7c",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 675.422645,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 410.173309,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 576720,
+            "n_cache_tokens": 539392,
+            "n_output_tokens": 20845,
+            "cost_usd": 0.04326744
+          },
+          {
+            "name": "repair",
+            "seconds": 254.820404,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 290488,
+            "n_cache_tokens": 264192,
+            "n_output_tokens": 12698,
+            "cost_usd": 0.02578064
+          }
+        ],
+        "totals": {
+          "seconds": 664.9937130000001,
+          "n_input_tokens": 867208,
+          "n_cache_tokens": 803584,
+          "n_output_tokens": 33543,
+          "cost_usd": 0.06904808
+        }
+      },
+      "result_path": "runs/insulating-mhd-duct--fresh-revie__nMzwPU7/result.json",
+      "result_sha256": "bb63fe22c70eeed6298104c3d3c16052ef23339a5870e89c740cd3d5eff23c25",
+      "model_sha256": "4aae475e2b21e960e1dc116d3029bd096ffb0c3e7f25f44b2d000550b1098bd2",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/insulating-mhd-duct--fresh-review-3/before.py",
+      "after_model_file": "models/insulating-mhd-duct--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "1f0f556b1f8e98587e1160bd65f093947597b3dc030c076080bac518f84caf53",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "magnetic-tracer--fresh-review-1__yrg3XMQ",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 448.082035,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 438.28954,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 756588,
+          "n_cache_tokens": 715776,
+          "n_output_tokens": 22457,
+          "cost_usd": 0.04942632
+        }
+      ],
+      "totals": {
+        "seconds": 438.28954,
+        "n_input_tokens": 756588,
+        "n_cache_tokens": 715776,
+        "n_output_tokens": 22457,
+        "cost_usd": 0.04942632
+      },
+      "cell": "magnetic-tracer--fresh-review-1",
+      "task": "magnetic-tracer",
+      "source_trial": "magnetic-tracer--after-derivatio__3RV2TPB",
+      "before": {
+        "trial": "magnetic-tracer--after-derivatio__3RV2TPB",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 866.432021,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 325.43815,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 408828,
+            "n_cache_tokens": 375936,
+            "n_output_tokens": 17095,
+            "cost_usd": 0.03461112
+          },
+          {
+            "name": "repair",
+            "seconds": 531.373812,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1039081,
+            "n_cache_tokens": 972800,
+            "n_output_tokens": 28021,
+            "cost_usd": 0.0663374
+          }
+        ],
+        "totals": {
+          "seconds": 856.811962,
+          "n_input_tokens": 1447909,
+          "n_cache_tokens": 1348736,
+          "n_output_tokens": 45116,
+          "cost_usd": 0.10094852000000001
+        }
+      },
+      "result_path": "runs/magnetic-tracer--fresh-review-1__yrg3XMQ/result.json",
+      "result_sha256": "2900262b662afdb5c3e666a45951d4e48d410fc59c5f7d0fc6ad0e9490b5c376",
+      "model_sha256": "4929adf93f041c981676711b54f79986e24577167efe034af254a898551c4444",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/magnetic-tracer--fresh-review-1/before.py",
+      "after_model_file": "models/magnetic-tracer--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "60e17397abf6a8b7708edc983212b23d88c2ec90ae4a153d950cab7cf8f0d9af",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "magnetic-tracer--fresh-review-2__TVchCEp",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 399.268812,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 389.577504,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 805270,
+          "n_cache_tokens": 760448,
+          "n_output_tokens": 19136,
+          "cost_usd": 0.04713655999999999
+        }
+      ],
+      "totals": {
+        "seconds": 389.577504,
+        "n_input_tokens": 805270,
+        "n_cache_tokens": 760448,
+        "n_output_tokens": 19136,
+        "cost_usd": 0.04713655999999999
+      },
+      "cell": "magnetic-tracer--fresh-review-2",
+      "task": "magnetic-tracer",
+      "source_trial": "magnetic-tracer--after-derivatio__VhGUvX6",
+      "before": {
+        "trial": "magnetic-tracer--after-derivatio__VhGUvX6",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 724.581057,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 384.032716,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 532491,
+            "n_cache_tokens": 488064,
+            "n_output_tokens": 19913,
+            "cost_usd": 0.042542279999999995
+          },
+          {
+            "name": "repair",
+            "seconds": 330.854796,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 893089,
+            "n_cache_tokens": 848128,
+            "n_output_tokens": 15989,
+            "cost_usd": 0.04514155999999999
+          }
+        ],
+        "totals": {
+          "seconds": 714.887512,
+          "n_input_tokens": 1425580,
+          "n_cache_tokens": 1336192,
+          "n_output_tokens": 35902,
+          "cost_usd": 0.08768383999999999
+        }
+      },
+      "result_path": "runs/magnetic-tracer--fresh-review-2__TVchCEp/result.json",
+      "result_sha256": "b0323a68e1540092dafb0e6d93c490c4c325aee9203cc70a2d93821299c07ad8",
+      "model_sha256": "5f5b41d8d22815d41a3e01aa29c0efb0e8c0895e7f81647cf986e58068bd5c40",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/magnetic-tracer--fresh-review-2/before.py",
+      "after_model_file": "models/magnetic-tracer--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "dc247c5a76cbbab8facc4ec93f5035c957cf4f029100971af26b61e5c0e234cf",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "magnetic-tracer--fresh-review-3__25Do4Rd",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 527.509119,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 515.63342,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 1014960,
+          "n_cache_tokens": 964864,
+          "n_output_tokens": 25025,
+          "cost_usd": 0.05934647999999999
+        }
+      ],
+      "totals": {
+        "seconds": 515.63342,
+        "n_input_tokens": 1014960,
+        "n_cache_tokens": 964864,
+        "n_output_tokens": 25025,
+        "cost_usd": 0.05934647999999999
+      },
+      "cell": "magnetic-tracer--fresh-review-3",
+      "task": "magnetic-tracer",
+      "source_trial": "magnetic-tracer--after-derivatio__zzxho4a",
+      "before": {
+        "trial": "magnetic-tracer--after-derivatio__zzxho4a",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1008.314506,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 481.050833,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 760453,
+            "n_cache_tokens": 714112,
+            "n_output_tokens": 25344,
+            "cost_usd": 0.05396324
+          },
+          {
+            "name": "repair",
+            "seconds": 516.41235,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 886056,
+            "n_cache_tokens": 840192,
+            "n_output_tokens": 27125,
+            "cost_usd": 0.05852664000000001
+          }
+        ],
+        "totals": {
+          "seconds": 997.463183,
+          "n_input_tokens": 1646509,
+          "n_cache_tokens": 1554304,
+          "n_output_tokens": 52469,
+          "cost_usd": 0.11248988000000001
+        }
+      },
+      "result_path": "runs/magnetic-tracer--fresh-review-3__25Do4Rd/result.json",
+      "result_sha256": "ba53f7159ee1c68375011fb0bb67c28326b2b1482fa14b9bff67e6bdfe56cc48",
+      "model_sha256": "96f241f40799597424d49f6f6e63d51360823e8c4d9854e1d3fc8f048eec650f",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/magnetic-tracer--fresh-review-3/before.py",
+      "after_model_file": "models/magnetic-tracer--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "a1b91e86e2c0ddc9c9f6d1156f53fb37103a83a52a7bc524cb9f107b38efa822",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "reaction-diffusion--fresh-review__9WjhyWo",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 316.757352,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 305.980101,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 629249,
+          "n_cache_tokens": 594816,
+          "n_output_tokens": 14569,
+          "cost_usd": 0.03626572
+        }
+      ],
+      "totals": {
+        "seconds": 305.980101,
+        "n_input_tokens": 629249,
+        "n_cache_tokens": 594816,
+        "n_output_tokens": 14569,
+        "cost_usd": 0.03626572
+      },
+      "cell": "reaction-diffusion--fresh-review-2",
+      "task": "reaction-diffusion",
+      "source_trial": "reaction-diffusion--after-deriva__Wwi4Vwb",
+      "before": {
+        "trial": "reaction-diffusion--after-deriva__Wwi4Vwb",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 628.813724,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.27531,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 297385,
+            "n_cache_tokens": 268672,
+            "n_output_tokens": 14722,
+            "cost_usd": 0.028782440000000003
+          },
+          {
+            "name": "repair",
+            "seconds": 334.219088,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 629386,
+            "n_cache_tokens": 596096,
+            "n_output_tokens": 16608,
+            "cost_usd": 0.03850952
+          }
+        ],
+        "totals": {
+          "seconds": 618.494398,
+          "n_input_tokens": 926771,
+          "n_cache_tokens": 864768,
+          "n_output_tokens": 31330,
+          "cost_usd": 0.06729196
+        }
+      },
+      "result_path": "runs/reaction-diffusion--fresh-review__9WjhyWo/result.json",
+      "result_sha256": "085f8ed794b1a4435847641bb906d7aa159997e748459398a01a94dc2f6172b1",
+      "model_sha256": "a295542d2f6f65f6459e5cbeae9a253078c2e0cb7706fed54c420aa31a8d14c2",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/reaction-diffusion--fresh-review-2/before.py",
+      "after_model_file": "models/reaction-diffusion--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "58a7867544e9347021472d3377379d49b8f58455d414c67d816f016c64ed087f",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "reaction-diffusion--fresh-review__QxJWjFG",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 264.821579,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 253.933988,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 310503,
+          "n_cache_tokens": 284160,
+          "n_output_tokens": 12665,
+          "cost_usd": 0.026149799999999997
+        }
+      ],
+      "totals": {
+        "seconds": 253.933988,
+        "n_input_tokens": 310503,
+        "n_cache_tokens": 284160,
+        "n_output_tokens": 12665,
+        "cost_usd": 0.026149799999999997
+      },
+      "cell": "reaction-diffusion--fresh-review-3",
+      "task": "reaction-diffusion",
+      "source_trial": "reaction-diffusion--after-deriva__ereu2Ei",
+      "before": {
+        "trial": "reaction-diffusion--after-deriva__ereu2Ei",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 658.622415,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 332.223003,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 287466,
+            "n_cache_tokens": 251520,
+            "n_output_tokens": 17488,
+            "cost_usd": 0.0332052
+          },
+          {
+            "name": "repair",
+            "seconds": 316.133036,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 324787,
+            "n_cache_tokens": 298112,
+            "n_output_tokens": 16431,
+            "cost_usd": 0.031014439999999997
+          }
+        ],
+        "totals": {
+          "seconds": 648.356039,
+          "n_input_tokens": 612253,
+          "n_cache_tokens": 549632,
+          "n_output_tokens": 33919,
+          "cost_usd": 0.06421964
+        }
+      },
+      "result_path": "runs/reaction-diffusion--fresh-review__QxJWjFG/result.json",
+      "result_sha256": "0d9027dd0f17054d4ef230d45072311ff872224e99125a161133264748357953",
+      "model_sha256": "f51567c465e1d1ab9c08c8b70b972f947cfe7fc3dbce4d52deffe59de898f967",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/reaction-diffusion--fresh-review-3/before.py",
+      "after_model_file": "models/reaction-diffusion--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "f2f2b2f7222af8215ad0ba8666b0ac007e8a402c50812820e290c1619ff16800",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "reaction-diffusion--fresh-review__YX6Qnv6",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 258.749695,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 244.091606,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 359166,
+          "n_cache_tokens": 329984,
+          "n_output_tokens": 11817,
+          "cost_usd": 0.026616479999999998
+        }
+      ],
+      "totals": {
+        "seconds": 244.091606,
+        "n_input_tokens": 359166,
+        "n_cache_tokens": 329984,
+        "n_output_tokens": 11817,
+        "cost_usd": 0.026616479999999998
+      },
+      "cell": "reaction-diffusion--fresh-review-1",
+      "task": "reaction-diffusion",
+      "source_trial": "reaction-diffusion--after-deriva__F8QrosS",
+      "before": {
+        "trial": "reaction-diffusion--after-deriva__F8QrosS",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 680.247712,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 307.253916,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 472845,
+            "n_cache_tokens": 420480,
+            "n_output_tokens": 16075,
+            "cost_usd": 0.0381726
+          },
+          {
+            "name": "repair",
+            "seconds": 360.126602,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 622357,
+            "n_cache_tokens": 576384,
+            "n_output_tokens": 17013,
+            "cost_usd": 0.04113787999999999
+          }
+        ],
+        "totals": {
+          "seconds": 667.3805179999999,
+          "n_input_tokens": 1095202,
+          "n_cache_tokens": 996864,
+          "n_output_tokens": 33088,
+          "cost_usd": 0.07931047999999999
+        }
+      },
+      "result_path": "runs/reaction-diffusion--fresh-review__YX6Qnv6/result.json",
+      "result_sha256": "8dac89eb83f4d8cb8011654fbc4dd1f557047c2bdb881e9821e01a791004ed3b",
+      "model_sha256": "bd7eb9e2cbecf930643a81bd6da040e8bdcf9dc54b17bb1ff9fb9eb514ff568e",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/reaction-diffusion--fresh-review-1/before.py",
+      "after_model_file": "models/reaction-diffusion--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "f6c080a89db0cb52e418435eab141eb9bfe985b0a29d1234f2b1213e6c057923",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "ring-current-fluctuations--fresh__aQiMpvd",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 176.309191,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 166.184726,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 150874,
+          "n_cache_tokens": 136192,
+          "n_output_tokens": 7891,
+          "cost_usd": 0.015129440000000001
+        }
+      ],
+      "totals": {
+        "seconds": 166.184726,
+        "n_input_tokens": 150874,
+        "n_cache_tokens": 136192,
+        "n_output_tokens": 7891,
+        "cost_usd": 0.015129440000000001
+      },
+      "cell": "ring-current-fluctuations--fresh-review-2",
+      "task": "ring-current-fluctuations",
+      "source_trial": "ring-current-fluctuations--after__X5eCjaP",
+      "before": {
+        "trial": "ring-current-fluctuations--after__X5eCjaP",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 243.198613,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 180.554853,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 327872,
+            "n_cache_tokens": 306432,
+            "n_output_tokens": 8683,
+            "cost_usd": 0.02083624
+          },
+          {
+            "name": "repair",
+            "seconds": 52.500561,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 79391,
+            "n_cache_tokens": 69504,
+            "n_output_tokens": 2244,
+            "cost_usd": 0.00606028
+          }
+        ],
+        "totals": {
+          "seconds": 233.055414,
+          "n_input_tokens": 407263,
+          "n_cache_tokens": 375936,
+          "n_output_tokens": 10927,
+          "cost_usd": 0.02689652
+        }
+      },
+      "result_path": "runs/ring-current-fluctuations--fresh__aQiMpvd/result.json",
+      "result_sha256": "14e3c4ff04d14675d5d25acae38d4f3d291993ee82a4dd111f7ffb909a49e2e1",
+      "model_sha256": "e65d85aee8c4404ca833b7bbfa17fe0eccbd9eaaeaf9af3aa4482bd1b66bba29",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/ring-current-fluctuations--fresh-review-2/before.py",
+      "after_model_file": "models/ring-current-fluctuations--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "fb2f957634e78c574c1b9fc8698e99d166de12e0924628696fac6a4ce3f946bd",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "ring-current-fluctuations--fresh__nwcS8tz",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 129.050209,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 119.076045,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 144420,
+          "n_cache_tokens": 128384,
+          "n_output_tokens": 5840,
+          "cost_usd": 0.01278288
+        }
+      ],
+      "totals": {
+        "seconds": 119.076045,
+        "n_input_tokens": 144420,
+        "n_cache_tokens": 128384,
+        "n_output_tokens": 5840,
+        "cost_usd": 0.01278288
+      },
+      "cell": "ring-current-fluctuations--fresh-review-3",
+      "task": "ring-current-fluctuations",
+      "source_trial": "ring-current-fluctuations--after__wBUBj8B",
+      "before": {
+        "trial": "ring-current-fluctuations--after__wBUBj8B",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 245.411231,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 179.047328,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 186614,
+            "n_cache_tokens": 163072,
+            "n_output_tokens": 9127,
+            "cost_usd": 0.018922239999999996
+          },
+          {
+            "name": "repair",
+            "seconds": 56.420267,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 110923,
+            "n_cache_tokens": 101504,
+            "n_output_tokens": 2430,
+            "cost_usd": 0.006829879999999998
+          }
+        ],
+        "totals": {
+          "seconds": 235.467595,
+          "n_input_tokens": 297537,
+          "n_cache_tokens": 264576,
+          "n_output_tokens": 11557,
+          "cost_usd": 0.025752119999999996
+        }
+      },
+      "result_path": "runs/ring-current-fluctuations--fresh__nwcS8tz/result.json",
+      "result_sha256": "9552375274f2b1890dec7a210537d3dbba9ca53b943ea1d7a673e63cec798798",
+      "model_sha256": "9226f58850dd809fa2514b4ebafd7dd4043a9779bcee7c3347a433157fb1d0e7",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/ring-current-fluctuations--fresh-review-3/before.py",
+      "after_model_file": "models/ring-current-fluctuations--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "bc6d74a7b2b4c6e4408a7353b48dcdb92965f985e0f4d402927c74a31c75d6a7",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "ring-current-fluctuations--fresh__tHuw4nC",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 128.294519,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 118.169632,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 126077,
+          "n_cache_tokens": 112640,
+          "n_output_tokens": 5764,
+          "cost_usd": 0.011857
+        }
+      ],
+      "totals": {
+        "seconds": 118.169632,
+        "n_input_tokens": 126077,
+        "n_cache_tokens": 112640,
+        "n_output_tokens": 5764,
+        "cost_usd": 0.011857
+      },
+      "cell": "ring-current-fluctuations--fresh-review-1",
+      "task": "ring-current-fluctuations",
+      "source_trial": "ring-current-fluctuations--after__7y5ZvAb",
+      "before": {
+        "trial": "ring-current-fluctuations--after__7y5ZvAb",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 302.341891,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 215.903361,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 236940,
+            "n_cache_tokens": 212736,
+            "n_output_tokens": 11176,
+            "cost_usd": 0.022506719999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 76.381991,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 117814,
+            "n_cache_tokens": 106624,
+            "n_output_tokens": 3452,
+            "cost_usd": 0.00851288
+          }
+        ],
+        "totals": {
+          "seconds": 292.285352,
+          "n_input_tokens": 354754,
+          "n_cache_tokens": 319360,
+          "n_output_tokens": 14628,
+          "cost_usd": 0.031019599999999998
+        }
+      },
+      "result_path": "runs/ring-current-fluctuations--fresh__tHuw4nC/result.json",
+      "result_sha256": "af37b85857c01e43baafa3e93728553ec9d49fad73b372e7b2c31beb9f1f2a9f",
+      "model_sha256": "3eb83aeae371c2d621db97360792d7e75f30c35c4383344ff69b3cbf95d20ffa",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/ring-current-fluctuations--fresh-review-1/before.py",
+      "after_model_file": "models/ring-current-fluctuations--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "a5e8eac773e8ee49d41b24837766ea0fc3d713f9b2c5e87d608cc4012467f492",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "rotating-reservoir--fresh-review__N9JywwU",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 423.62092,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 387.049645,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 419174,
+          "n_cache_tokens": 390656,
+          "n_output_tokens": 14071,
+          "cost_usd": 0.030401920000000002
+        }
+      ],
+      "totals": {
+        "seconds": 387.049645,
+        "n_input_tokens": 419174,
+        "n_cache_tokens": 390656,
+        "n_output_tokens": 14071,
+        "cost_usd": 0.030401920000000002
+      },
+      "cell": "rotating-reservoir--fresh-review-2",
+      "task": "rotating-reservoir",
+      "source_trial": "rotating-reservoir--after-deriva__eyTngau",
+      "before": {
+        "trial": "rotating-reservoir--after-deriva__eyTngau",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 588.549013,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 194.804318,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 142838,
+            "n_cache_tokens": 124032,
+            "n_output_tokens": 10127,
+            "cost_usd": 0.01839424
+          },
+          {
+            "name": "repair",
+            "seconds": 375.700099,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 371441,
+            "n_cache_tokens": 336768,
+            "n_output_tokens": 19325,
+            "cost_usd": 0.036859960000000004
+          }
+        ],
+        "totals": {
+          "seconds": 570.504417,
+          "n_input_tokens": 514279,
+          "n_cache_tokens": 460800,
+          "n_output_tokens": 29452,
+          "cost_usd": 0.0552542
+        }
+      },
+      "result_path": "runs/rotating-reservoir--fresh-review__N9JywwU/result.json",
+      "result_sha256": "e59a1ca869e6c950b12ada146339e8687356df852b9ac69edf09def46d1a8253",
+      "model_sha256": "7313f89791ee1281a7365609985f2fd7570ba67a53751fd9bb5ad6bad3de0841",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/rotating-reservoir--fresh-review-2/before.py",
+      "after_model_file": "models/rotating-reservoir--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "fec2537edc0201a9ac293bc370cc5cedb1139872c709b020c722992cffea1dbc",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "rotating-reservoir--fresh-review__fJ8Yv97",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 367.741477,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 333.915658,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 435585,
+          "n_cache_tokens": 407808,
+          "n_output_tokens": 12343,
+          "cost_usd": 0.02852316
+        }
+      ],
+      "totals": {
+        "seconds": 333.915658,
+        "n_input_tokens": 435585,
+        "n_cache_tokens": 407808,
+        "n_output_tokens": 12343,
+        "cost_usd": 0.02852316
+      },
+      "cell": "rotating-reservoir--fresh-review-3",
+      "task": "rotating-reservoir",
+      "source_trial": "rotating-reservoir--after-deriva__sNgu9TV",
+      "before": {
+        "trial": "rotating-reservoir--after-deriva__sNgu9TV",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 712.916198,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 220.306731,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 377139,
+            "n_cache_tokens": 339584,
+            "n_output_tokens": 11278,
+            "cost_usd": 0.027836279999999994
+          },
+          {
+            "name": "repair",
+            "seconds": 476.505436,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 783057,
+            "n_cache_tokens": 739072,
+            "n_output_tokens": 21773,
+            "cost_usd": 0.049706040000000014
+          }
+        ],
+        "totals": {
+          "seconds": 696.812167,
+          "n_input_tokens": 1160196,
+          "n_cache_tokens": 1078656,
+          "n_output_tokens": 33051,
+          "cost_usd": 0.07754232000000001
+        }
+      },
+      "result_path": "runs/rotating-reservoir--fresh-review__fJ8Yv97/result.json",
+      "result_sha256": "2657c103c93d8d0a65ec0a63f6eb4a11f0a620c0965335803761a792d8e032f5",
+      "model_sha256": "e5aaf86840f2ffbaa3246d812e589dd3db0c44223c6729d8fff34c306aac3817",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/rotating-reservoir--fresh-review-3/before.py",
+      "after_model_file": "models/rotating-reservoir--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "cebe0e2527c65043cfcc05230f2b1df0c27f9c0e0d7bf7ff8640e7d2736d4d97",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "rotating-reservoir--fresh-review__oCZQK8U",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 413.486703,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 396.422845,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 532053,
+          "n_cache_tokens": 502656,
+          "n_output_tokens": 13290,
+          "cost_usd": 0.031880519999999996
+        }
+      ],
+      "totals": {
+        "seconds": 396.422845,
+        "n_input_tokens": 532053,
+        "n_cache_tokens": 502656,
+        "n_output_tokens": 13290,
+        "cost_usd": 0.031880519999999996
+      },
+      "cell": "rotating-reservoir--fresh-review-1",
+      "task": "rotating-reservoir",
+      "source_trial": "rotating-reservoir--after-deriva__QnaEqdx",
+      "before": {
+        "trial": "rotating-reservoir--after-deriva__QnaEqdx",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 591.018812,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 189.5339,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 198876,
+            "n_cache_tokens": 178176,
+            "n_output_tokens": 9423,
+            "cost_usd": 0.01901112
+          },
+          {
+            "name": "repair",
+            "seconds": 391.135299,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 530136,
+            "n_cache_tokens": 488064,
+            "n_output_tokens": 19999,
+            "cost_usd": 0.04217448000000001
+          }
+        ],
+        "totals": {
+          "seconds": 580.6691989999999,
+          "n_input_tokens": 729012,
+          "n_cache_tokens": 666240,
+          "n_output_tokens": 29422,
+          "cost_usd": 0.06118560000000001
+        }
+      },
+      "result_path": "runs/rotating-reservoir--fresh-review__oCZQK8U/result.json",
+      "result_sha256": "4175ab590a6d1cd3000a040be4c7165f4e860c3002edf2fc5bc6f1b216fb923a",
+      "model_sha256": "91bd1a3d8be4c4d71aed9d79aee5e53ce60e8895e640c7a41c982d0613d455f3",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/rotating-reservoir--fresh-review-1/before.py",
+      "after_model_file": "models/rotating-reservoir--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "ffeb0247a49d43fd5a8ddf06d28d45134583157e398488c365496fcdeef4ba28",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "single-file-memory--fresh-review__9xqngp6",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 175.668495,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 166.737269,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 250504,
+          "n_cache_tokens": 231552,
+          "n_output_tokens": 7954,
+          "cost_usd": 0.017966239999999998
+        }
+      ],
+      "totals": {
+        "seconds": 166.737269,
+        "n_input_tokens": 250504,
+        "n_cache_tokens": 231552,
+        "n_output_tokens": 7954,
+        "cost_usd": 0.017966239999999998
+      },
+      "cell": "single-file-memory--fresh-review-3",
+      "task": "single-file-memory",
+      "source_trial": "single-file-memory--after-deriva__hj9uf7x",
+      "before": {
+        "trial": "single-file-memory--after-deriva__hj9uf7x",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 532.137689,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 348.077116,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 250033,
+            "n_cache_tokens": 223104,
+            "n_output_tokens": 17532,
+            "cost_usd": 0.03088628
+          },
+          {
+            "name": "repair",
+            "seconds": 174.934944,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 206568,
+            "n_cache_tokens": 188160,
+            "n_output_tokens": 8726,
+            "cost_usd": 0.017916
+          }
+        ],
+        "totals": {
+          "seconds": 523.01206,
+          "n_input_tokens": 456601,
+          "n_cache_tokens": 411264,
+          "n_output_tokens": 26258,
+          "cost_usd": 0.04880228
+        }
+      },
+      "result_path": "runs/single-file-memory--fresh-review__9xqngp6/result.json",
+      "result_sha256": "ad83393ef7aa7bb0e86eda51dfe2e60f4281c89f7c865012b294324cc5d280d5",
+      "model_sha256": "fa1cd52ceb9bdc5723024b7408eb16e02e36c092a8ed7f78fa26d49c167f3245",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/single-file-memory--fresh-review-3/before.py",
+      "after_model_file": "models/single-file-memory--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "a784c5d4ba5bc81641dff3aa2b83f2a6170ce85949ffcbfbc51a3f5fa56e4813",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "single-file-memory--fresh-review__txNN3dx",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 207.931221,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 198.529253,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 236444,
+          "n_cache_tokens": 216960,
+          "n_output_tokens": 9938,
+          "cost_usd": 0.020161599999999995
+        }
+      ],
+      "totals": {
+        "seconds": 198.529253,
+        "n_input_tokens": 236444,
+        "n_cache_tokens": 216960,
+        "n_output_tokens": 9938,
+        "cost_usd": 0.020161599999999995
+      },
+      "cell": "single-file-memory--fresh-review-2",
+      "task": "single-file-memory",
+      "source_trial": "single-file-memory--after-deriva__NBrH26U",
+      "before": {
+        "trial": "single-file-memory--after-deriva__NBrH26U",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 235.217252,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 160.643526,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 144099,
+            "n_cache_tokens": 128128,
+            "n_output_tokens": 8173,
+            "cost_usd": 0.01556436
+          },
+          {
+            "name": "repair",
+            "seconds": 65.195139,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 102430,
+            "n_cache_tokens": 91648,
+            "n_output_tokens": 2856,
+            "cost_usd": 0.007416560000000001
+          }
+        ],
+        "totals": {
+          "seconds": 225.838665,
+          "n_input_tokens": 246529,
+          "n_cache_tokens": 219776,
+          "n_output_tokens": 11029,
+          "cost_usd": 0.022980920000000002
+        }
+      },
+      "result_path": "runs/single-file-memory--fresh-review__txNN3dx/result.json",
+      "result_sha256": "8420b168f475c53d4116f65bc69dbbea6629fd734c1ed024df5a20f863345c88",
+      "model_sha256": "d4c9e320a28893a8a4f498e91ac309cf35dfbeab1e241a0f389e614b829b4cc0",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/single-file-memory--fresh-review-2/before.py",
+      "after_model_file": "models/single-file-memory--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "ec5240ee81d6adf414f80f01826f284591f23a56b4d6caea71fde40faaf6ea9c",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "single-file-memory--fresh-review__wj8mprt",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 127.244845,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 117.156053,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 119699,
+          "n_cache_tokens": 101504,
+          "n_output_tokens": 5618,
+          "cost_usd": 0.01241068
+        }
+      ],
+      "totals": {
+        "seconds": 117.156053,
+        "n_input_tokens": 119699,
+        "n_cache_tokens": 101504,
+        "n_output_tokens": 5618,
+        "cost_usd": 0.01241068
+      },
+      "cell": "single-file-memory--fresh-review-1",
+      "task": "single-file-memory",
+      "source_trial": "single-file-memory--after-deriva__MGwj5yc",
+      "before": {
+        "trial": "single-file-memory--after-deriva__MGwj5yc",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 329.97109,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 252.643944,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 152481,
+            "n_cache_tokens": 132096,
+            "n_output_tokens": 13242,
+            "cost_usd": 0.022609320000000002
+          },
+          {
+            "name": "repair",
+            "seconds": 67.942241,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 81041,
+            "n_cache_tokens": 71424,
+            "n_output_tokens": 3150,
+            "cost_usd": 0.00713188
+          }
+        ],
+        "totals": {
+          "seconds": 320.586185,
+          "n_input_tokens": 233522,
+          "n_cache_tokens": 203520,
+          "n_output_tokens": 16392,
+          "cost_usd": 0.029741200000000002
+        }
+      },
+      "result_path": "runs/single-file-memory--fresh-review__wj8mprt/result.json",
+      "result_sha256": "eb07abec1604f562676c46c7731f5c030115b44b0ab614c9d1d8dff03c692e8e",
+      "model_sha256": "8d5c268af73028a86eb546dcea9a09bf97fdb3303d2a12fdffef174b8dd7ed9c",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/single-file-memory--fresh-review-1/before.py",
+      "after_model_file": "models/single-file-memory--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "378d049805e2b30000dc1b87b30c97d7ed18d2cb66fbbb2f97e94e8371f8a1e6",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "superconducting-heat--fresh-revi__QiCB8mE",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 495.608149,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 466.368186,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 1376573,
+          "n_cache_tokens": 1323264,
+          "n_output_tokens": 23074,
+          "cost_usd": 0.06481587999999999
+        }
+      ],
+      "totals": {
+        "seconds": 466.368186,
+        "n_input_tokens": 1376573,
+        "n_cache_tokens": 1323264,
+        "n_output_tokens": 23074,
+        "cost_usd": 0.06481587999999999
+      },
+      "cell": "superconducting-heat--fresh-review-3",
+      "task": "superconducting-heat",
+      "source_trial": "superconducting-heat--after-deri__zdwu78o",
+      "before": {
+        "trial": "superconducting-heat--after-deri__zdwu78o",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 998.596278,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 528.426207,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 1660497,
+            "n_cache_tokens": 1602176,
+            "n_output_tokens": 27000,
+            "cost_usd": 0.07610772
+          },
+          {
+            "name": "repair",
+            "seconds": 448.035972,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1436877,
+            "n_cache_tokens": 1384832,
+            "n_output_tokens": 21477,
+            "cost_usd": 0.06387804
+          }
+        ],
+        "totals": {
+          "seconds": 976.462179,
+          "n_input_tokens": 3097374,
+          "n_cache_tokens": 2987008,
+          "n_output_tokens": 48477,
+          "cost_usd": 0.13998576000000001
+        }
+      },
+      "result_path": "runs/superconducting-heat--fresh-revi__QiCB8mE/result.json",
+      "result_sha256": "7830c5310a61c1f1b49a9db31ad5dcb93a58db38abd632580b6715fe0b1c7d5b",
+      "model_sha256": "a87d5e4132b5ff1ec2c73f412e5ad0eb50bfc88805756412164215d93feac1e9",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/superconducting-heat--fresh-review-3/before.py",
+      "after_model_file": "models/superconducting-heat--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "ee85285295bc78aa01ad2e0677cbb0ef9f7f3ba7e9bf3628ed909e8acb9c0b63",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "superconducting-heat--fresh-revi__bDpTTXH",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 458.975869,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 427.525336,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 1217947,
+          "n_cache_tokens": 1166976,
+          "n_output_tokens": 20369,
+          "cost_usd": 0.05797652
+        }
+      ],
+      "totals": {
+        "seconds": 427.525336,
+        "n_input_tokens": 1217947,
+        "n_cache_tokens": 1166976,
+        "n_output_tokens": 20369,
+        "cost_usd": 0.05797652
+      },
+      "cell": "superconducting-heat--fresh-review-2",
+      "task": "superconducting-heat",
+      "source_trial": "superconducting-heat--after-deri__fZpQdBT",
+      "before": {
+        "trial": "superconducting-heat--after-deri__fZpQdBT",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1044.669701,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 430.742723,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 232189,
+            "n_cache_tokens": 190592,
+            "n_output_tokens": 23083,
+            "cost_usd": 0.03983084
+          },
+          {
+            "name": "repair",
+            "seconds": 591.331299,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 2789093,
+            "n_cache_tokens": 2708992,
+            "n_output_tokens": 29162,
+            "cost_usd": 0.10519444000000003
+          }
+        ],
+        "totals": {
+          "seconds": 1022.074022,
+          "n_input_tokens": 3021282,
+          "n_cache_tokens": 2899584,
+          "n_output_tokens": 52245,
+          "cost_usd": 0.14502528000000003
+        }
+      },
+      "result_path": "runs/superconducting-heat--fresh-revi__bDpTTXH/result.json",
+      "result_sha256": "3060796ef97b9902f2f183576fdfc758d54aac8d8d23c06682e92c1b9ecf43ca",
+      "model_sha256": "d3ae81a32e9f7a2a1c569c05172e20c1a26ad3e176fcdc75dce304125505a7f2",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/superconducting-heat--fresh-review-2/before.py",
+      "after_model_file": "models/superconducting-heat--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "816334e82fc9714f80fa0330af5f4cebd793504e661de59adb58ee5c468e9289",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "superconducting-heat--fresh-revi__o2rCqbB",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 427.421345,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 400.329537,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 863172,
+          "n_cache_tokens": 809856,
+          "n_output_tokens": 19796,
+          "cost_usd": 0.05061552000000001
+        }
+      ],
+      "totals": {
+        "seconds": 400.329537,
+        "n_input_tokens": 863172,
+        "n_cache_tokens": 809856,
+        "n_output_tokens": 19796,
+        "cost_usd": 0.05061552000000001
+      },
+      "cell": "superconducting-heat--fresh-review-1",
+      "task": "superconducting-heat",
+      "source_trial": "superconducting-heat--after-deri__bwx5EwB",
+      "before": {
+        "trial": "superconducting-heat--after-deri__bwx5EwB",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 1050.576823,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 455.079044,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 281036,
+            "n_cache_tokens": 236032,
+            "n_output_tokens": 24558,
+            "cost_usd": 0.04319104
+          },
+          {
+            "name": "repair",
+            "seconds": 573.345218,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 1881517,
+            "n_cache_tokens": 1812224,
+            "n_output_tokens": 29356,
+            "cost_usd": 0.08533027999999998
+          }
+        ],
+        "totals": {
+          "seconds": 1028.424262,
+          "n_input_tokens": 2162553,
+          "n_cache_tokens": 2048256,
+          "n_output_tokens": 53914,
+          "cost_usd": 0.12852132
+        }
+      },
+      "result_path": "runs/superconducting-heat--fresh-revi__o2rCqbB/result.json",
+      "result_sha256": "4ada0f49fb106c868a4cf9519151e7e30e9810683816a5e14fb12793a1982405",
+      "model_sha256": "c3260da9b47f40fa73c181e3091d5c71081044c3f2acaf16ae1961e80cea4ee8",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/superconducting-heat--fresh-review-1/before.py",
+      "after_model_file": "models/superconducting-heat--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "e9f8285fda8570fc8317ed7efecec0d03ed6e57694d84fa2fb81b3300e9ffc86",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "swirling-heat-tails--fresh-revie__PtrXuGG",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 134.632325,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 125.2762,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 169782,
+          "n_cache_tokens": 143232,
+          "n_output_tokens": 6110,
+          "cost_usd": 0.015506639999999999
+        }
+      ],
+      "totals": {
+        "seconds": 125.2762,
+        "n_input_tokens": 169782,
+        "n_cache_tokens": 143232,
+        "n_output_tokens": 6110,
+        "cost_usd": 0.015506639999999999
+      },
+      "cell": "swirling-heat-tails--fresh-review-3",
+      "task": "swirling-heat-tails",
+      "source_trial": "swirling-heat-tails--after-deriv__SyKZJC4",
+      "before": {
+        "trial": "swirling-heat-tails--after-deriv__SyKZJC4",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 360.08755,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 284.035225,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 233039,
+            "n_cache_tokens": 206592,
+            "n_output_tokens": 14812,
+            "cost_usd": 0.027195639999999997
+          },
+          {
+            "name": "repair",
+            "seconds": 66.687325,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 96498,
+            "n_cache_tokens": 86528,
+            "n_output_tokens": 3055,
+            "cost_usd": 0.00739056
+          }
+        ],
+        "totals": {
+          "seconds": 350.72255,
+          "n_input_tokens": 329537,
+          "n_cache_tokens": 293120,
+          "n_output_tokens": 17867,
+          "cost_usd": 0.0345862
+        }
+      },
+      "result_path": "runs/swirling-heat-tails--fresh-revie__PtrXuGG/result.json",
+      "result_sha256": "b765c27fbba6ac55e72fa6e2fc574172141514b1188b95c14fceb41c25eb259b",
+      "model_sha256": "54a41da95e7db557e4afbeca5b31f8f859c02ec1e3c94e1233d9a36989f3c02c",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/swirling-heat-tails--fresh-review-3/before.py",
+      "after_model_file": "models/swirling-heat-tails--fresh-review-3/after.py",
+      "start_files": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "2481fc877678350386daaca73f74c9122d7a0fd099a0525c07d22db794ee88b3",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "swirling-heat-tails--fresh-revie__RjTDT7J",
+      "status": "fail",
+      "reward": 0.0,
+      "errors": [],
+      "wall_seconds": 127.399335,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 117.94844,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 221707,
+          "n_cache_tokens": 193280,
+          "n_output_tokens": 5681,
+          "cost_usd": 0.0163682
+        }
+      ],
+      "totals": {
+        "seconds": 117.94844,
+        "n_input_tokens": 221707,
+        "n_cache_tokens": 193280,
+        "n_output_tokens": 5681,
+        "cost_usd": 0.0163682
+      },
+      "cell": "swirling-heat-tails--fresh-review-2",
+      "task": "swirling-heat-tails",
+      "source_trial": "swirling-heat-tails--after-deriv__LVuv2YL",
+      "before": {
+        "trial": "swirling-heat-tails--after-deriv__LVuv2YL",
+        "status": "fail",
+        "reward": 0.0,
+        "errors": [],
+        "wall_seconds": 302.336768,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 235.951614,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 200107,
+            "n_cache_tokens": 175360,
+            "n_output_tokens": 12288,
+            "cost_usd": 0.0232022
+          },
+          {
+            "name": "repair",
+            "seconds": 57.019818,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 80054,
+            "n_cache_tokens": 70912,
+            "n_output_tokens": 2479,
+            "cost_usd": 0.00622144
+          }
+        ],
+        "totals": {
+          "seconds": 292.971432,
+          "n_input_tokens": 280161,
+          "n_cache_tokens": 246272,
+          "n_output_tokens": 14767,
+          "cost_usd": 0.02942364
+        }
+      },
+      "result_path": "runs/swirling-heat-tails--fresh-revie__RjTDT7J/result.json",
+      "result_sha256": "87959130671e9fe96f0cf8613d3336476cdcb8d1880ba923a46fae9dab9ffbfe",
+      "model_sha256": "140f90073be3986ef0e14c05c7a0ef44eb91faba98b837ea97341485fe3eb995",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/swirling-heat-tails--fresh-review-2/before.py",
+      "after_model_file": "models/swirling-heat-tails--fresh-review-2/after.py",
+      "start_files": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "acc2c9d0a9e34666cf15995024263cce5da77629ad833bfa2c38e1979987a41b",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    },
+    {
+      "trial": "swirling-heat-tails--fresh-revie__hahUY6N",
+      "status": "pass",
+      "reward": 1.0,
+      "errors": [],
+      "wall_seconds": 216.039688,
+      "steps": [
+        {
+          "name": "repair",
+          "seconds": 206.712832,
+          "exception": null,
+          "harbor_exception": null,
+          "closed": true,
+          "handoff": null,
+          "n_input_tokens": 305369,
+          "n_cache_tokens": 275968,
+          "n_output_tokens": 10314,
+          "cost_usd": 0.023776360000000003
+        }
+      ],
+      "totals": {
+        "seconds": 206.712832,
+        "n_input_tokens": 305369,
+        "n_cache_tokens": 275968,
+        "n_output_tokens": 10314,
+        "cost_usd": 0.023776360000000003
+      },
+      "cell": "swirling-heat-tails--fresh-review-1",
+      "task": "swirling-heat-tails",
+      "source_trial": "swirling-heat-tails--after-deriv__2uGTbgJ",
+      "before": {
+        "trial": "swirling-heat-tails--after-deriv__2uGTbgJ",
+        "status": "pass",
+        "reward": 1.0,
+        "errors": [],
+        "wall_seconds": 454.486349,
+        "steps": [
+          {
+            "name": "derive",
+            "seconds": 390.268605,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": 1,
+            "n_input_tokens": 167738,
+            "n_cache_tokens": 138880,
+            "n_output_tokens": 20783,
+            "cost_usd": 0.0334888
+          },
+          {
+            "name": "repair",
+            "seconds": 54.809664,
+            "exception": null,
+            "harbor_exception": null,
+            "closed": true,
+            "handoff": null,
+            "n_input_tokens": 94729,
+            "n_cache_tokens": 80256,
+            "n_output_tokens": 2415,
+            "cost_usd": 0.007397719999999999
+          }
+        ],
+        "totals": {
+          "seconds": 445.078269,
+          "n_input_tokens": 262467,
+          "n_cache_tokens": 219136,
+          "n_output_tokens": 23198,
+          "cost_usd": 0.040886519999999996
+        }
+      },
+      "result_path": "runs/swirling-heat-tails--fresh-revie__hahUY6N/result.json",
+      "result_sha256": "ef5f974dd3c654b8dd82a75b90e4f52dc23aabb2d9cca8d915be79c67b705907",
+      "model_sha256": "92a137625a0e2311d330d06e9d444c3504bebe2cbe70f2f1ce9c9a5cf4c27e8c",
+      "model_changed": true,
+      "verification_errors": [],
+      "before_model_file": "models/swirling-heat-tails--fresh-review-1/before.py",
+      "after_model_file": "models/swirling-heat-tails--fresh-review-1/after.py",
+      "start_files": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "ea4710fac17d0ade8196311d051886a2d535f07bdb422b1737e8d8b78e3691e5",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "ast_changed": true
+    }
+  ],
+  "harness_commit": "46f35ae8a2a362ad858974e9b58c4285c93a7cfa",
+  "benchmark_base_commit": "1e9c32e264744e455b652464cb5bc3e162e8989e",
+  "source_results": "../hint-placement-all-20261127/README.md",
+  "concurrency": 6,
+  "batch_seconds": 2196.217984,
+  "subgroups": {
+    "development_tasks": {
+      "tasks": [
+        "entropy-anomaly",
+        "finite-ion-cloud",
+        "finite-layer-phoresis"
+      ],
+      "trials": 9,
+      "before_passes": 3,
+      "after_passes": 8
+    },
+    "remaining_tasks": {
+      "tasks": [
+        "hard-rod-current",
+        "hierarchical-glass-overlaps",
+        "insulating-mhd-duct",
+        "magnetic-tracer",
+        "reaction-diffusion",
+        "ring-current-fluctuations",
+        "rotating-reservoir",
+        "single-file-memory",
+        "superconducting-heat",
+        "swirling-heat-tails"
+      ],
+      "trials": 30,
+      "before_passes": 4,
+      "after_passes": 5
+    }
+  },
+  "raw_summary_sha256": "bc5d596d0f7d1934da49547a6b892d6f48b8207963ec495b939b46b9623ffae4"
+}

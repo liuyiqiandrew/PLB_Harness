@@ -1,0 +1,104 @@
+{
+  "source_batch": "/Users/andrewliu/Documents/Courses/AI_Agent/project2/PhysLiteBench/jobs/hint-placement-unlimited-20261127",
+  "harness_commit": "c7b3346",
+  "trials": [
+    {
+      "trial": "entropy-anomaly--after-derivatio__D8tuVRB",
+      "task": "entropy-anomaly",
+      "derivation_seconds": 370.105742,
+      "derivation_sha256": "aee06f7b5dd21754eca198f79fd63df69ab091891fae55a9d00386e5d5aa9d0d",
+      "derivation": "derivations/entropy-anomaly--after-derivatio__D8tuVRB.md",
+      "hidden_reward": 0.0,
+      "repair_exit_code": 124,
+      "result_path": "runs/entropy-anomaly--after-derivatio__D8tuVRB/result.json"
+    },
+    {
+      "trial": "entropy-anomaly--after-derivatio__EEuReU8",
+      "task": "entropy-anomaly",
+      "derivation_seconds": 453.851075,
+      "derivation_sha256": "2a9a02d30c5b99f1f20a98a2b4a42c6cf33eafe5ff480796d3b1d4e2bc4ac3fb",
+      "derivation": "derivations/entropy-anomaly--after-derivatio__EEuReU8.md",
+      "hidden_reward": 0.0,
+      "repair_exit_code": 124,
+      "result_path": "runs/entropy-anomaly--after-derivatio__EEuReU8/result.json"
+    },
+    {
+      "trial": "entropy-anomaly--after-derivatio__VUk28zS",
+      "task": "entropy-anomaly",
+      "derivation_seconds": 516.990504,
+      "derivation_sha256": "1722b101aed5254525fdaa3974f472f2ff675b88dd70cfc48250c5335df686fe",
+      "derivation": "derivations/entropy-anomaly--after-derivatio__VUk28zS.md",
+      "hidden_reward": 0.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/entropy-anomaly--after-derivatio__VUk28zS/result.json"
+    },
+    {
+      "trial": "finite-ion-cloud--after-derivati__2qs9Sgk",
+      "task": "finite-ion-cloud",
+      "derivation_seconds": 199.221951,
+      "derivation_sha256": "95915208ca827fd7183e2a027515a68d41e0c9fc0c90e83ba75455d96beac6b6",
+      "derivation": "derivations/finite-ion-cloud--after-derivati__2qs9Sgk.md",
+      "hidden_reward": 0.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-ion-cloud--after-derivati__2qs9Sgk/result.json"
+    },
+    {
+      "trial": "finite-ion-cloud--after-derivati__Thw8oGE",
+      "task": "finite-ion-cloud",
+      "derivation_seconds": 269.349403,
+      "derivation_sha256": "795567c2feb1a873cf33a654ea85f9765beae7ed368e2db12db6b97496555623",
+      "derivation": "derivations/finite-ion-cloud--after-derivati__Thw8oGE.md",
+      "hidden_reward": 1.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-ion-cloud--after-derivati__Thw8oGE/result.json"
+    },
+    {
+      "trial": "finite-ion-cloud--after-derivati__ix8hwvf",
+      "task": "finite-ion-cloud",
+      "derivation_seconds": 286.924681,
+      "derivation_sha256": "b919512182141c3d9f3fd850896101bf1ce3accc4fc7f462e88df361dc0f5f98",
+      "derivation": "derivations/finite-ion-cloud--after-derivati__ix8hwvf.md",
+      "hidden_reward": 1.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-ion-cloud--after-derivati__ix8hwvf/result.json"
+    },
+    {
+      "trial": "finite-layer-phoresis--after-der__BerHvCB",
+      "task": "finite-layer-phoresis",
+      "derivation_seconds": 479.015164,
+      "derivation_sha256": "973f27a0da8071c1a450563f6b5527280716a7e76d3061a616ef96b56419490f",
+      "derivation": "derivations/finite-layer-phoresis--after-der__BerHvCB.md",
+      "hidden_reward": 1.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-layer-phoresis--after-der__BerHvCB/result.json"
+    },
+    {
+      "trial": "finite-layer-phoresis--after-der__NtmHRrk",
+      "task": "finite-layer-phoresis",
+      "derivation_seconds": 332.812648,
+      "derivation_sha256": "9ac900f2fe2ea797982c0f55a5ca17fe07b63e382b523aa809f398ff13d68e05",
+      "derivation": "derivations/finite-layer-phoresis--after-der__NtmHRrk.md",
+      "hidden_reward": 1.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-layer-phoresis--after-der__NtmHRrk/result.json"
+    },
+    {
+      "trial": "finite-layer-phoresis--after-der__P7meLQ3",
+      "task": "finite-layer-phoresis",
+      "derivation_seconds": 311.826389,
+      "derivation_sha256": "5384150becef4be686086fe45352ab4fb697444de578c8715ff680c5d07d6a3d",
+      "derivation": "derivations/finite-layer-phoresis--after-der__P7meLQ3.md",
+      "hidden_reward": 0.0,
+      "repair_exit_code": 0,
+      "result_path": "runs/finite-layer-phoresis--after-der__P7meLQ3/result.json"
+    }
+  ],
+  "completed_derivations": 9,
+  "derivation_seconds": {
+    "min": 199.221951,
+    "median": 332.812648,
+    "max": 516.990504
+  },
+  "frozen_hashes_and_public_inputs_verified": true,
+  "hidden_grades_verified": true
+}

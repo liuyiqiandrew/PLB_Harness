@@ -17,6 +17,8 @@ The [November 26 results](results/hint-placement-20261126/README.md) include the
 completed pilot and its derivation-timeout limitation.
 Run `python3 run_hint_placement.py --conditions after-derivation` for nine trials
 with unlimited derivation time.
+The [unlimited-derivation results](results/hint-placement-unlimited-20261127/README.md)
+record 4/9 passes and nine completed derivations.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

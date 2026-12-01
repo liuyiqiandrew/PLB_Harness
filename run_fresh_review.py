@@ -1,4 +1,4 @@
-"""Give each completed two-shot implementation one review in a fresh agent/container."""
+"""Give each saved implementation one review in a fresh agent/container."""
 import argparse
 from collections import Counter
 from datetime import datetime, timezone
@@ -13,6 +13,19 @@ from benchmark import ROOT, harbor_command
 from physics_audit import CODEX_SHELL, RUNTIME
 from run_audit_pilot import prepare, read_trial, write_json
 from run_hint_placement import GUIDANCE
+
+
+SOURCE_LAYOUTS = {
+    "after-derivation": (["derive", "repair"], "steps/repair/artifacts/app/model.py"),
+    "benchmark": (["baseline"], "artifacts/app/model.py"),
+}
+INDEPENDENT_CHECK = (
+    "Before opening /app/model.py, use the public task to choose a valid input outside the "
+    "calibration examples. Derive an expected value or relationship and state a justified "
+    "tolerance. Run the submitted model through its documented API and compare the result "
+    "with your prediction. If they disagree, check your derivation before changing the "
+    "implementation. Rerun the check after any repair."
+)
 
 
 def read_json(path):
@@ -30,26 +43,40 @@ def public_hashes(environment):
             and not {"__pycache__", ".pytest_cache", ".git"}.intersection(p.parts)}
 
 
-def prepare_review(directory, source_batch, concurrency=6):
+def prepare_review(directory, source_batch, concurrency=6, source_condition="after-derivation",
+                   tasks=None, independent_check=False):
     directory, source_batch = directory.resolve(), source_batch.resolve()
     source_plan = read_json(source_batch / "plan.json")
+    if source_condition not in SOURCE_LAYOUTS:
+        raise ValueError(f"Unknown review source condition: {source_condition}")
+    expected_steps, model_path = SOURCE_LAYOUTS[source_condition]
     for name, expected in source_plan["staged_sha256"].items():
         if digest(source_batch / name) != expected:
             raise ValueError(f"Source batch changed: {name}")
-    records = {task: [] for task in source_plan["tasks"]}
+    selected = source_plan["tasks"]
+    if tasks is not None:
+        if not tasks or len(set(tasks)) != len(tasks):
+            raise ValueError("Select one or more distinct source tasks")
+        unknown = set(tasks) - set(selected)
+        if unknown:
+            raise ValueError(f"Unknown source tasks: {', '.join(sorted(unknown))}")
+        selected = [task for task in selected if task in tasks]
+    records = {task: [] for task in selected}
     original_hint = []
     for path in sorted((source_batch / "runs").glob("*/result.json")):
         result = read_json(path)
         task, condition = Path(result["config"]["task"]["path"]).name.split("--")
-        if condition == "benchmark":
-            original_hint.append(read_trial(path, condition))
-        if condition != "after-derivation":
+        if task not in records or condition not in ("benchmark", source_condition):
             continue
         before = read_trial(path, condition)
+        if condition == "benchmark":
+            original_hint.append(before)
+        if condition != source_condition:
+            continue
         if (not result.get("finished_at") or before["status"] not in ("pass", "fail")
-                or before["errors"] or [s["name"] for s in before["steps"]] != ["derive", "repair"]):
+                or before["errors"] or [s["name"] for s in before["steps"]] != expected_steps):
             raise ValueError(f"Source trial did not complete cleanly: {path.parent.name}")
-        model = path.parent / "steps/repair/artifacts/app/model.py"
+        model = path.parent / model_path
         if not model.is_file() or not model.stat().st_size:
             raise ValueError(f"Missing implementation: {model}")
         records[task].append({
@@ -61,7 +88,7 @@ def prepare_review(directory, source_batch, concurrency=6):
         })
     repeats = source_plan["trials_per_cell"]
     if any(len(rows) != repeats for rows in records.values()):
-        raise ValueError("Source batch must contain every planned two-shot trial exactly once")
+        raise ValueError(f"Source batch must contain every planned {source_condition} trial exactly once")
     conditions = [f"fresh-review-{i + 1}" for i in range(repeats)]
     checkpoints = {}
 
@@ -80,6 +107,7 @@ def prepare_review(directory, source_batch, concurrency=6):
         (cell / "tests").rename(step / "tests")
         (step / "instruction.md").write_text(
             "Review and improve the existing /app/model.py to solve the task below.\n\n"
+            + (INDEPENDENT_CHECK + "\n\n" if independent_check else "")
             + instruction + "\n\n" + GUIDANCE + "\n\nYou have 600 seconds for this step.\n"
         )
         checkpoint["input_sha256"] = public_hashes(cell / "environment")
@@ -114,7 +142,8 @@ def prepare_review(directory, source_batch, concurrency=6):
     prepare(directory, list(records), conditions, 1, concurrency, prepare_task=stage)
     plan = read_json(directory / "plan.json")
     plan.update(
-        experiment="fresh-context-review", source_batch=str(source_batch),
+        experiment="fresh-context-review", source_batch=str(source_batch), source_condition=source_condition,
+        review_method="independent-check" if independent_check else "general",
         source_plan_sha256=digest(source_batch / "plan.json"), checkpoints=checkpoints,
         original_hint=original_hint, hint=GUIDANCE, seconds=600, cleanup_reserve_seconds=5,
         context="New container and Codex session; only the submitted model and pristine public inputs are carried in.",
@@ -211,6 +240,8 @@ def summarize_review(directory):
 
     summary = {"complete": complete, "created_at": datetime.now(timezone.utc).isoformat(),
                "source_batch": plan["source_batch"], "plan_sha256": digest(directory / "plan.json"),
+               "source_condition": plan.get("source_condition", "after-derivation"),
+               "review_method": plan.get("review_method", "general"),
                "frozen_source_files_checked": len(plan["staged_sha256"]), "verification_errors": issues,
                "overall": compare(plan["tasks"]),
                "original_hint": panel(plan["original_hint"], len(checkpoints), len(plan["original_hint"]) == len(checkpoints)),
@@ -225,7 +256,12 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--prepare", type=Path, metavar="DIR")
     mode.add_argument("--summarize", type=Path, metavar="DIR")
-    parser.add_argument("--source", type=Path, help="Completed two-shot batch to continue")
+    parser.add_argument("--source", type=Path, help="Completed hint-placement batch to continue")
+    parser.add_argument("--source-condition", choices=SOURCE_LAYOUTS, default="after-derivation",
+                        help="Condition whose saved models receive a fresh review")
+    parser.add_argument("--tasks", nargs="+", help="Review all checkpoints for these source tasks")
+    parser.add_argument("--independent-check", action="store_true",
+                        help="Ask the reviewer to derive and run an independent prediction check")
     parser.add_argument("--concurrency", type=int, default=6)
     args = parser.parse_args()
     if args.summarize:
@@ -236,7 +272,8 @@ def main():
         parser.error("concurrency must be positive")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     directory = (args.prepare or ROOT / "jobs" / f"fresh-review-{stamp}").resolve()
-    prepare_review(directory, args.source, args.concurrency)
+    prepare_review(directory, args.source, args.concurrency, args.source_condition,
+                   tasks=args.tasks, independent_check=args.independent_check)
     print(directory / "job.json", flush=True)
     if args.prepare:
         return 0

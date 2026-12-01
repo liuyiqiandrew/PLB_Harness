@@ -2,6 +2,14 @@
 
 The [pilot handoff](handoff/README.md) explains how to patch PhysLiteBench and run the harness.
 
+Run `python3 run_hint_placement.py --solve-and-review` for a single solve
+followed by a fresh review of each submission. Review starts after every
+solve in the batch has finished cleanly and saved its model. The default is
+three attempts on each development task. Add `--all-tasks` for the full roster. On 39 saved
+single-pass solutions, this workflow raised passes from 4 to 16 and took a
+median of 9.2 agent minutes per attempt across both stages.
+[Full-roster results](results/single-pass-fresh-review-20261129/README.md)
+
 The hint-placement experiment runs three repeats on each development task with
 GPT-5.6 Luna at high effort. From this directory, run `python3 run_hint_placement.py`.
 It compares the same general hint at the front of the task prompt, appended in
@@ -44,6 +52,14 @@ grade and counts hidden-grade fixes and regressions. Use `--prepare DIR` to
 stage the run or `--summarize DIR` to read its results.
 The [fresh-review results](results/fresh-review-all-20261127/README.md) record
 13/39 passes, up from 7/39, with six fixes and no regressions.
+
+To review the single-pass solutions from the same batch, add
+`--source-condition benchmark`. This skips the derivation stage and gives
+every saved single-pass solution the same 600-second fresh review.
+With `--independent-check`, the prompt asks the reviewer to derive a prediction
+from the public task before reading the model, exercise it through the model's
+API, and rerun the check after a repair. Use `--tasks` to select tasks while
+retaining every saved attempt for each.
 
 The pilot uses the first three task names in alphabetical order from the frozen roster
 (entropy anomaly, finite-ion cloud and finite-layer phoresis). The other ten are held

@@ -1,4 +1,4 @@
-"""Offline checks for independent review of completed two-shot checkpoints."""
+"""Offline checks for independent review of saved checkpoints."""
 from contextlib import redirect_stdout
 from hashlib import sha256
 import io
@@ -11,7 +11,7 @@ from harbor.models.task.task import Task
 
 from benchmark import ROOT
 from run_audit_pilot import read_trial, write_json
-from run_fresh_review import prepare_review, summarize_review
+from run_fresh_review import INDEPENDENT_CHECK, prepare_review, summarize_review
 from run_hint_placement import GENERAL_HINT
 from test_physics_audit import files
 
@@ -19,7 +19,87 @@ from test_physics_audit import files
 SOURCE_BATCH = ROOT / "jobs/hint-placement-all-20261127"
 
 
+def write_source_batch(root, tasks):
+    timing = {"started_at": "2026-11-27T12:00:00Z", "finished_at": "2026-11-27T12:00:01Z"}
+    write_json(root / "plan.json", {"tasks": tasks, "trials_per_cell": 1, "staged_sha256": {}})
+    for task in tasks:
+        for condition, grade in (("benchmark", 0), ("after-derivation", 1)):
+            name = f"{task}--{condition}"
+            trial = root / "runs" / name
+            artifact = trial / ("artifacts/app" if condition == "benchmark" else "steps/repair/artifacts/app")
+            artifact.mkdir(parents=True)
+            (artifact / "model.py").write_text(f"# {condition}\n")
+            (artifact / "notes.txt").write_text("prior reasoning and grade")
+            result = {**timing, "config": {"task": {"path": str(root / name)}},
+                      "agent_execution": timing, "verifier_result": {"rewards": {"reward": grade}}}
+            if condition == "after-derivation":
+                result["step_results"] = [
+                    {"step_name": "derive", "agent_execution": timing},
+                    {"step_name": "repair", "agent_execution": timing, "verifier_result": result["verifier_result"]},
+                ]
+            write_json(trial / "result.json", result)
+
+
 class FreshReviewTest(unittest.TestCase):
+    def test_review_source_changes_only_the_submitted_model(self):
+        task = "finite-ion-cloud"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_source_batch(root, [task])
+            reviewer_inputs = []
+            for condition, grade in (("benchmark", 0), ("after-derivation", 1)):
+                directory = root / f"review-{condition}"
+                prepare_review(directory, root, source_condition=condition)
+                plan = json.loads((directory / "plan.json").read_text())
+                self.assertEqual(plan["source_condition"], condition)
+                (cell, checkpoint), = plan["checkpoints"].items()
+                self.assertEqual(checkpoint["source_trial"], f"{task}--{condition}")
+                self.assertEqual(checkpoint["before"]["reward"], grade)
+                step = directory / "tasks" / cell / "steps/repair"
+                inputs = files(step / "workdir")
+                self.assertEqual(inputs.pop(Path("model.py")), f"# {condition}\n".encode())
+                self.assertNotIn(Path("notes.txt"), inputs)
+                reviewer_inputs.append(((step / "instruction.md").read_text(), inputs))
+            self.assertEqual(*reviewer_inputs)
+
+    def test_selected_checkpoints_get_only_the_independent_prompt_change(self):
+        task = "finite-ion-cloud"
+        tasks = ["entropy-anomaly", task]
+        cell = f"{task}--fresh-review-1"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_source_batch(root, tasks)
+            control, variant = root / "control", root / "variant"
+            prepare_review(control, root)
+            prepare_review(variant, root, tasks=[task], independent_check=True)
+
+            original = json.loads((control / "plan.json").read_text())
+            selected = json.loads((variant / "plan.json").read_text())
+            self.assertEqual(original["tasks"], tasks)
+            self.assertEqual(selected["tasks"], [task])
+            self.assertEqual((original["review_method"], selected["review_method"]), ("general", "independent-check"))
+            self.assertEqual(selected["checkpoints"], {cell: original["checkpoints"][cell]})
+            self.assertEqual([r["trial"] for r in selected["original_hint"]], [f"{task}--benchmark"])
+            self.assertEqual(len(json.loads((variant / "job.json").read_text())["tasks"]), 1)
+
+            before, after = (files(batch / "tasks" / cell) for batch in (control, variant))
+            instruction = Path("steps/repair/instruction.md")
+            default_prompt, independent_prompt = before.pop(instruction), after.pop(instruction)
+            self.assertEqual(before, after)
+            extra = (INDEPENDENT_CHECK + "\n\n").encode()
+            self.assertEqual(independent_prompt.count(extra), 1)
+            self.assertEqual(independent_prompt.replace(extra, b""), default_prompt)
+            self.assertIn(GENERAL_HINT.encode(), default_prompt)
+            self.assertIn(b"You have 600 seconds", independent_prompt)
+            self.assertEqual(Task(variant / "tasks" / cell).config.steps[0].agent.timeout_sec, 600)
+
+            reordered = root / "reordered"
+            prepare_review(reordered, root, tasks=tasks[::-1])
+            self.assertEqual(json.loads((reordered / "plan.json").read_text())["tasks"], tasks)
+            for i, selection in enumerate((["unknown"], [task, task], [])):
+                with self.subTest(selection=selection), self.assertRaises(ValueError):
+                    prepare_review(root / f"invalid-{i}", root, tasks=selection)
+
     @unittest.skipUnless(SOURCE_BATCH.is_dir(), "requires the completed two-shot batch")
     def test_every_checkpoint_starts_once_without_prior_context(self):
         source_plan = json.loads((SOURCE_BATCH / "plan.json").read_text())

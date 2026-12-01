@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 
 from benchmark import ROOT, harbor_command
 from physics_audit import CODEX_SHELL, RUNTIME
@@ -132,11 +133,18 @@ def main():
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--tasks", choices=sorted(roster), nargs="+", default=TASKS)
     selection.add_argument("--all-tasks", action="store_true", help="Use all thirteen frozen roster tasks")
-    parser.add_argument("--conditions", choices=CONDITIONS, nargs="+", default=CONDITIONS)
+    workflow = parser.add_mutually_exclusive_group()
+    workflow.add_argument("--conditions", choices=CONDITIONS, nargs="+", default=CONDITIONS)
+    workflow.add_argument("--solve-and-review", action="store_true",
+                          help="Run the benchmark solve, then review every checkpoint in a fresh session")
     parser.add_argument("--trials", type=int, default=3)
     parser.add_argument("--concurrency", type=int, default=3)
     parser.add_argument("--image-template", help="Optional existing task image, e.g. science:{task}")
     args = parser.parse_args()
+    if args.solve_and_review:
+        if args.prepare or args.summarize:
+            parser.error("--solve-and-review requires a live run")
+        args.conditions = ("benchmark",)
     if args.all_tasks:
         args.tasks = sorted(roster)
     if args.summarize:
@@ -154,7 +162,13 @@ def main():
         return 0
     result = subprocess.run([*harbor_command(), "run", "-c", str(directory / "job.json")], cwd=ROOT)
     complete = summarize(directory)
-    return result.returncode or int(not complete)
+    status = result.returncode or int(not complete)
+    if status or not args.solve_and_review:
+        return status
+    review = Path(__file__).resolve().with_name("run_fresh_review.py")
+    return subprocess.run([sys.executable, str(review), "--source", str(directory),
+                           "--source-condition", "benchmark", "--concurrency", str(args.concurrency)],
+                          cwd=ROOT).returncode
 
 
 if __name__ == "__main__":

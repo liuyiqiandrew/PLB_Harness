@@ -10,10 +10,12 @@ import sys
 import tempfile
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 from harbor.models.task.task import Task
 from harbor.trial.multi_step import MultiStepTrial
 
+import run_hint_placement
 from benchmark import ROOT
 from run_audit_pilot import summarize, write_json
 from run_hint_placement import CONDITIONS, GENERAL_HINT, prepare_experiment, prepare_hint
@@ -24,6 +26,35 @@ SOURCE = ROOT / "tasks/finite-ion-cloud"
 
 
 class HintPlacementTest(unittest.TestCase):
+    def test_solve_and_review_uses_only_a_completed_benchmark_batch(self):
+        argv = ["run_hint_placement.py", "--solve-and-review", "--tasks", SOURCE.name,
+                "--trials", "1", "--concurrency", "2"]
+        for solve_code, complete, expected_code in ((0, True, 7), (4, True, 4), (0, False, 1)):
+            with self.subTest(solve_code=solve_code, complete=complete), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / "results").symlink_to(ROOT / "results")
+                with (
+                    patch.object(sys, "argv", argv), patch.object(run_hint_placement, "ROOT", root),
+                    patch.object(run_hint_placement, "harbor_command", return_value=["harbor"]),
+                    patch.object(run_hint_placement, "summarize", return_value=complete),
+                    patch.object(subprocess, "run", side_effect=[SimpleNamespace(returncode=solve_code),
+                                                                 SimpleNamespace(returncode=7)]) as run,
+                    redirect_stdout(io.StringIO()),
+                ):
+                    self.assertEqual(run_hint_placement.main(), expected_code)
+                solve, *reviews = [call.args[0] for call in run.call_args_list]
+                job_path = Path(solve[-1])
+                self.assertEqual(solve[:-1], ["harbor", "run", "-c"])
+                job = json.loads(job_path.read_text())
+                self.assertEqual([Path(t["path"]).name for t in job["tasks"]], [f"{SOURCE.name}--benchmark"])
+                self.assertEqual(job["n_concurrent_trials"], 2)
+                if solve_code or not complete:
+                    self.assertEqual(reviews, [])
+                else:
+                    self.assertEqual(reviews, [[sys.executable, str(Path(__file__).with_name("run_fresh_review.py")),
+                                                "--source", str(job_path.parent), "--source-condition", "benchmark",
+                                                "--concurrency", "2"]])
+
     def test_front_and_benchmark_preserve_task_content(self):
         history = json.loads((ROOT / "results/hint-comparison-20261014/plan.json").read_text())
         self.assertEqual(GENERAL_HINT, history["general_hint"])

@@ -104,68 +104,72 @@ def review_outcome(job, row, path):
     return {0: "fail", 1: "pass", None: "ungraded"}[grade], grade
 
 
+def read_arm(name, arm, job, source):
+    records = []
+    summary = read_json(job / "summary.json")
+    if summary.get("verification_errors") or summary["plan_sha256"] != digest(job / "plan.json"):
+        raise ValueError(f"Review job has unresolved verification: {job.name}")
+    source_hashes = read_json(job / "plan.json")
+    selected = [r for r in summary["trials"] if r.get("arm", "fresh") == "fresh"]
+    planned = source_hashes.get("cells", source_hashes.get("checkpoints", {}))
+    if Counter(r["cell"] for r in selected) != dict.fromkeys(planned, 1):
+        raise ValueError(f"Missing or duplicate review: {job.name}")
+    for r in selected:
+        check = r["source_trial"]
+        source_result = source / "runs" / check / "result.json"
+        model = source_result.parent / "artifacts/app/model.py"
+        if "cells" in source_hashes:
+            expected = source_hashes["cells"][r["cell"]]["source_model_sha256"]
+        else:
+            expected = source_hashes["checkpoints"][r["cell"]]["model_sha256"]
+        path = job / r["result_path"]
+        if (planned[r["cell"]]["source_trial"] != check or digest(model) != expected
+                or digest(path) != r["result_sha256"]):
+            raise ValueError(f"Unverified checkpoint or review: {job.name}/{check}")
+        status, grade = review_outcome(job, r, path)
+        before = read_trial(source_result, "benchmark")
+        solver_status, solver_grade = before["status"], before["reward"]
+        if solver_status == "error" and before["errors"] == ["VerifierTimeoutError"]:
+            evidence = planned[r["cell"]]["source_outcome"]
+            replay = source / evidence["replay_receipt"]
+            proof = read_json(replay)
+            if (evidence["agent_on_time"] is not True or evidence["native_exception"] != "VerifierTimeoutError"
+                    or evidence["native_reward"] is not None or before["reward"] is not None
+                    or evidence["replay_receipt_sha256"] != digest(replay)
+                    or proof["source_reward"] is not None or proof["model_sha256"] != expected
+                    or proof["replay_reward"] != evidence["reward"] or not proof["source_solver_turn_completed"]
+                    or proof["replay_result_sha256"] != digest(source / proof["replay_result"])
+                    or proof["source_result_sha256"] != digest(source_result)):
+                raise ValueError(f"Unverified solver completion: {check}")
+            solver_grade = evidence["reward"]
+            solver_status = {0: "fail", 1: "pass", None: "ungraded"}[solver_grade]
+        if solver_status not in ("pass", "fail", "timeout", "ungraded"):
+            raise ValueError(f"Unresolved stage outcome: {check}")
+        raw_source, raw_review = read_json(source_result), read_json(path)
+        records.append({
+            "wave": name, "arm": arm, "task": r["task"], "checkpoint": check,
+            "source_model_sha256": expected, "review_result": r["result_path"],
+            "review_result_sha256": r["result_sha256"],
+            "on_time": int(solver_status != "timeout" and status == "pass"),
+            "grade": grade, "solver_grade": solver_grade,
+            "primary_unknown": int(solver_status != "timeout" and status == "ungraded"),
+            "solver_status": solver_status, "review_status": status,
+            "solver_started_at": raw_source["started_at"], "solver_finished_at": raw_source["finished_at"],
+            "review_started_at": raw_review["started_at"], "review_finished_at": raw_review["finished_at"],
+            "solver_seconds": before["totals"]["seconds"], "review_seconds": r["totals"]["seconds"],
+            "solver_tokens": ledger_tokens(source_result.parent / "agent/sessions"),
+            "review_tokens": ledger_tokens(path.parent / "steps/repair/agent/sessions"),
+            "solver_native_tokens": tokens(before["totals"]), "review_native_tokens": tokens(r["totals"]),
+        })
+    return records
+
+
 def read_wave(name):
     plan = PROTOCOL["waves"][name]
     records = []
     for arm in ARMS:
-        job = JOBS / plan[arm]
-        summary = read_json(job / "summary.json")
-        if summary.get("verification_errors") or summary["plan_sha256"] != digest(job / "plan.json"):
-            raise ValueError(f"Review job has unresolved verification: {job.name}")
         solver = arm.rsplit("_", 1)[0]
-        source = JOBS / plan[solver + "_solver_job"]
-        source_hashes = read_json(job / "plan.json")
-        selected = [r for r in summary["trials"] if r.get("arm", "fresh") == "fresh"]
-        planned = source_hashes.get("cells", source_hashes.get("checkpoints", {}))
-        if Counter(r["cell"] for r in selected) != dict.fromkeys(planned, 1):
-            raise ValueError(f"Missing or duplicate review: {job.name}")
-        for r in selected:
-            check = r["source_trial"]
-            source_result = source / "runs" / check / "result.json"
-            model = source_result.parent / "artifacts/app/model.py"
-            if "cells" in source_hashes:
-                expected = source_hashes["cells"][r["cell"]]["source_model_sha256"]
-            else:
-                expected = source_hashes["checkpoints"][r["cell"]]["model_sha256"]
-            path = job / r["result_path"]
-            if (planned[r["cell"]]["source_trial"] != check or digest(model) != expected
-                    or digest(path) != r["result_sha256"]):
-                raise ValueError(f"Unverified checkpoint or review: {job.name}/{check}")
-            status, grade = review_outcome(job, r, path)
-            before = read_trial(source_result, "benchmark")
-            solver_status, solver_grade = before["status"], before["reward"]
-            if solver_status == "error" and before["errors"] == ["VerifierTimeoutError"]:
-                evidence = planned[r["cell"]]["source_outcome"]
-                replay = source / evidence["replay_receipt"]
-                proof = read_json(replay)
-                if (evidence["agent_on_time"] is not True or evidence["native_exception"] != "VerifierTimeoutError"
-                        or evidence["native_reward"] is not None or before["reward"] is not None
-                        or evidence["replay_receipt_sha256"] != digest(replay)
-                        or proof["source_reward"] is not None or proof["model_sha256"] != expected
-                        or proof["replay_reward"] != evidence["reward"] or not proof["source_solver_turn_completed"]
-                        or proof["replay_result_sha256"] != digest(source / proof["replay_result"])
-                        or proof["source_result_sha256"] != digest(source_result)):
-                    raise ValueError(f"Unverified solver completion: {check}")
-                solver_grade = evidence["reward"]
-                solver_status = {0: "fail", 1: "pass", None: "ungraded"}[solver_grade]
-            if solver_status not in ("pass", "fail", "timeout", "ungraded"):
-                raise ValueError(f"Unresolved stage outcome: {check}")
-            raw_source, raw_review = read_json(source_result), read_json(path)
-            records.append({
-                "wave": name, "arm": arm, "task": r["task"], "checkpoint": check,
-                "source_model_sha256": expected, "review_result": r["result_path"],
-                "review_result_sha256": r["result_sha256"],
-                "on_time": int(solver_status != "timeout" and status == "pass"),
-                "grade": grade, "solver_grade": solver_grade,
-                "primary_unknown": int(solver_status != "timeout" and status == "ungraded"),
-                "solver_status": solver_status, "review_status": status,
-                "solver_started_at": raw_source["started_at"], "solver_finished_at": raw_source["finished_at"],
-                "review_started_at": raw_review["started_at"], "review_finished_at": raw_review["finished_at"],
-                "solver_seconds": before["totals"]["seconds"], "review_seconds": r["totals"]["seconds"],
-                "solver_tokens": ledger_tokens(source_result.parent / "agent/sessions"),
-                "review_tokens": ledger_tokens(path.parent / "steps/repair/agent/sessions"),
-                "solver_native_tokens": tokens(before["totals"]), "review_native_tokens": tokens(r["totals"]),
-            })
+        records.extend(read_arm(name, arm, JOBS / plan[arm], JOBS / plan[solver + "_solver_job"]))
     roster = set(read_json(JOBS / plan["general_solver_job"] / "plan.json")["tasks"])
     for arm in ARMS:
         rows = [r for r in records if r["arm"] == arm]

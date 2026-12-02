@@ -1,0 +1,5 @@
+{
+  "general_guidance": "Additional guidance:\nCheck your implementation carefully and test its correctness before finishing.",
+  "two_approaches": "Before implementing, briefly outline two plausible approaches to the requested predictions. Identify an assumption on which they differ. Use the public task description, calibration data, or a small independent calculation to choose between them, then implement and test your choice.",
+  "discriminating_review": "Read the submitted model and identify one consequential assumption with a plausible alternative. Choose a small valid input on which they predict different results. Before editing, run the submitted model on that input and calculate the alternative's prediction. Use a public observation or an independent calculation to judge which prediction is supported. If you change the model, rerun the check. In your final response, give the input, both predictions and the evidence, or say why the check was inconclusive."
+}

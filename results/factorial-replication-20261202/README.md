@@ -28,3 +28,7 @@ The five-run replication used 194,202,174 input-plus-output tokens and 33.36 age
 The design was fixed in `protocol.json`. Reviewers are paired by exact submission. Solvers are compared by task. Both bootstrap procedures use 20,000 draws and preserve the pairing. Interval envelopes include both outcomes for missing grades. The original reviewer arms ran at different times and worker counts. The replication interleaved all four arms with six workers.
 
 The plot is `replication.png`. Per-workflow receipts are in `observations.jsonl`, effect estimates in `results.json`, and token checks in `token-reconciliation.json`. Run `python3 report.py` and `python3 plot.py` in this directory with the archived Harbor jobs available.
+
+## Trajectory follow-up
+
+None of 15 development solvers computed predictions for both approaches they had named. Adding an executable comparison changed that behavior on the ten reserved tasks. In the masked sample, 24/30 modified solvers demonstrated distinct predictions on a shared input, versus 0/30 confirmed controls and one unclear control. End to end, the modified solver plus the same discriminating reviewer passed 15/50 against 13–14/50 for the original solver. A host sleep affected 12 modified-arm reviews. Repeating every exposed checkpoint after wake changed the target to 11/50. The targeted solver prompt has no demonstrated stable accuracy advantage. Full results and resource totals are in `trajectory.md`.

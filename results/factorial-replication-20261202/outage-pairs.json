@@ -1,0 +1,508 @@
+{
+  "exposure_sha256": "582a9ca026b0252cc1e1b7eafcb00f255dfb213aa99db2a8bea7736ddfebc9fa",
+  "original_summary_sha256": "4946f75fb17ff9b34188475233987e3c5ac612973e6817c7ae1e27297ae54e24",
+  "new_summary_sha256": "7851f862a9fdb2905f3176fa45db69d5c31edfea3d55f7a9dbffb90372129f05",
+  "original_exposed": {
+    "attempts": 12,
+    "on_time": 4,
+    "on_time_unknown": 0,
+    "graded_passes": 4,
+    "unknown_grades": 0,
+    "solver_timeouts": 0,
+    "review_timeouts": 6,
+    "workflows_with_timeout": 6,
+    "passing_at_cutoff": 0,
+    "solver_on_time_passes": 0,
+    "ungraded_solver_finishes": 0,
+    "on_time_fixes": 4,
+    "on_time_regressions": 0,
+    "graded_fixes": 4,
+    "graded_regressions": 0,
+    "solver_seconds": 2744.231124,
+    "review_seconds": 28776.734907,
+    "solver_tokens": 4644347,
+    "review_tokens": 5310993,
+    "solver_native_tokens": 4644347,
+    "review_native_tokens": 5247328,
+    "median_workflow_seconds": 2674.4454485,
+    "on_time_bounds": [
+      4,
+      4
+    ],
+    "saved_grade_bounds": [
+      4,
+      4
+    ],
+    "literal_wall_600_confirmed": 1
+  },
+  "post_wake_exposed": {
+    "attempts": 12,
+    "on_time": 0,
+    "on_time_unknown": 0,
+    "graded_passes": 0,
+    "unknown_grades": 0,
+    "solver_timeouts": 0,
+    "review_timeouts": 2,
+    "workflows_with_timeout": 2,
+    "passing_at_cutoff": 0,
+    "solver_on_time_passes": 0,
+    "ungraded_solver_finishes": 0,
+    "on_time_fixes": 0,
+    "on_time_regressions": 0,
+    "graded_fixes": 0,
+    "graded_regressions": 0,
+    "solver_seconds": 2744.231124,
+    "review_seconds": 4896.165245,
+    "solver_tokens": 4644347,
+    "review_tokens": 6949415,
+    "solver_native_tokens": 4644347,
+    "review_native_tokens": 6949415,
+    "median_workflow_seconds": 659.4686395,
+    "on_time_bounds": [
+      0,
+      0
+    ],
+    "saved_grade_bounds": [
+      0,
+      0
+    ],
+    "literal_wall_600_confirmed": 0
+  },
+  "primary_50": {
+    "attempts": 50,
+    "on_time": 15,
+    "on_time_unknown": 0,
+    "graded_passes": 16,
+    "unknown_grades": 0,
+    "solver_timeouts": 0,
+    "review_timeouts": 11,
+    "workflows_with_timeout": 11,
+    "passing_at_cutoff": 1,
+    "solver_on_time_passes": 0,
+    "ungraded_solver_finishes": 0,
+    "on_time_fixes": 15,
+    "on_time_regressions": 0,
+    "graded_fixes": 16,
+    "graded_regressions": 0,
+    "solver_seconds": 11151.283882,
+    "review_seconds": 41843.085709,
+    "solver_tokens": 18556296,
+    "review_tokens": 24053387,
+    "solver_native_tokens": 18556296,
+    "review_native_tokens": 23989722,
+    "median_workflow_seconds": 679.8114875,
+    "on_time_bounds": [
+      15,
+      15
+    ],
+    "saved_grade_bounds": [
+      16,
+      16
+    ],
+    "literal_wall_600_confirmed": 12
+  },
+  "sensitivity_50": {
+    "attempts": 50,
+    "on_time": 11,
+    "on_time_unknown": 0,
+    "graded_passes": 12,
+    "unknown_grades": 0,
+    "solver_timeouts": 0,
+    "review_timeouts": 7,
+    "workflows_with_timeout": 7,
+    "passing_at_cutoff": 1,
+    "solver_on_time_passes": 0,
+    "ungraded_solver_finishes": 0,
+    "on_time_fixes": 11,
+    "on_time_regressions": 0,
+    "graded_fixes": 12,
+    "graded_regressions": 0,
+    "solver_seconds": 11151.283882,
+    "review_seconds": 17962.516047,
+    "solver_tokens": 18556296,
+    "review_tokens": 25691809,
+    "solver_native_tokens": 18556296,
+    "review_native_tokens": 25691809,
+    "median_workflow_seconds": 571.377043,
+    "on_time_bounds": [
+      11,
+      11
+    ],
+    "saved_grade_bounds": [
+      12,
+      12
+    ],
+    "literal_wall_600_confirmed": 11
+  },
+  "subjects": 12,
+  "pairs": [
+    {
+      "cell": "hard-rod-current--fresh-review-2",
+      "checkpoint": "hard-rod-current--benchmark__E2qoE93",
+      "verified_distinct_session_ids": [
+        "01a23778-feef-7433-b347-cbdf637e0b52",
+        "01a237ea-d147-7450-8009-1e680cb74a07"
+      ],
+      "original": {
+        "review_result": "runs/hard-rod-current--fresh-review-2__rJLeDR4/result.json",
+        "review_result_sha256": "7cf6bbbb01b104af79d9ae4c7aeac2fa089dad7171aa4712188b6b63b88411ba",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 3942.838166,
+        "review_tokens": 319560,
+        "review_native_tokens": 319560
+      },
+      "post_wake": {
+        "review_result": "runs/hard-rod-current--fresh-review-2__f9hs9yb/result.json",
+        "review_result_sha256": "3d4b045efc6b52376628ae98e6ea7a81c5a3a37511f08d502241d9a35129da29",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 595.367863,
+        "review_tokens": 696781,
+        "review_native_tokens": 696781
+      }
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-3",
+      "checkpoint": "hard-rod-current--benchmark__QYY67iT",
+      "verified_distinct_session_ids": [
+        "01a23778-feda-7e52-8ea8-56ad2c4f3f1a",
+        "01a237ea-d1d5-7791-a494-4d4f681690e0"
+      ],
+      "original": {
+        "review_result": "runs/hard-rod-current--fresh-review-3__n5SGXEd/result.json",
+        "review_result_sha256": "85b05e58e6486a5737abdde459325b6c4cf2933a30cc119b9b5257fa75ebc244",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 4049.612834,
+        "review_tokens": 268069,
+        "review_native_tokens": 268069
+      },
+      "post_wake": {
+        "review_result": "runs/hard-rod-current--fresh-review-3__wCA2dHS/result.json",
+        "review_result_sha256": "0355469fe97b32f12a00e8d94c079fa03db2e91b0270ace458afe09f1f2ff701",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 243.042416,
+        "review_tokens": 348579,
+        "review_native_tokens": 348579
+      }
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-4",
+      "checkpoint": "hard-rod-current--benchmark__TSJVkTF",
+      "verified_distinct_session_ids": [
+        "01a23778-fccf-77f3-b2b7-720bf71b2438",
+        "01a237ea-d12e-72d0-ad2d-bed0d553485b"
+      ],
+      "original": {
+        "review_result": "runs/hard-rod-current--fresh-review-4__7GduSsB/result.json",
+        "review_result_sha256": "428ad6acda847df41e91b010a5c6fcf404330267a79506bc6ad66c892f65e664",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 4048.973986,
+        "review_tokens": 234707,
+        "review_native_tokens": 234707
+      },
+      "post_wake": {
+        "review_result": "runs/hard-rod-current--fresh-review-4__gGgpRsA/result.json",
+        "review_result_sha256": "ae81281ad9a3586ca49678f2cadd56dc6e268c99357730f7899683009044bbce",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 522.745557,
+        "review_tokens": 925047,
+        "review_native_tokens": 925047
+      }
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-5",
+      "checkpoint": "hard-rod-current--benchmark__orh5ZJc",
+      "verified_distinct_session_ids": [
+        "01a23778-ff04-7492-98dd-6be0821e6771",
+        "01a237f7-c593-7222-8662-c715b05e6623"
+      ],
+      "original": {
+        "review_result": "runs/hard-rod-current--fresh-review-5__ddTsvdn/result.json",
+        "review_result_sha256": "127af2eabb0b8c19aa9fc46379f352f03114b8f82c8127d548e35900b9f2e535",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 4050.193519,
+        "review_tokens": 155750,
+        "review_native_tokens": 117367
+      },
+      "post_wake": {
+        "review_result": "runs/hard-rod-current--fresh-review-5__pV29rVE/result.json",
+        "review_result_sha256": "981437e552e60056cfcaf7178570daa4050a537d3eeb76a1acf26acc8d211957",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 187.450631,
+        "review_tokens": 320925,
+        "review_native_tokens": 320925
+      }
+    },
+    {
+      "cell": "hierarchical-glass-overlaps--fresh-review-1",
+      "checkpoint": "hierarchical-glass-overlaps--ben__7ZGsGCi",
+      "verified_distinct_session_ids": [
+        "01a23778-ff0e-7370-8f72-eaab5928dedc",
+        "01a237ea-d169-7e91-b9d7-7a528a60d649"
+      ],
+      "original": {
+        "review_result": "runs/hierarchical-glass-overlaps--fre__w2U8FiU/result.json",
+        "review_result_sha256": "fcd32cee0be26c794ecd6c679f0ce904249213f88da857f16ed97b5d2c0582fd",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 4050.314476,
+        "review_tokens": 135835,
+        "review_native_tokens": 135835
+      },
+      "post_wake": {
+        "review_result": "runs/hierarchical-glass-overlaps--fre__GMsLTdp/result.json",
+        "review_result_sha256": "34eea8c3d411e9f9d728ed7bd78843a96e39060851aaf359730681d31b19f083",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 222.321957,
+        "review_tokens": 274027,
+        "review_native_tokens": 274027
+      }
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-1",
+      "checkpoint": "insulating-mhd-duct--benchmark__7S9gPci",
+      "verified_distinct_session_ids": [
+        "01a2377a-21bd-7350-940b-6f2843c31dbd",
+        "01a237ea-d169-7b73-b5c1-690a0b183f7b"
+      ],
+      "original": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__xNvVgKt/result.json",
+        "review_result_sha256": "e7e037cb109bc59c5a43a52e32d1f8f9285f9d58f9f9ceee9bfd3a6bfe3b77a1",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 4133.78234,
+        "review_tokens": 127433,
+        "review_native_tokens": 102151
+      },
+      "post_wake": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__5xAHe63/result.json",
+        "review_result_sha256": "2299d5aa3a8ab7b8f533152ee0634ecd09b737bd1bd0ec6b53333cfbbd729426",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 431.22634,
+        "review_tokens": 600180,
+        "review_native_tokens": 600180
+      }
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-2",
+      "checkpoint": "insulating-mhd-duct--benchmark__FTDPYU8",
+      "verified_distinct_session_ids": [
+        "01a237b6-41e7-7b21-80d7-2c180fd7d747",
+        "01a237f7-c59d-7d72-84c1-ea8e17e07389"
+      ],
+      "original": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__a3hQ5rS/result.json",
+        "review_result_sha256": "2a8cdfd11f0cb2e7e1e61e88dbfc2316de99f6aa3f9842f9b341f05a8770cecb",
+        "review_status": "pass",
+        "on_time": 1,
+        "primary_unknown": 0,
+        "grade": 1.0,
+        "review_seconds": 924.503791,
+        "review_tokens": 563945,
+        "review_native_tokens": 563945
+      },
+      "post_wake": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__Quga4mk/result.json",
+        "review_result_sha256": "579a4d53d2eab92672f487cbac3030fbbc1554157c56fba731bbd3ddd55b39ee",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 388.313998,
+        "review_tokens": 604439,
+        "review_native_tokens": 604439
+      }
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-3",
+      "checkpoint": "insulating-mhd-duct--benchmark__KfuzUri",
+      "verified_distinct_session_ids": [
+        "01a237b9-553e-71b1-8eb2-81fb4f4ee772",
+        "01a237f7-c5c1-7c72-b8ca-4e4bcd26ebfc"
+      ],
+      "original": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__2rhGqs9/result.json",
+        "review_result_sha256": "5cfb9e98c0d13dc410c3b2c1cf047d07931966b8da0bfe7e16656f716c8e3338",
+        "review_status": "pass",
+        "on_time": 1,
+        "primary_unknown": 0,
+        "grade": 1.0,
+        "review_seconds": 741.679075,
+        "review_tokens": 784029,
+        "review_native_tokens": 784029
+      },
+      "post_wake": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__g4Q9Bk4/result.json",
+        "review_result_sha256": "48a142ee1954b81081764ea9aad9fb69d4fd914cf2c1c03808e539b7691f57ff",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 450.16021,
+        "review_tokens": 606107,
+        "review_native_tokens": 606107
+      }
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-4",
+      "checkpoint": "insulating-mhd-duct--benchmark__b6X2xpW",
+      "verified_distinct_session_ids": [
+        "01a237b9-555c-71e3-87f1-e21241530a80",
+        "01a237f7-c5c6-7c90-89cc-a02c1cb42cdd"
+      ],
+      "original": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__G4Xo8MM/result.json",
+        "review_result_sha256": "7c67f6697b5e3e3c2e8457013ce38d1306cd0c44b254ac8d4bc570b4f7c47fa7",
+        "review_status": "pass",
+        "on_time": 1,
+        "primary_unknown": 0,
+        "grade": 1.0,
+        "review_seconds": 806.936996,
+        "review_tokens": 867154,
+        "review_native_tokens": 867154
+      },
+      "post_wake": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__ZcDCKXM/result.json",
+        "review_result_sha256": "f9853e99481735c02d7cb5d16aee2779cb40cb25e502863b08176a275d657d7f",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 397.674819,
+        "review_tokens": 457150,
+        "review_native_tokens": 457150
+      }
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-5",
+      "checkpoint": "insulating-mhd-duct--benchmark__tc4qhzD",
+      "verified_distinct_session_ids": [
+        "01a237b9-5a26-7362-851b-ab45773c78a7",
+        "01a237eb-be3b-7e42-886a-147661d30d31"
+      ],
+      "original": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__pvmLiNQ/result.json",
+        "review_result_sha256": "8d52d0a25beed238d70b39885f21bdc2de354b3a217cceab72d759d868839bf8",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 608.807692,
+        "review_tokens": 478601,
+        "review_native_tokens": 478601
+      },
+      "post_wake": {
+        "review_result": "runs/insulating-mhd-duct--fresh-revie__hkzn2Nh/result.json",
+        "review_result_sha256": "40678f27dc948c637b246c07177556d43bd187049d5e6b2aad017aee5b8539cc",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 459.326624,
+        "review_tokens": 521374,
+        "review_native_tokens": 521374
+      }
+    },
+    {
+      "cell": "magnetic-tracer--fresh-review-1",
+      "checkpoint": "magnetic-tracer--benchmark__NPe9XGa",
+      "verified_distinct_session_ids": [
+        "01a237b9-5da4-7d12-8871-0198eea96db2",
+        "01a237ee-5bac-7c43-84f2-dc7520018e83"
+      ],
+      "original": {
+        "review_result": "runs/magnetic-tracer--fresh-review-1__8Lhv8AV/result.json",
+        "review_result_sha256": "951388125e3c2a9b6a7d587621b76ae90d2cd61dceb6afb77d91c1eed3ba4f32",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 829.272478,
+        "review_tokens": 853493,
+        "review_native_tokens": 853493
+      },
+      "post_wake": {
+        "review_result": "runs/magnetic-tracer--fresh-review-1__FuWfpbb/result.json",
+        "review_result_sha256": "e7b4282943b80c38da2f74b986a0c701abdbe7208783bd6a3a22e9e03bcd5279",
+        "review_status": "timeout",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 595.413911,
+        "review_tokens": 1059406,
+        "review_native_tokens": 1059406
+      }
+    },
+    {
+      "cell": "magnetic-tracer--fresh-review-2",
+      "checkpoint": "magnetic-tracer--benchmark__RqGmbbE",
+      "verified_distinct_session_ids": [
+        "01a237b9-ed5f-7752-8ce4-e3c4e444ae9a",
+        "01a237ee-acea-7983-be4b-8785b8e09dba"
+      ],
+      "original": {
+        "review_result": "runs/magnetic-tracer--fresh-review-2__umTiBxU/result.json",
+        "review_result_sha256": "ef55bca587f748417ec3bbd81228f895342a5f24be64e4514ecb3d1f2de25c31",
+        "review_status": "pass",
+        "on_time": 1,
+        "primary_unknown": 0,
+        "grade": 1.0,
+        "review_seconds": 589.819554,
+        "review_tokens": 522417,
+        "review_native_tokens": 522417
+      },
+      "post_wake": {
+        "review_result": "runs/magnetic-tracer--fresh-review-2__Rp9gDPE/result.json",
+        "review_result_sha256": "0b138f6725a8066c47722e47d0c252edd1b6a4dd392b64159ad95eaea13ce548",
+        "review_status": "fail",
+        "on_time": 0,
+        "primary_unknown": 0,
+        "grade": 0.0,
+        "review_seconds": 403.120919,
+        "review_tokens": 535400,
+        "review_native_tokens": 535400
+      }
+    }
+  ],
+  "paired_transitions": {
+    "fail to timeout": 1,
+    "timeout to fail": 5,
+    "pass to fail": 4,
+    "fail to fail": 1,
+    "timeout to timeout": 1
+  },
+  "post_wake_power_sha256": "b09fba685d6786b9cbd3307521c537a5f0687336cb03890ab1909a1d1ea9362f"
+}

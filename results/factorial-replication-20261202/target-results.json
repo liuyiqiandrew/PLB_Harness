@@ -1,0 +1,249 @@
+{
+  "control": {
+    "attempts": 50,
+    "on_time": 13,
+    "on_time_unknown": 1,
+    "graded_passes": 15,
+    "unknown_grades": 1,
+    "solver_timeouts": 0,
+    "review_timeouts": 6,
+    "workflows_with_timeout": 6,
+    "passing_at_cutoff": 2,
+    "solver_on_time_passes": 1,
+    "ungraded_solver_finishes": 1,
+    "on_time_fixes": 12,
+    "on_time_regressions": 0,
+    "graded_fixes": 14,
+    "graded_regressions": 0,
+    "solver_seconds": 10662.715151,
+    "review_seconds": 17528.173163,
+    "solver_tokens": 19329887,
+    "review_tokens": 24410870,
+    "solver_native_tokens": 19329887,
+    "review_native_tokens": 24353059,
+    "median_workflow_seconds": 561.254289,
+    "literal_wall_600_confirmed": 13,
+    "literal_wall_600_unknown": 1
+  },
+  "target": {
+    "attempts": 50,
+    "on_time": 15,
+    "on_time_unknown": 0,
+    "graded_passes": 16,
+    "unknown_grades": 0,
+    "solver_timeouts": 0,
+    "review_timeouts": 11,
+    "workflows_with_timeout": 11,
+    "passing_at_cutoff": 1,
+    "solver_on_time_passes": 0,
+    "ungraded_solver_finishes": 0,
+    "on_time_fixes": 15,
+    "on_time_regressions": 0,
+    "graded_fixes": 16,
+    "graded_regressions": 0,
+    "solver_seconds": 11151.283882,
+    "review_seconds": 41843.085709,
+    "solver_tokens": 18556296,
+    "review_tokens": 24053387,
+    "solver_native_tokens": 18556296,
+    "review_native_tokens": 23989722,
+    "median_workflow_seconds": 679.8114875,
+    "literal_wall_600_confirmed": 12,
+    "literal_wall_600_unknown": 0
+  },
+  "effects": {
+    "on_time": {
+      "confirmed_pass_difference": 2,
+      "pass_difference_bounds": [
+        1,
+        2
+      ],
+      "difference_pp_bounds": [
+        2.0,
+        4.0
+      ],
+      "fixed_roster_95_pp_including_unknowns": [
+        -10.0,
+        14.0
+      ],
+      "whole_task_95_pp_including_unknowns": [
+        -16.0,
+        18.0
+      ],
+      "per_task_pass_difference_bounds": {
+        "hard-rod-current": [
+          -3,
+          -3
+        ],
+        "hierarchical-glass-overlaps": [
+          0,
+          0
+        ],
+        "insulating-mhd-duct": [
+          1,
+          1
+        ],
+        "magnetic-tracer": [
+          1,
+          1
+        ],
+        "reaction-diffusion": [
+          -1,
+          0
+        ],
+        "ring-current-fluctuations": [
+          0,
+          0
+        ],
+        "rotating-reservoir": [
+          0,
+          0
+        ],
+        "single-file-memory": [
+          0,
+          0
+        ],
+        "superconducting-heat": [
+          1,
+          1
+        ],
+        "swirling-heat-tails": [
+          2,
+          2
+        ]
+      }
+    },
+    "solver_only": {
+      "confirmed_pass_difference": -1,
+      "pass_difference_bounds": [
+        -2,
+        -1
+      ],
+      "difference_pp_bounds": [
+        -4.0,
+        -2.0
+      ],
+      "fixed_roster_95_pp_including_unknowns": [
+        -10.0,
+        0.0
+      ],
+      "whole_task_95_pp_including_unknowns": [
+        -10.0,
+        0.0
+      ],
+      "per_task_pass_difference_bounds": {
+        "hard-rod-current": [
+          -1,
+          -1
+        ],
+        "hierarchical-glass-overlaps": [
+          0,
+          0
+        ],
+        "insulating-mhd-duct": [
+          0,
+          0
+        ],
+        "magnetic-tracer": [
+          0,
+          0
+        ],
+        "reaction-diffusion": [
+          -1,
+          0
+        ],
+        "ring-current-fluctuations": [
+          0,
+          0
+        ],
+        "rotating-reservoir": [
+          0,
+          0
+        ],
+        "single-file-memory": [
+          0,
+          0
+        ],
+        "superconducting-heat": [
+          0,
+          0
+        ],
+        "swirling-heat-tails": [
+          0,
+          0
+        ]
+      }
+    },
+    "saved_grade": {
+      "confirmed_pass_difference": 1,
+      "pass_difference_bounds": [
+        0,
+        1
+      ],
+      "difference_pp_bounds": [
+        0.0,
+        2.0
+      ],
+      "fixed_roster_95_pp_including_unknowns": [
+        -12.0,
+        14.0
+      ],
+      "whole_task_95_pp_including_unknowns": [
+        -16.0,
+        16.0
+      ],
+      "per_task_pass_difference_bounds": {
+        "hard-rod-current": [
+          -3,
+          -3
+        ],
+        "hierarchical-glass-overlaps": [
+          0,
+          0
+        ],
+        "insulating-mhd-duct": [
+          0,
+          0
+        ],
+        "magnetic-tracer": [
+          1,
+          1
+        ],
+        "reaction-diffusion": [
+          -1,
+          0
+        ],
+        "ring-current-fluctuations": [
+          0,
+          0
+        ],
+        "rotating-reservoir": [
+          0,
+          0
+        ],
+        "single-file-memory": [
+          0,
+          0
+        ],
+        "superconducting-heat": [
+          1,
+          1
+        ],
+        "swirling-heat-tails": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  "target_solver_window": {
+    "started_at": "2026-12-02T14:50:24.086861+00:00",
+    "finished_at": "2026-12-02T15:56:00.563016+00:00",
+    "wall_seconds": 3936.476155
+  },
+  "target_review_window": {
+    "started_at": "2026-12-02T15:56:39.066993+00:00",
+    "finished_at": "2026-12-02T18:00:20.245654+00:00",
+    "wall_seconds": 7421.178661
+  }
+}

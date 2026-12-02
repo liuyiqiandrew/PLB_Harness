@@ -1,0 +1,10 @@
+{
+  "window_utc": [
+    "2026-12-02T18:01:02.174824+00:00",
+    "2026-12-02T18:22:41.470059+00:00"
+  ],
+  "last_prelaunch_transition": "2026-12-02 12:13:07 -0500 Wake                \tWake from Deep Idle [CDNVA] : due to smc.sysState.Wake(0x70070000) lid SMC.OutboxNotEmpty RTP.multi-touch/HID Activity Using BATT (Charge:100%)",
+  "full_wake_at_first_agent_start": true,
+  "transitions_within_window": [],
+  "sleep_or_darkwake_within_window": false
+}

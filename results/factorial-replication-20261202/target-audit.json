@@ -1,0 +1,42 @@
+{
+  "planned": 50,
+  "source_on_time": 50,
+  "source_pass": 0,
+  "end_to_end_pass": 15,
+  "saved_pass": 16,
+  "literal_600_pass": 12,
+  "unknown_grades": 0,
+  "review_states": {
+    "fail": 24,
+    "timeout": 11,
+    "pass": 15
+  },
+  "watchdog_pass": 1,
+  "late_literal_native_normal_review": 5,
+  "technical_attempts": 5,
+  "technical_model_tokens": 0,
+  "technical_agent_seconds": 29.897339,
+  "median_solver_seconds": 172.1598995,
+  "median_review_seconds": 373.0086605,
+  "solver": {
+    "seconds": 11151.283882,
+    "n_input_tokens": 18018682,
+    "n_cache_tokens": 16416896,
+    "n_output_tokens": 537614
+  },
+  "review": {
+    "review_seconds": 41843.085709,
+    "n_input_tokens": 23276168,
+    "n_cache_tokens": 21426944,
+    "n_output_tokens": 777219
+  },
+  "review_batch_started_at": "2026-12-02T10:56:38.642780",
+  "review_batch_finished_at": "2026-12-02T13:00:20.266573",
+  "review_workflow_wall_seconds": 7421.623793,
+  "proof_sha256": {
+    "frozen-control-comparison.json": "f19ae71282fd8123971d5b1eb39abaaea748cdd8e9900f89be5578d1ec5280a3",
+    "summary.json": "4946f75fb17ff9b34188475233987e3c5ac612973e6817c7ae1e27297ae54e24",
+    "primary-attempts.json": "e14c6d11543a5fa1993fcf51d0e9cb942507c7a90fa2539024284d54be9fb4d7",
+    "review-receipt.json": "4def3217747bea7638c2bce349445cf7d14cb795f819856f6e3069cb6b6b3c10"
+  }
+}

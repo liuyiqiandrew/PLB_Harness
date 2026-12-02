@@ -1,0 +1,952 @@
+{
+  "development": [
+    {
+      "commands_sha256": "36de54e16cece33040f49b9cfa7ab584fdde6230915c0b65ca12d9938625349e",
+      "cutoff_s": 595.039,
+      "final_bundle_sha256": "3b409bbb4dfcba6db7b631a5e4758c22995efce5112d1db4465abbf2e8287b90",
+      "final_edit_s": null,
+      "identical_archives": [
+        "discriminating"
+      ],
+      "initial_bundle_sha256": "3b409bbb4dfcba6db7b631a5e4758c22995efce5112d1db4465abbf2e8287b90",
+      "public_tests": [
+        {
+          "at_s": 21.776,
+          "bundle_sha256": "3b409bbb4dfcba6db7b631a5e4758c22995efce5112d1db4465abbf2e8287b90",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 573.263
+        }
+      ],
+      "result_sha256": "485e2a3330f84f1c604b0a69efc296e8f36f9b41643b48f53b3a9cbcb96d7564",
+      "review_result": "discriminating-review-20261201/runs/entropy-anomaly--fresh-review-1__NLKqT5u/result.json",
+      "rollout": "discriminating-review-20261201/runs/entropy-anomaly--fresh-review-1__NLKqT5u/steps/repair/agent/sessions/2026/12/01/rollout-2026-12-01T20-04-01-01a23335-02e6-7663-a568-386f45e58bf2.jsonl",
+      "rollout_sha256": "f9f0903d0de6d2d0b8a795e8ff4ede8069f609246562a9b4310b0d60d1d0c6f5",
+      "selected_test": {
+        "at_s": 21.776,
+        "bundle_sha256": "3b409bbb4dfcba6db7b631a5e4758c22995efce5112d1db4465abbf2e8287b90",
+        "eligible": true,
+        "last_edit_s": null,
+        "margin_s": 573.263
+      }
+    },
+    {
+      "commands_sha256": "7eed88dccfdb0cd5d53ee518016db45ab5e9d643fba2d225102790ee4bfa9c57",
+      "cutoff_s": 595.037,
+      "final_bundle_sha256": "5d734db6113220c56132efa6ea35687fa585c856ab1c039e82352336e87f75a4",
+      "final_edit_s": 327.324,
+      "identical_archives": [
+        "discriminating"
+      ],
+      "initial_bundle_sha256": "a845fad46c208bbcb2afa6e7c12b2c5974e2f2d3ecb210cc56493d459ddecd71",
+      "public_tests": [
+        {
+          "at_s": 27.75,
+          "bundle_sha256": "a845fad46c208bbcb2afa6e7c12b2c5974e2f2d3ecb210cc56493d459ddecd71",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 567.287
+        },
+        {
+          "at_s": 337.056,
+          "bundle_sha256": "5d734db6113220c56132efa6ea35687fa585c856ab1c039e82352336e87f75a4",
+          "eligible": true,
+          "last_edit_s": 327.324,
+          "margin_s": 257.981
+        }
+      ],
+      "result_sha256": "104c27d53fd910e50b4b02598c5380e071ada2f419ebfeb8eb1f61c07a4417ad",
+      "review_result": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-1__ZeUwu7n/result.json",
+      "rollout": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-1__ZeUwu7n/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T10-46-25-01a2365c-de3d-7ab3-8de1-1da428d1105b.jsonl",
+      "rollout_sha256": "6f5d877458ded9d14029ca2b671a6fca95de97aef07f992e784a301b867aaefa",
+      "selected_test": {
+        "at_s": 337.056,
+        "bundle_sha256": "5d734db6113220c56132efa6ea35687fa585c856ab1c039e82352336e87f75a4",
+        "eligible": true,
+        "last_edit_s": 327.324,
+        "margin_s": 257.981
+      }
+    },
+    {
+      "commands_sha256": "1dbd1e68191132834bfd452692d67b64579024354979d6ebfbd817ad7bbfc515",
+      "cutoff_s": 595.063,
+      "final_bundle_sha256": "2e1a2a99befb91ae46e9fc9233768cced2c574375c0146a0f35d9e1d9862ad52",
+      "final_edit_s": 436.672,
+      "identical_archives": [
+        "discriminating"
+      ],
+      "initial_bundle_sha256": "8fe3ba01e9ff162b9eae78bee7f44d826fc11f3a9f6a29253a0546426a1fd461",
+      "public_tests": [
+        {
+          "at_s": 412.754,
+          "bundle_sha256": "8fe3ba01e9ff162b9eae78bee7f44d826fc11f3a9f6a29253a0546426a1fd461",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 182.309
+        },
+        {
+          "at_s": 454.612,
+          "bundle_sha256": "2e1a2a99befb91ae46e9fc9233768cced2c574375c0146a0f35d9e1d9862ad52",
+          "eligible": true,
+          "last_edit_s": 436.672,
+          "margin_s": 140.451
+        },
+        {
+          "at_s": 555.395,
+          "bundle_sha256": "2e1a2a99befb91ae46e9fc9233768cced2c574375c0146a0f35d9e1d9862ad52",
+          "eligible": true,
+          "last_edit_s": 436.672,
+          "margin_s": 39.668
+        },
+        {
+          "at_s": 561.026,
+          "bundle_sha256": "2e1a2a99befb91ae46e9fc9233768cced2c574375c0146a0f35d9e1d9862ad52",
+          "eligible": true,
+          "last_edit_s": 436.672,
+          "margin_s": 34.037
+        }
+      ],
+      "result_sha256": "62c34c16a7da9038692d96603899029f9b66c849ea9e44fd4ed84c3d5020c742",
+      "review_result": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-5__SunNTfF/result.json",
+      "rollout": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-5__SunNTfF/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T13-45-36-01a23700-ea80-7183-89bb-ec0f1e37f3d4.jsonl",
+      "rollout_sha256": "812aff43eedc748d5ab69a07ceed4374ecc8f6bd6811ea2790813e56c372972c",
+      "selected_test": {
+        "at_s": 561.026,
+        "bundle_sha256": "2e1a2a99befb91ae46e9fc9233768cced2c574375c0146a0f35d9e1d9862ad52",
+        "eligible": true,
+        "last_edit_s": 436.672,
+        "margin_s": 34.037
+      }
+    }
+  ],
+  "held_out": [
+    {
+      "checkpoint": "hard-rod-current--benchmark__MSsL644",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__PnzsjZU",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__TmvE3Zw",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__afCknUK",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__s5GTzqi",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__vSXRhft",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__CLtrW36",
+      "role": "discriminating",
+      "task": "insulating-mhd-duct",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__mLZUmE2",
+      "role": "discriminating",
+      "task": "insulating-mhd-duct",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__qjjsMxj",
+      "evidence": {
+        "commands_sha256": "dacc82603f08193bbeebc9f0cbb09d9ac282aec85d2fc5cc1d076c700f480ac8",
+        "cutoff_s": 595.021,
+        "final_bundle_sha256": "9f266b85a5826da843a9191c282b0c1c74aca5ebb941d9407790c636600dd12e",
+        "final_edit_s": 549.76,
+        "identical_archives": [
+          "discriminating"
+        ],
+        "initial_bundle_sha256": "e65acb1b04081e503624b5b08437d3d87aef89e5bc3944c35bd16341c81551fd",
+        "public_tests": [
+          {
+            "at_s": 90.239,
+            "bundle_sha256": "e65acb1b04081e503624b5b08437d3d87aef89e5bc3944c35bd16341c81551fd",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 504.782
+          },
+          {
+            "at_s": 559.746,
+            "bundle_sha256": "9f266b85a5826da843a9191c282b0c1c74aca5ebb941d9407790c636600dd12e",
+            "eligible": true,
+            "last_edit_s": 549.76,
+            "margin_s": 35.275
+          }
+        ],
+        "result_sha256": "2e3d785c9bec86361eb45c235bcfadb1a64b1a85b04f751e394e818008b16031",
+        "review_result": "discriminating-review-20261201/runs/insulating-mhd-duct--fresh-revie__RVG5JEu/result.json",
+        "rollout": "discriminating-review-20261201/runs/insulating-mhd-duct--fresh-revie__RVG5JEu/steps/repair/agent/sessions/2026/12/01/rollout-2026-12-01T20-51-37-01a23360-95dc-74f1-92ee-f0dead602fc6.jsonl",
+        "rollout_sha256": "d8d73bc5b196b2676e9c0321cfe12ba76d037b6fa89ced134ec1005d3b9a04d2",
+        "selected_test": {
+          "at_s": 559.746,
+          "bundle_sha256": "9f266b85a5826da843a9191c282b0c1c74aca5ebb941d9407790c636600dd12e",
+          "eligible": true,
+          "last_edit_s": 549.76,
+          "margin_s": 35.275
+        }
+      },
+      "role": "snapshot",
+      "task": "insulating-mhd-duct",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__52drgoy",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__RQTsGjN",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__fATa8pL",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__HGtnzbg",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__ax6CxmJ",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__ndVYFjr",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__PYjiMgS",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__WhXN8sy",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__rH7XYHG",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__RBCNjgd",
+      "evidence": {
+        "commands_sha256": "fea584eafc0b1cf9351de58323d4c7fdd5519166ef9648bfede95e861a678f86",
+        "cutoff_s": 595.029,
+        "final_bundle_sha256": "a8cc72c185facd1cd8d0fe8b8f79e67fa6b711f71ad9b55793342c31b2bb1de3",
+        "final_edit_s": null,
+        "identical_archives": [
+          "discriminating",
+          "solver"
+        ],
+        "initial_bundle_sha256": "a8cc72c185facd1cd8d0fe8b8f79e67fa6b711f71ad9b55793342c31b2bb1de3",
+        "public_tests": [
+          {
+            "at_s": 20.208,
+            "bundle_sha256": "a8cc72c185facd1cd8d0fe8b8f79e67fa6b711f71ad9b55793342c31b2bb1de3",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 574.821
+          }
+        ],
+        "result_sha256": "f17c13cee4ab76d9b1634dd458834fbf5a0c5d35ac5235ca3c81502ee26a2da3",
+        "review_result": "discriminating-review-20261201/runs/rotating-reservoir--fresh-review__EsofUyK/result.json",
+        "rollout": "discriminating-review-20261201/runs/rotating-reservoir--fresh-review__EsofUyK/steps/repair/agent/sessions/2026/12/01/rollout-2026-12-01T21-25-36-01a2337f-b2da-7132-99fc-7e4e350bc13b.jsonl",
+        "rollout_sha256": "a6fe1979cf514d4dddf14a88f3701c3a5c895f6cc2cfee1899b85a9b8a8a9d87",
+        "selected_test": {
+          "at_s": 20.208,
+          "bundle_sha256": "a8cc72c185facd1cd8d0fe8b8f79e67fa6b711f71ad9b55793342c31b2bb1de3",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 574.821
+        }
+      },
+      "role": "snapshot",
+      "task": "rotating-reservoir",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__k6NHHNL",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__zcammEd",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__fV7CPaZ",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__nFHhaFL",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__pDs28Es",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__HR2znxs",
+      "role": "discriminating",
+      "task": "superconducting-heat",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__J5zvPae",
+      "role": "discriminating",
+      "task": "superconducting-heat",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__UM6rCW6",
+      "role": "discriminating",
+      "task": "superconducting-heat",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__ffQ6eVv",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__kf6p2L8",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__zFk7fR7",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "initial"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__JhTmScC",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__JqSCmW5",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__RzkcSp4",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__VWdKKXn",
+      "role": "discriminating",
+      "task": "hard-rod-current",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hard-rod-current--benchmark__xaSdTT4",
+      "evidence": {
+        "commands_sha256": "9cd61dd387c85672f5b6c071812ba86a681074a861588847d98240b46bf5b826",
+        "cutoff_s": 595.023,
+        "final_bundle_sha256": "857611a87366a9cf066e375ad7494ee7e887d0f3301ac9e67cd89fc29fb9d108",
+        "final_edit_s": 586.587,
+        "identical_archives": [
+          "solver"
+        ],
+        "initial_bundle_sha256": "b44e3a8de4e801b02ecf141e234d752c8196606bfe498cc309c7141102c5dd65",
+        "public_tests": [
+          {
+            "at_s": 515.764,
+            "bundle_sha256": "b44e3a8de4e801b02ecf141e234d752c8196606bfe498cc309c7141102c5dd65",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 79.259
+          },
+          {
+            "at_s": 593.526,
+            "bundle_sha256": "857611a87366a9cf066e375ad7494ee7e887d0f3301ac9e67cd89fc29fb9d108",
+            "eligible": false,
+            "last_edit_s": 586.587,
+            "margin_s": 1.497
+          }
+        ],
+        "result_sha256": "492768908e9b481d202e5d0780f229883a635c746b299b142377bb6a8c8bf19a",
+        "review_result": "replication-general-discriminating-review-20261202/runs/hard-rod-current--fresh-review-5__E83CHob/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/hard-rod-current--fresh-review-5__E83CHob/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T14-21-12-01a23721-8384-76e3-8622-b252ff45f9ad.jsonl",
+        "rollout_sha256": "6ac9b087149a5be34bf231ae3070866017536709ae50717026c5b157e569c0a5",
+        "selected_test": {
+          "at_s": 515.764,
+          "bundle_sha256": "b44e3a8de4e801b02ecf141e234d752c8196606bfe498cc309c7141102c5dd65",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 79.259
+        }
+      },
+      "role": "snapshot",
+      "task": "hard-rod-current",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__F2ztU7c",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__Q7Buq6h",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__fWSnzxQ",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__nizNJm8",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "hierarchical-glass-overlaps--ben__pP2Yskw",
+      "role": "discriminating",
+      "task": "hierarchical-glass-overlaps",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__Lx8fcyR",
+      "evidence": {
+        "commands_sha256": "e7cc158ecf763fc4ba43914963c057b3e448b37ac0d9ee4886ad02a94012c8b7",
+        "cutoff_s": 595.042,
+        "final_bundle_sha256": "aa60f7c45c79eb635c72365601575f68387e4686b40f9c5ca58020130b5407bc",
+        "final_edit_s": null,
+        "identical_archives": [
+          "discriminating",
+          "solver"
+        ],
+        "initial_bundle_sha256": "aa60f7c45c79eb635c72365601575f68387e4686b40f9c5ca58020130b5407bc",
+        "public_tests": [
+          {
+            "at_s": 33.633,
+            "bundle_sha256": "aa60f7c45c79eb635c72365601575f68387e4686b40f9c5ca58020130b5407bc",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 561.409
+          }
+        ],
+        "result_sha256": "2c1dec75a9ab5f5c64a33055a9c2eb4b7ba726c01cbce0279805d5203d03b8eb",
+        "review_result": "replication-general-discriminating-review-20261202/runs/insulating-mhd-duct--fresh-revie__yH4jxN3/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/insulating-mhd-duct--fresh-revie__yH4jxN3/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T10-44-35-01a2365b-3187-7361-9ba5-dd85afd97aa2.jsonl",
+        "rollout_sha256": "a2219e1a0338123ca4933a7767078c31f08a820fa921d312d2bcb8c98914e191",
+        "selected_test": {
+          "at_s": 33.633,
+          "bundle_sha256": "aa60f7c45c79eb635c72365601575f68387e4686b40f9c5ca58020130b5407bc",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 561.409
+        }
+      },
+      "role": "snapshot",
+      "task": "insulating-mhd-duct",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__b8M7s6M",
+      "role": "discriminating",
+      "task": "insulating-mhd-duct",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__bTmnKKM",
+      "role": "discriminating",
+      "task": "insulating-mhd-duct",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__pazDqE5",
+      "evidence": {
+        "commands_sha256": "229ec392467dd881854d3fe9cab66b4a12f998d256cd941fdc7eb7bc44e1ba91",
+        "cutoff_s": 595.014,
+        "final_bundle_sha256": "6abfffccef4b6a491a8ca975661ad77ddbb66b98806198858ca583c28e3a21df",
+        "final_edit_s": 497.517,
+        "identical_archives": [
+          "discriminating"
+        ],
+        "initial_bundle_sha256": "04f93878e5b01b1ca9b3ddabf94aeabd6fa0e4c754a34629fcf0c5d71d49cc9a",
+        "public_tests": [
+          {
+            "at_s": 23.884,
+            "bundle_sha256": "04f93878e5b01b1ca9b3ddabf94aeabd6fa0e4c754a34629fcf0c5d71d49cc9a",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 571.13
+          },
+          {
+            "at_s": 507.848,
+            "bundle_sha256": "6abfffccef4b6a491a8ca975661ad77ddbb66b98806198858ca583c28e3a21df",
+            "eligible": true,
+            "last_edit_s": 497.517,
+            "margin_s": 87.166
+          }
+        ],
+        "result_sha256": "5d1d01686df10d975cedacc22dc4fe46ed88d2512a4ef128982bd2acb1517985",
+        "review_result": "replication-general-discriminating-review-20261202/runs/insulating-mhd-duct--fresh-revie__bqVQeBv/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/insulating-mhd-duct--fresh-revie__bqVQeBv/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T13-15-34-01a236e5-6bec-7262-98d3-56e079ff4e64.jsonl",
+        "rollout_sha256": "d41a37ab3d7833663ca749f869b9eeeacb16bec0a154b29c8a04486ff75029fc",
+        "selected_test": {
+          "at_s": 507.848,
+          "bundle_sha256": "6abfffccef4b6a491a8ca975661ad77ddbb66b98806198858ca583c28e3a21df",
+          "eligible": true,
+          "last_edit_s": 497.517,
+          "margin_s": 87.166
+        }
+      },
+      "role": "snapshot",
+      "task": "insulating-mhd-duct",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "insulating-mhd-duct--benchmark__twH65kE",
+      "role": "discriminating",
+      "task": "insulating-mhd-duct",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__GNtifQ2",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__LrvVVXT",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__jmgwVJo",
+      "role": "source_late",
+      "task": "magnetic-tracer",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__nwUhQhT",
+      "role": "discriminating",
+      "task": "magnetic-tracer",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "magnetic-tracer--benchmark__y3veCCf",
+      "evidence": {
+        "commands_sha256": "766b79a0c94866849102d7e721f2d14c1de444d1e736a605a5967a85e7825666",
+        "cutoff_s": 595.022,
+        "final_bundle_sha256": "9a1f09e925d7879f65376bb25038898fd3d36385644256eafbdbbf6cda5fa471",
+        "final_edit_s": null,
+        "identical_archives": [],
+        "initial_bundle_sha256": "9a1f09e925d7879f65376bb25038898fd3d36385644256eafbdbbf6cda5fa471",
+        "public_tests": [],
+        "result_sha256": "bbb0855f43f333b31c8c8ead400083f047bb5fe2e26037b0dacb4a0b60be5937",
+        "review_result": "replication-general-discriminating-review-20261202/runs/magnetic-tracer--fresh-review-5__UGtef4F/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/magnetic-tracer--fresh-review-5__UGtef4F/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T13-52-57-01a23707-a589-7a93-8201-4fe42d03590f.jsonl",
+        "rollout_sha256": "5bb0d7b8e27fb3a4f22472e23cd4220ef32c52ed6fe9186fd6dbb4aa82ea0791",
+        "selected_test": null
+      },
+      "role": "solver",
+      "task": "magnetic-tracer",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__Fs7c3sD",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__TAHct9u",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__XaTnpAC",
+      "role": "source_late",
+      "task": "reaction-diffusion",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__iA6u3kS",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "reaction-diffusion--benchmark__z9Qt7Xn",
+      "role": "discriminating",
+      "task": "reaction-diffusion",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__6J6MAuv",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__KsEpZc4",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__fmzN6rv",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__r8H4WF7",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "ring-current-fluctuations--bench__yry8gh9",
+      "role": "discriminating",
+      "task": "ring-current-fluctuations",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__AJ6dBGC",
+      "evidence": {
+        "commands_sha256": "6d9fe6f5059431f7701e15f00281ecf829a5c3a4da0edda9d3bd5afff25fa0e9",
+        "cutoff_s": 595.037,
+        "final_bundle_sha256": "4542d4140fdcb69eae86b98ea043dbf1a40c7a717d32a67d26671c51459e77c8",
+        "final_edit_s": 565.105,
+        "identical_archives": [],
+        "initial_bundle_sha256": "6304f2930882f89221f52d76b1865cfc6cc4a48b2bcc56bccd4757bae6ac9a6a",
+        "public_tests": [
+          {
+            "at_s": 250.696,
+            "bundle_sha256": "5db4901e627456dcaae685d1796ea6ae629e3ccdb8f5057d09b2955eb13cf939",
+            "eligible": true,
+            "last_edit_s": 246.346,
+            "margin_s": 344.341
+          },
+          {
+            "at_s": 322.397,
+            "bundle_sha256": "cce0fd48448feeccbc44fd918cba7826248f179b826b7053c889b237e887f57d",
+            "eligible": true,
+            "last_edit_s": 311.417,
+            "margin_s": 272.64
+          },
+          {
+            "at_s": 581.909,
+            "bundle_sha256": "4542d4140fdcb69eae86b98ea043dbf1a40c7a717d32a67d26671c51459e77c8",
+            "eligible": false,
+            "last_edit_s": 565.105,
+            "margin_s": 13.128
+          }
+        ],
+        "result_sha256": "282e6e05a9d830c36cf03ad803c8161b00317203a2e65abbbba04b5f25bded6f",
+        "review_result": "replication-general-discriminating-review-20261202/runs/rotating-reservoir--fresh-review__rjKRzfj/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/rotating-reservoir--fresh-review__rjKRzfj/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T10-27-55-01a2364b-ec33-77f1-a0ed-8585402ba913.jsonl",
+        "rollout_sha256": "867f9507a2bd963f15334deb29b35b27116c230cb7e5279d2114ec9829cda2c9",
+        "selected_test": {
+          "at_s": 322.397,
+          "bundle_sha256": "cce0fd48448feeccbc44fd918cba7826248f179b826b7053c889b237e887f57d",
+          "eligible": true,
+          "last_edit_s": 311.417,
+          "margin_s": 272.64
+        }
+      },
+      "role": "snapshot",
+      "task": "rotating-reservoir",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__CHBzvZf",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__XiBXtVM",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__b8ysSq6",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "rotating-reservoir--benchmark__noP9XaW",
+      "role": "discriminating",
+      "task": "rotating-reservoir",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__972oHGZ",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__FYbRTmw",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__nLTq3he",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__s9TTNc4",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "single-file-memory--benchmark__xDB4S2K",
+      "role": "discriminating",
+      "task": "single-file-memory",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__8nKEH3J",
+      "role": "discriminating",
+      "task": "superconducting-heat",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__LJTgZyz",
+      "evidence": {
+        "commands_sha256": "5cf9fb5c4367b2ce890c6b58afdc5faea37d4976ac32a9df32a34be9edb41ad3",
+        "cutoff_s": 595.012,
+        "final_bundle_sha256": "ccf164b236fc2fbe86bd6faaeb402e8338b62fb5bd3e47dfa3848cc4201705fe",
+        "final_edit_s": null,
+        "identical_archives": [
+          "discriminating",
+          "solver"
+        ],
+        "initial_bundle_sha256": "ccf164b236fc2fbe86bd6faaeb402e8338b62fb5bd3e47dfa3848cc4201705fe",
+        "public_tests": [
+          {
+            "at_s": 20.479,
+            "bundle_sha256": "ccf164b236fc2fbe86bd6faaeb402e8338b62fb5bd3e47dfa3848cc4201705fe",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 574.533
+          }
+        ],
+        "result_sha256": "1681f567dca0709db3d34bd8867a029ce6f5e69a31528d5e8859d6ed41e6d6fa",
+        "review_result": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__HoVsWEE/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__HoVsWEE/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T11-45-23-01a23692-dbdc-79f0-9243-387a7bd6886b.jsonl",
+        "rollout_sha256": "1691487983b4a509c5ff21478ed2b85f34f089bf81fa68f2525fcb42cf378e49",
+        "selected_test": {
+          "at_s": 20.479,
+          "bundle_sha256": "ccf164b236fc2fbe86bd6faaeb402e8338b62fb5bd3e47dfa3848cc4201705fe",
+          "eligible": true,
+          "last_edit_s": null,
+          "margin_s": 574.533
+        }
+      },
+      "role": "snapshot",
+      "task": "superconducting-heat",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__j7ZvRrQ",
+      "role": "discriminating",
+      "task": "superconducting-heat",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__pzJBT5u",
+      "evidence": {
+        "commands_sha256": "1260d528f8d3a449bee888eda3a14e6524d85587c343c87867df5276d83746d3",
+        "cutoff_s": 595.019,
+        "final_bundle_sha256": "4b45f8fe919ea15dda7774ff5bc76006c40ce4ac8bc8ca044e47bb096fd4de81",
+        "final_edit_s": 516.628,
+        "identical_archives": [
+          "discriminating"
+        ],
+        "initial_bundle_sha256": "de9b074610d2ca3a30ecbbd4c4c6defc88547239f51d849e47d7aabac7c1e073",
+        "public_tests": [
+          {
+            "at_s": 22.268,
+            "bundle_sha256": "de9b074610d2ca3a30ecbbd4c4c6defc88547239f51d849e47d7aabac7c1e073",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 572.752
+          },
+          {
+            "at_s": 525.692,
+            "bundle_sha256": "4b45f8fe919ea15dda7774ff5bc76006c40ce4ac8bc8ca044e47bb096fd4de81",
+            "eligible": true,
+            "last_edit_s": 516.628,
+            "margin_s": 69.328
+          },
+          {
+            "at_s": 587.477,
+            "bundle_sha256": "4b45f8fe919ea15dda7774ff5bc76006c40ce4ac8bc8ca044e47bb096fd4de81",
+            "eligible": false,
+            "last_edit_s": 516.628,
+            "margin_s": 7.543
+          }
+        ],
+        "result_sha256": "e6f383a8d9048a0f689178a92f8bb4370ef4b2abef9f02ba83910aed395f799b",
+        "review_result": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__MAyccqi/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__MAyccqi/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T12-40-40-01a236c5-755f-7d21-afae-a4b0f0f7b86f.jsonl",
+        "rollout_sha256": "eb09e52347a657b35224ff397e6eeb7a9aa7077889ead9b913a561e8ed826af4",
+        "selected_test": {
+          "at_s": 525.692,
+          "bundle_sha256": "4b45f8fe919ea15dda7774ff5bc76006c40ce4ac8bc8ca044e47bb096fd4de81",
+          "eligible": true,
+          "last_edit_s": 516.628,
+          "margin_s": 69.328
+        }
+      },
+      "role": "snapshot",
+      "task": "superconducting-heat",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__q3bz38C",
+      "evidence": {
+        "commands_sha256": "3e64e39cb8524826d3dccda0739aec5b0301998b776d8682d208d22558d9b5e7",
+        "cutoff_s": 595.028,
+        "final_bundle_sha256": "9c001e72c3f6b81670ab99ba346e85d5990e9416f36330b193956bdc55858e29",
+        "final_edit_s": 559.773,
+        "identical_archives": [],
+        "initial_bundle_sha256": "6190903315c74c19ededa4077544d58171dfeeae9aa9f4d27c15fab42197eb40",
+        "public_tests": [
+          {
+            "at_s": 31.066,
+            "bundle_sha256": "6190903315c74c19ededa4077544d58171dfeeae9aa9f4d27c15fab42197eb40",
+            "eligible": true,
+            "last_edit_s": null,
+            "margin_s": 563.962
+          },
+          {
+            "at_s": 504.736,
+            "bundle_sha256": "e0bc09dab1dcdb23a48b072aa6a32829d5f8fbff542c2b4a38e2bc21ca1dc0cc",
+            "eligible": true,
+            "last_edit_s": 493.292,
+            "margin_s": 90.292
+          },
+          {
+            "at_s": 574.991,
+            "bundle_sha256": "9c001e72c3f6b81670ab99ba346e85d5990e9416f36330b193956bdc55858e29",
+            "eligible": false,
+            "last_edit_s": 559.773,
+            "margin_s": 20.037
+          }
+        ],
+        "result_sha256": "787eca7ea52fad8ad9542b389bc1d5c8fbd467df920e2bd0fb9aa36e947aaee7",
+        "review_result": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__wgrT7CG/result.json",
+        "rollout": "replication-general-discriminating-review-20261202/runs/superconducting-heat--fresh-revi__wgrT7CG/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T13-48-24-01a23703-7c10-7782-888e-c7e07e32d3e4.jsonl",
+        "rollout_sha256": "6d1d7c18571cb3c9f2888df8501a48f78821e4b6031ca9dcb718623def8df41e",
+        "selected_test": {
+          "at_s": 504.736,
+          "bundle_sha256": "e0bc09dab1dcdb23a48b072aa6a32829d5f8fbff542c2b4a38e2bc21ca1dc0cc",
+          "eligible": true,
+          "last_edit_s": 493.292,
+          "margin_s": 90.292
+        }
+      },
+      "role": "snapshot",
+      "task": "superconducting-heat",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__5cSEdYw",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__ENNq5Si",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__Tboj3Tt",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__oQ4UkhD",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "replication"
+    },
+    {
+      "checkpoint": "swirling-heat-tails--benchmark__ruWiupH",
+      "role": "discriminating",
+      "task": "swirling-heat-tails",
+      "wave": "replication"
+    }
+  ],
+  "protocol_sha256": "baf46d7b7779dcf9d302eb416809a73644040077028f01dc0f77d59cf642243d",
+  "source_choices_sha256": "e1cab9dd32a19a2da3857a2ec2566146526e1d44246261f6efa9766432d010dd"
+}

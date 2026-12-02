@@ -1,0 +1,38 @@
+{
+  "choices_sha256": "9e104cb8e7e8df955d6355afeb471c97a1cf931e9914796dbbadd067df46abe7",
+  "model_tokens": 0,
+  "replays": [
+    {
+      "checkpoint": "rotating-reservoir--benchmark__AJ6dBGC",
+      "task": "rotating-reservoir",
+      "input_receipt_sha256": "a1e804d4227f5bc8db1a2106ad7bdbd751da0248a46f3533c633807e98a608fe",
+      "snapshot_sha256": "cce0fd48448feeccbc44fd918cba7826248f179b826b7053c889b237e887f57d",
+      "result": "deadline-snapshot-regrades-20261202/runs/rotating-reservoir--fresh-review__ybTbrZG/result.json",
+      "result_sha256": "02233a9208b8396c950e78d946adae86f1227fd62d6e36b7a517d014899dc97b",
+      "reward": 0.0,
+      "verifier_seconds": 1.589866
+    },
+    {
+      "checkpoint": "superconducting-heat--benchmark__q3bz38C",
+      "task": "superconducting-heat",
+      "input_receipt_sha256": "08bc6bc5e765701d77b672f38bc93c976f587cb98e9b0fc4ba78733d0432d45b",
+      "snapshot_sha256": "e0bc09dab1dcdb23a48b072aa6a32829d5f8fbff542c2b4a38e2bc21ca1dc0cc",
+      "result": "deadline-snapshot-regrades-20261202/runs/superconducting-heat--fresh-revi__TPkNYm5/result.json",
+      "result_sha256": "e0f15a704d1e098775d84f99e1f697c52dfc3370e1f982e3233e6a7121030d8e",
+      "reward": 0.0,
+      "verifier_seconds": 35.971755
+    }
+  ],
+  "on_time_after_regrading": {
+    "initial": {
+      "planned": 30,
+      "passed": 9,
+      "unknown": 0
+    },
+    "replication": {
+      "planned": 50,
+      "passed": 15,
+      "unknown": 0
+    }
+  }
+}

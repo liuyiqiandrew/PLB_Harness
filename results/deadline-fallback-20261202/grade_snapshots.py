@@ -71,8 +71,16 @@ def main(score):
                             "verifier_seconds": (end - start).total_seconds()})
     save(JOB / "job.json", config)
     if score:
+        archive = read_json(HERE / "snapshot-results.json")
+        require(archive["choices_sha256"] == digest(ELIGIBILITY), "Archived choices differ")
+        updated = {r["checkpoint"]: r["reward"] for r in results}
+        totals = {}
+        for wave in ("initial", "replication"):
+            rows = [r for r in archive["held_out"] if r["wave"] == wave]
+            grades = [updated.get(r["checkpoint"], r["grade"]) for r in rows]
+            totals[wave] = {"planned": len(rows), "passed": grades.count(1), "unknown": grades.count(None)}
         save(HERE / "snapshot-grader-replays.json", {"choices_sha256": digest(ELIGIBILITY), "model_tokens": 0,
-                                                    "replays": results})
+                                                    "replays": results, "on_time_after_regrading": totals})
     print(JOB / "job.json" if not score else results)
 
 

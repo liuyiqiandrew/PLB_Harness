@@ -1,0 +1,710 @@
+{
+  "cases": [
+    {
+      "task": "hard-rod-current",
+      "wave": 1,
+      "checkpoint": "hard-rod-current--benchmark__VWdKKXn",
+      "source_on_time": true,
+      "agent_start_after_config_s": 4.199631,
+      "solver_manifest_mtime_from_config_s": 200.177583,
+      "solver_pointer_upper_bound_from_config_s": 253.724483,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "bb5a2e38e5faabce8181fa920caacd4502a383aa274165db8839026e06a8e7b2",
+        "standard": "02e531cfa176136ce673102041d0cb306d5f8f24743c5669a43e910a166a1db5",
+        "discriminating": "fdee7829cc0e7a8b3f54ace94b8ea2e67687bd6b2d7a451d6ec4071956d87ff7"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 375.696374,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 253.724483,
+          "from_agent_s": 249.524852
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 375.696839,
+          "from_agent_s": 371.497208
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 249.478176,
+          "native_ready_from_config_s": 253.677807,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "02e531cfa176136ce673102041d0cb306d5f8f24743c5669a43e910a166a1db5",
+          "host_copy_from_config_s": 253.724153
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 371.411412,
+          "native_ready_from_config_s": 375.611043,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "fdee7829cc0e7a8b3f54ace94b8ea2e67687bd6b2d7a451d6ec4071956d87ff7",
+          "host_copy_from_config_s": 375.696112
+        }
+      },
+      "host_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 0.0,
+        "solver_fallback": 1.0
+      },
+      "native_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 0.0,
+        "solver_fallback": 1.0
+      }
+    },
+    {
+      "task": "hierarchical-glass-overlaps",
+      "wave": 1,
+      "checkpoint": "hierarchical-glass-overlaps--ben__fWSnzxQ",
+      "source_on_time": true,
+      "agent_start_after_config_s": 4.149215,
+      "solver_manifest_mtime_from_config_s": 200.121763,
+      "solver_pointer_upper_bound_from_config_s": 251.114378,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "de2dfb59feee154fd6099bbd7496cebc6de30667523d9615a185139556e5f25b",
+        "standard": "8f5cb3eed77ab094e7cb62d773f91204620c8355c0bd714a10f613b130ebcb96",
+        "discriminating": "dc47295b61de121407c9472d90c0b98d30125771ae6edf670d291b3feacb329c"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 256.467818,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 251.114378,
+          "from_agent_s": 246.965163
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 256.467985,
+          "from_agent_s": 252.31877
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 246.905624,
+          "native_ready_from_config_s": 251.054839,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "8f5cb3eed77ab094e7cb62d773f91204620c8355c0bd714a10f613b130ebcb96",
+          "host_copy_from_config_s": 251.113751
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 252.204759,
+          "native_ready_from_config_s": 256.353974,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "dc47295b61de121407c9472d90c0b98d30125771ae6edf670d291b3feacb329c",
+          "host_copy_from_config_s": 256.46769
+        }
+      },
+      "host_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      },
+      "native_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      }
+    },
+    {
+      "task": "insulating-mhd-duct",
+      "wave": 1,
+      "checkpoint": "insulating-mhd-duct--benchmark__b8M7s6M",
+      "source_on_time": true,
+      "agent_start_after_config_s": 4.233603,
+      "solver_manifest_mtime_from_config_s": 200.111394,
+      "solver_pointer_upper_bound_from_config_s": 399.924632,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "64538fb5f643e17f5b8f4c50b5c129a07b671b8b7a6631919c1c9413eb6ad5e9",
+        "standard": "ef34fd00c1f738479f01dd495d57df3625b82638b57da3a8a5feb75ad185cc11",
+        "discriminating": "bc776a8e4d25773afdfa2b861294d5a0df5318dfb5ac3a0b1dc8d724f7cec2ef"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 426.243254,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 399.924632,
+          "from_agent_s": 395.691029
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 426.243423,
+          "from_agent_s": 422.00982
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 395.675768,
+          "native_ready_from_config_s": 399.909371,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "ef34fd00c1f738479f01dd495d57df3625b82638b57da3a8a5feb75ad185cc11",
+          "host_copy_from_config_s": 399.922296
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 421.8853,
+          "native_ready_from_config_s": 426.118903,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "bc776a8e4d25773afdfa2b861294d5a0df5318dfb5ac3a0b1dc8d724f7cec2ef",
+          "host_copy_from_config_s": 426.243103
+        }
+      },
+      "host_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      },
+      "native_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      }
+    },
+    {
+      "task": "magnetic-tracer",
+      "wave": 2,
+      "checkpoint": "magnetic-tracer--benchmark__jmgwVJo",
+      "source_on_time": false,
+      "agent_start_after_config_s": 3.771449,
+      "solver_manifest_mtime_from_config_s": -293.761135,
+      "solver_pointer_upper_bound_from_config_s": 425.647782,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "3b86adf589043b5fcff3ab611880e112dfb1a7454ab6749f0a8645ca07e3bc7f",
+        "standard": "62c5c0c921e25b5b27dd814f9fbcee721ff29de0dc51c26056cbb3b9dc457311",
+        "discriminating": "723d9df1c970595acafc592924fb5e84466f79861f29ec7eed05a87a2df91388"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 552.618738,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 425.647782,
+          "from_agent_s": 421.876333
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 552.61936,
+          "from_agent_s": 548.847911
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 421.79797,
+          "native_ready_from_config_s": 425.569419,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "62c5c0c921e25b5b27dd814f9fbcee721ff29de0dc51c26056cbb3b9dc457311",
+          "host_copy_from_config_s": 425.647087
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 548.689335,
+          "native_ready_from_config_s": 552.460784,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "723d9df1c970595acafc592924fb5e84466f79861f29ec7eed05a87a2df91388",
+          "host_copy_from_config_s": 552.618576
+        }
+      },
+      "host_on_time": {
+        "paired": 0,
+        "discriminating_only": 0,
+        "standard_only": 0,
+        "solver_fallback": 0
+      },
+      "native_on_time": {
+        "paired": 0,
+        "discriminating_only": 0,
+        "standard_only": 0,
+        "solver_fallback": 0
+      }
+    },
+    {
+      "task": "reaction-diffusion",
+      "wave": 2,
+      "checkpoint": "reaction-diffusion--benchmark__iA6u3kS",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.85879,
+      "solver_manifest_mtime_from_config_s": -293.798912,
+      "solver_pointer_upper_bound_from_config_s": 276.246543,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "fb4ad1a7d1b667d4d0c12c07ebaf874fbed3227e1917ba31825ba702ca1b9c3c",
+        "standard": "df0f0f90bd34c4135b4ca298c493c7b43d576f13c0c375d30cd034cf3df3f862",
+        "discriminating": "45f218494dc3c41aefd1bdfe646c3791dcbc172a9dec23c057ab2101de574da3"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 298.814693,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 276.246543,
+          "from_agent_s": 272.387752
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 298.814874,
+          "from_agent_s": 294.956084
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 272.179794,
+          "native_ready_from_config_s": 276.038584,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "df0f0f90bd34c4135b4ca298c493c7b43d576f13c0c375d30cd034cf3df3f862",
+          "host_copy_from_config_s": 276.246007
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 294.733206,
+          "native_ready_from_config_s": 298.591996,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "45f218494dc3c41aefd1bdfe646c3791dcbc172a9dec23c057ab2101de574da3",
+          "host_copy_from_config_s": 298.814506
+        }
+      },
+      "host_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      },
+      "native_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      }
+    },
+    {
+      "task": "ring-current-fluctuations",
+      "wave": 2,
+      "checkpoint": "ring-current-fluctuations--bench__r8H4WF7",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.952111,
+      "solver_manifest_mtime_from_config_s": -293.812228,
+      "solver_pointer_upper_bound_from_config_s": 92.276105,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "6898a47a26578dba59848881948e69f1c4051bd3f9ab3507b13aa19b7b735154",
+        "standard": "41c7dcfef0ba4df992016fb839c750988a84e8ecbba3d0d6dd8ec883abce1018",
+        "discriminating": "2471d5d8e33bb6d5a60da100efcfd992aa5b1a1e2dc33a84eade5120b0bec4e5"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 276.484618,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 92.276105,
+          "from_agent_s": 88.323994
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 276.484849,
+          "from_agent_s": 272.532738
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 88.261038,
+          "native_ready_from_config_s": 92.21315,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "41c7dcfef0ba4df992016fb839c750988a84e8ecbba3d0d6dd8ec883abce1018",
+          "host_copy_from_config_s": 92.275663
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 272.385974,
+          "native_ready_from_config_s": 276.338086,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "2471d5d8e33bb6d5a60da100efcfd992aa5b1a1e2dc33a84eade5120b0bec4e5",
+          "host_copy_from_config_s": 276.484392
+        }
+      },
+      "host_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      },
+      "native_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      }
+    },
+    {
+      "task": "rotating-reservoir",
+      "wave": 3,
+      "checkpoint": "rotating-reservoir--benchmark__CHBzvZf",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.756582,
+      "solver_manifest_mtime_from_config_s": -1025.228863,
+      "solver_pointer_upper_bound_from_config_s": 278.589179,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "6e48e628568d4566a911091973df80589a0c4e87b28329cfec4c623533f7cef7",
+        "standard": "c72333272ddd6638e046aa7fe1fb5e7bb0074547860497c2988001b605975c9b",
+        "discriminating": "764e617263e3d079e69c1c1172c374d72c56c6227e88a6b492abaef032898df1"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 278.588934,
+      "transitions": [
+        {
+          "role": "discriminating",
+          "from_config_s": 278.589179,
+          "from_agent_s": 274.832597
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 317.113613,
+          "native_ready_from_config_s": 320.870195,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "c72333272ddd6638e046aa7fe1fb5e7bb0074547860497c2988001b605975c9b",
+          "host_copy_from_config_s": 321.062048
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 274.666399,
+          "native_ready_from_config_s": 278.422981,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "764e617263e3d079e69c1c1172c374d72c56c6227e88a6b492abaef032898df1",
+          "host_copy_from_config_s": 278.588714
+        }
+      },
+      "host_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      },
+      "native_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0.0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      }
+    },
+    {
+      "task": "single-file-memory",
+      "wave": 3,
+      "checkpoint": "single-file-memory--benchmark__xDB4S2K",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.841691,
+      "solver_manifest_mtime_from_config_s": -1025.264889,
+      "solver_pointer_upper_bound_from_config_s": 180.251692,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "47a157295ce9a51e252617a17302eda0a6823b02c07792d7170e5feb4eef0db9",
+        "standard": "8f1a08b6181ff95f8971e58d3aea9e57eccc5b0b935072597c97e6e3297e6c51",
+        "discriminating": "ec5a29763519c8367ddf15d3d1910c606bb46695c5b240d39e20db04dcbf13dd"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 180.251014,
+      "transitions": [
+        {
+          "role": "discriminating",
+          "from_config_s": 180.251692,
+          "from_agent_s": 176.410001
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 192.938447,
+          "native_ready_from_config_s": 196.780138,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "8f1a08b6181ff95f8971e58d3aea9e57eccc5b0b935072597c97e6e3297e6c51",
+          "host_copy_from_config_s": 196.890354
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 176.183817,
+          "native_ready_from_config_s": 180.025507,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "ec5a29763519c8367ddf15d3d1910c606bb46695c5b240d39e20db04dcbf13dd",
+          "host_copy_from_config_s": 180.250852
+        }
+      },
+      "host_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      },
+      "native_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      }
+    },
+    {
+      "task": "superconducting-heat",
+      "wave": 3,
+      "checkpoint": "superconducting-heat--benchmark__j7ZvRrQ",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.874244,
+      "solver_manifest_mtime_from_config_s": -1025.273829,
+      "solver_pointer_upper_bound_from_config_s": 466.566221,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "d60e956eb81c9838be3d131caadbe78bb13cfe02f69342a9e1b5fb73fc083be0",
+        "standard": "672c3493d15ea1f9c44835185d50ba4860d5141e2b1e0fa1847aa12f6fa20f4c"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 466.56557,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 466.566221,
+          "from_agent_s": 462.691977
+        }
+      ],
+      "host_roles": {
+        "paired": "standard",
+        "discriminating_only": null,
+        "standard_only": "standard",
+        "solver_fallback": "solver"
+      },
+      "native_roles": {
+        "paired": "standard",
+        "discriminating_only": null,
+        "standard_only": "standard",
+        "solver_fallback": "solver"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 462.483702,
+          "native_ready_from_config_s": 466.357947,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "672c3493d15ea1f9c44835185d50ba4860d5141e2b1e0fa1847aa12f6fa20f4c",
+          "host_copy_from_config_s": 466.565349
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": null,
+          "native_ready_from_config_s": null,
+          "native_exit_code": 124,
+          "native_manifest_sha256": null,
+          "host_copy_from_config_s": null
+        }
+      },
+      "host_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      },
+      "native_on_time": {
+        "paired": 0.0,
+        "discriminating_only": 0,
+        "standard_only": 0.0,
+        "solver_fallback": 0.0
+      }
+    },
+    {
+      "task": "swirling-heat-tails",
+      "wave": 4,
+      "checkpoint": "swirling-heat-tails--benchmark__Tboj3Tt",
+      "source_on_time": true,
+      "agent_start_after_config_s": 3.295461,
+      "solver_manifest_mtime_from_config_s": -616.966042,
+      "solver_pointer_upper_bound_from_config_s": 349.965417,
+      "solver_pointer_mtime_retained": false,
+      "manifest_sha256": {
+        "solver": "17cfcadf2bce92e04ceb155733e3dbeda9b9adadbbc2739d13510f18b6cb5ac7",
+        "standard": "0f60f1a7c74d37788b662e71f66cd99640f5c9f25253f722d07ee64154a283d4",
+        "discriminating": "fd3f6fffdbab100c2deab98859648ba26b5cee1e38fda913154e25d2020cccde"
+      },
+      "source_existed_before_config": true,
+      "final_pointer_mtime_from_config_s": 378.827886,
+      "transitions": [
+        {
+          "role": "standard",
+          "from_config_s": 349.965417,
+          "from_agent_s": 346.669956
+        },
+        {
+          "role": "discriminating",
+          "from_config_s": 378.82814,
+          "from_agent_s": 375.532679
+        }
+      ],
+      "host_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "native_roles": {
+        "paired": "discriminating",
+        "discriminating_only": "discriminating",
+        "standard_only": "standard",
+        "solver_fallback": "discriminating"
+      },
+      "branches": {
+        "standard": {
+          "native_ready_from_agent_s": 346.449684,
+          "native_ready_from_config_s": 349.745145,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "0f60f1a7c74d37788b662e71f66cd99640f5c9f25253f722d07ee64154a283d4",
+          "host_copy_from_config_s": 349.964856
+        },
+        "discriminating": {
+          "native_ready_from_agent_s": 375.437123,
+          "native_ready_from_config_s": 378.732584,
+          "native_exit_code": 0,
+          "native_manifest_sha256": "fd3f6fffdbab100c2deab98859648ba26b5cee1e38fda913154e25d2020cccde",
+          "host_copy_from_config_s": 378.827431
+        }
+      },
+      "host_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      },
+      "native_on_time": {
+        "paired": 1.0,
+        "discriminating_only": 1.0,
+        "standard_only": 1.0,
+        "solver_fallback": 1.0
+      }
+    }
+  ],
+  "planned": 10,
+  "counts": {
+    "paired": {
+      "passes": 4,
+      "unknown": 0,
+      "roles_differ_from_native": 0
+    },
+    "discriminating_only": {
+      "passes": 4,
+      "unknown": 0,
+      "roles_differ_from_native": 0
+    },
+    "standard_only": {
+      "passes": 3,
+      "unknown": 0,
+      "roles_differ_from_native": 0
+    },
+    "solver_fallback": {
+      "passes": 4,
+      "unknown": 0,
+      "roles_differ_from_native": 0
+    }
+  },
+  "host_paired_roles": {
+    "discriminating": 9,
+    "standard": 1
+  },
+  "pair_clock": "Host config-file creation (mtime) vs native first agent start. Negative times precede the host review window.",
+  "solver_timing": "Solver manifest mtime measures host bundle creation. An overwritten seed pointer is bounded above by its first logged change. An untouched pointer retains its write mtime.",
+  "standalone_controls": "Use the host receipt's completed copy time under the config clock. The paired result uses actual pointer transitions.",
+  "native_choices_sha256": "b31f92ea3b13e6bfaa8369cabaad621984a88149ec8f2e6a4dfa31d53b827ab6",
+  "native_scores_sha256": "5cb8412f58f3dbef02566ae8ac1da0b033b50422e18f73aa14bd0496f01e8118"
+}

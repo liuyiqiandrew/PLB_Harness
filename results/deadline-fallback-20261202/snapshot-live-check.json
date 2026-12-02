@@ -1,0 +1,67 @@
+{
+  "audit_script_sha256": "42b854009b2eb5779ca539a895a4e11df932247dc1c3f3bf4fbb17f6b24ef1fd",
+  "bundle_receipts": {
+    "discriminating": {
+      "app": "parallel-review-pilot-20261202/wave-3/runs/superconducting-heat--discrimina__k93odP5/steps/repair/artifacts/app",
+      "sha256": "647d2886a735ba14a392544e07d7cced97cf6b24bf90fc676eab63861bc25e0e"
+    },
+    "solver": {
+      "app": "replication-general-solve-20261202/runs/superconducting-heat--benchmark__j7ZvRrQ/artifacts/app",
+      "sha256": "2c7a3f5c211a78b8f8a5e787552bb6178c420a98380d36e2a892c1c3418246a7"
+    },
+    "standard": {
+      "app": "parallel-review-pilot-20261202/wave-3/runs/superconducting-heat--standard__kV4BZEd/steps/repair/artifacts/app",
+      "sha256": "8066f92b8fd70735aafd7e9d792d5c8a3b2be00f736c9ae55ac2f25c7429b522"
+    }
+  },
+  "evidence": {
+    "commands_sha256": "2e555dbbce87cbc52d6b391bb1bcdffd7b1f918a260a5898f3b80702ef193cf7",
+    "cutoff_s": 595.032,
+    "final_bundle_sha256": "647d2886a735ba14a392544e07d7cced97cf6b24bf90fc676eab63861bc25e0e",
+    "final_edit_s": 575.226,
+    "identical_archives": [
+      "solver"
+    ],
+    "initial_bundle_sha256": "2c7a3f5c211a78b8f8a5e787552bb6178c420a98380d36e2a892c1c3418246a7",
+    "public_tests": [
+      {
+        "at_s": 31.452,
+        "bundle_sha256": "2c7a3f5c211a78b8f8a5e787552bb6178c420a98380d36e2a892c1c3418246a7",
+        "eligible": true,
+        "last_edit_s": null,
+        "margin_s": 563.58
+      },
+      {
+        "at_s": 578.276,
+        "bundle_sha256": "647d2886a735ba14a392544e07d7cced97cf6b24bf90fc676eab63861bc25e0e",
+        "eligible": false,
+        "last_edit_s": 575.226,
+        "margin_s": 16.756
+      },
+      {
+        "at_s": 591.987,
+        "bundle_sha256": "647d2886a735ba14a392544e07d7cced97cf6b24bf90fc676eab63861bc25e0e",
+        "eligible": false,
+        "last_edit_s": 575.226,
+        "margin_s": 3.045
+      }
+    ],
+    "result_sha256": "8acd828a81f885cdce2a7edb29c55b6851fa263ddfeb51116ea4c41ee186b55c",
+    "review_result": "parallel-review-pilot-20261202/wave-3/runs/superconducting-heat--discrimina__k93odP5/result.json",
+    "rollout": "parallel-review-pilot-20261202/wave-3/runs/superconducting-heat--discrimina__k93odP5/steps/repair/agent/sessions/2026/12/02/rollout-2026-12-02T19-40-49-01a23846-202c-7020-b880-10b9b95b1232.jsonl",
+    "rollout_sha256": "9e880c1e337da40e5446df7f16c73c9c35ce63eb0d9907ab64611e5ad59cb6a8",
+    "selected_test": {
+      "at_s": 31.452,
+      "bundle_sha256": "2c7a3f5c211a78b8f8a5e787552bb6178c420a98380d36e2a892c1c3418246a7",
+      "eligible": true,
+      "last_edit_s": null,
+      "margin_s": 563.58
+    }
+  },
+  "identical_archives": [
+    "solver"
+  ],
+  "protocol_sha256": "baf46d7b7779dcf9d302eb416809a73644040077028f01dc0f77d59cf642243d",
+  "purpose": "Retrospective, grade-blind public reconstruction on the only live discriminating-review timeout. No live snapshot publication or additional grading.",
+  "source_trial": "superconducting-heat--benchmark__j7ZvRrQ"
+}

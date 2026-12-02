@@ -1,0 +1,72 @@
+[
+  {
+    "task": "hard-rod-current",
+    "cell": "hard-rod-current--fresh-review-4",
+    "source_trial": "hard-rod-current--benchmark__VWdKKXn",
+    "model_sha256": "03db6b9d7520c0144b04fd8df0bc0f74c08656c4f898302407d807a3a50e571e",
+    "selection_sha256": "123f9101f73357b74de9febeb242653a73d7313e3e8ebb9ec914809e6fcaafa6"
+  },
+  {
+    "task": "hierarchical-glass-overlaps",
+    "cell": "hierarchical-glass-overlaps--fresh-review-3",
+    "source_trial": "hierarchical-glass-overlaps--ben__fWSnzxQ",
+    "model_sha256": "6a2383d00d24d7b2dcd70a63815f749dcce6c2cd0ed4f2f45d1fa844c4136f3f",
+    "selection_sha256": "44ac5925085b121f1cf6757d64f8bdd6a62d69e25b2ec7751785529dff320525"
+  },
+  {
+    "task": "insulating-mhd-duct",
+    "cell": "insulating-mhd-duct--fresh-review-2",
+    "source_trial": "insulating-mhd-duct--benchmark__b8M7s6M",
+    "model_sha256": "871cf5c8e70febaa8e2a899a66064bdf4fe12c47917b5788f8d00d0487c06f31",
+    "selection_sha256": "12470449ec148736b3f6d594d40bacbf35a6ba4dddcf9fabe29ed6f7963a5f8b"
+  },
+  {
+    "task": "magnetic-tracer",
+    "cell": "magnetic-tracer--fresh-review-3",
+    "source_trial": "magnetic-tracer--benchmark__jmgwVJo",
+    "model_sha256": "7e13d11687c91fda9f2d4d922e3fa36f9fdc8ca7475c125b6e169544f3190461",
+    "selection_sha256": "183401451b9f8e979adb6b5528f863beec98fafe531a47d5a790a54cb9b373a0"
+  },
+  {
+    "task": "reaction-diffusion",
+    "cell": "reaction-diffusion--fresh-review-4",
+    "source_trial": "reaction-diffusion--benchmark__iA6u3kS",
+    "model_sha256": "3a0c1a9669dc89db90d389850f1cb4c2acbba85d00e01a395db0d79d8ee755b3",
+    "selection_sha256": "01ad6cc9a5368a252e753eddce53275d5dd3d66276063956e2d9c14a0f4b62c1"
+  },
+  {
+    "task": "ring-current-fluctuations",
+    "cell": "ring-current-fluctuations--fresh-review-4",
+    "source_trial": "ring-current-fluctuations--bench__r8H4WF7",
+    "model_sha256": "03779f024b30b33eb4673e17f60e76affa1716d4efbf6b2de7eb97f52e33b884",
+    "selection_sha256": "00b71e062f643239507dd97ae5c44a51b0d4e5b1c405e73e15ab87c5897b493a"
+  },
+  {
+    "task": "rotating-reservoir",
+    "cell": "rotating-reservoir--fresh-review-2",
+    "source_trial": "rotating-reservoir--benchmark__CHBzvZf",
+    "model_sha256": "d3bfddef59d9c637ace81427aed4015cb78a71ae491ca799dd2b86e1fa4ec8d2",
+    "selection_sha256": "38aa6d1bbdc1cb955d8456141c5df0b91207833b3abc453447b53afcdaf30a97"
+  },
+  {
+    "task": "single-file-memory",
+    "cell": "single-file-memory--fresh-review-5",
+    "source_trial": "single-file-memory--benchmark__xDB4S2K",
+    "model_sha256": "943355200d763fc5a2a946a87b20d194d05301a5d65cb996a3813debb47cde2f",
+    "selection_sha256": "4b45c8b6593e5f9d37beccf836ce87902ac10a010abb31a65912711377ca740c"
+  },
+  {
+    "task": "superconducting-heat",
+    "cell": "superconducting-heat--fresh-review-3",
+    "source_trial": "superconducting-heat--benchmark__j7ZvRrQ",
+    "model_sha256": "80684d55ba27d0170b074954270073bd57b5dec09d7ab7e2a884e8aac08ebfb0",
+    "selection_sha256": "5f0ea1c7a8d379d741a9d4dcd74aa4c3ee4f3088198ebfb54bdeaa9cce02e888"
+  },
+  {
+    "task": "swirling-heat-tails",
+    "cell": "swirling-heat-tails--fresh-review-3",
+    "source_trial": "swirling-heat-tails--benchmark__Tboj3Tt",
+    "model_sha256": "6de52edc4a20966f200ce06be774609628da8fc81c88027f0c85aeca140f2e24",
+    "selection_sha256": "0b94d3bdd57b10fec3c61df66ed6e464d7c2edca3fa69bd75d67ed19d050f67f"
+  }
+]

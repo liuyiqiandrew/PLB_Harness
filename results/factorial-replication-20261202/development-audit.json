@@ -1,0 +1,24 @@
+{
+  "input_export_sha256": "64bc96fa4a03fb3c32aa5a3774f04a2559ca00d73ec12c6a4b17ecb82888d5a5",
+  "tasks": {
+    "entropy-anomaly": {
+      "observer_labels_sha256": "59b6cca03d754766d27a690f4aa5e7c66df1f88ba94da2f0496c14b02ca7b875",
+      "sessions": 30,
+      "two_approach_solvers": 5,
+      "computed_both_initially_named_predictions": 0
+    },
+    "finite-ion-cloud": {
+      "observer_labels_sha256": "db475633325d8b95c70d0780928b3974eb89893b974b6fabfefb8b32b175cd8f",
+      "sessions": 30,
+      "two_approach_solvers": 5,
+      "computed_both_initially_named_predictions": 0
+    },
+    "finite-layer-phoresis": {
+      "observer_labels_sha256": "b17861b329c047a1b3aaba190b32f66a31a2e862e0c18ac50dda883def1906c2",
+      "sessions": 30,
+      "two_approach_solvers": 5,
+      "computed_both_initially_named_predictions": 0
+    }
+  },
+  "published_evidence": "Only behavioral judgments and matched public event timestamps are retained."
+}

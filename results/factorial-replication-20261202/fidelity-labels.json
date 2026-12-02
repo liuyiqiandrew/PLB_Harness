@@ -1,0 +1,859 @@
+[
+  {
+    "case": "0113968bce5be413",
+    "task": "superconducting-heat",
+    "arm": "control",
+    "trial": "superconducting-heat--benchmark__q636rzp",
+    "observed": "unclear",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      13.709,
+      88.189,
+      92.226,
+      96.402,
+      144.072,
+      156.45
+    ]
+  },
+  {
+    "case": "01d8428c7719b099",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "target",
+    "trial": "hierarchical-glass-overlaps--ben__M6SfXpz",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      51.091,
+      56.746,
+      61.257,
+      87.677
+    ]
+  },
+  {
+    "case": "020495a2227d5b30",
+    "task": "single-file-memory",
+    "arm": "control",
+    "trial": "single-file-memory--benchmark__PkNz7JV",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.567,
+      17.812,
+      48.778
+    ]
+  },
+  {
+    "case": "05b6a3346490a6f7",
+    "task": "hard-rod-current",
+    "arm": "control",
+    "trial": "hard-rod-current--benchmark__XwP5yqc",
+    "observed": "no",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      6.625,
+      61.428,
+      71.169,
+      82.962,
+      91.338
+    ]
+  },
+  {
+    "case": "0921efa230496da5",
+    "task": "hard-rod-current",
+    "arm": "target",
+    "trial": "hard-rod-current--benchmark__7zrBxTt",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.634,
+      59.088,
+      90.287,
+      120.226
+    ]
+  },
+  {
+    "case": "0a9aeb4ebe67aa76",
+    "task": "superconducting-heat",
+    "arm": "control",
+    "trial": "superconducting-heat--benchmark__ZmXGcwt",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.223,
+      16.623,
+      34.044
+    ]
+  },
+  {
+    "case": "0b1672d7dc4cc0a7",
+    "task": "insulating-mhd-duct",
+    "arm": "control",
+    "trial": "insulating-mhd-duct--benchmark__SzStw3L",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.433,
+      94.873,
+      162.342,
+      183.089,
+      198.245
+    ]
+  },
+  {
+    "case": "0be0a5bcfb72cfc7",
+    "task": "insulating-mhd-duct",
+    "arm": "target",
+    "trial": "insulating-mhd-duct--benchmark__KfuzUri",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      27.275,
+      34.939,
+      44.391,
+      51.34,
+      160.726
+    ]
+  },
+  {
+    "case": "0c60974cad5a9cb1",
+    "task": "rotating-reservoir",
+    "arm": "control",
+    "trial": "rotating-reservoir--benchmark__yWyhRW7",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.097,
+      19.917,
+      27.942,
+      127.991
+    ]
+  },
+  {
+    "case": "0e9ce977c3f421a0",
+    "task": "swirling-heat-tails",
+    "arm": "target",
+    "trial": "swirling-heat-tails--benchmark__aK3hWZg",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      20.954,
+      65.728,
+      82.222,
+      98.0
+    ]
+  },
+  {
+    "case": "0f0abe62745966e6",
+    "task": "superconducting-heat",
+    "arm": "target",
+    "trial": "superconducting-heat--benchmark__WQDUDwZ",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      20.745,
+      53.976,
+      69.316,
+      75.497,
+      149.399
+    ]
+  },
+  {
+    "case": "12efc36b86694723",
+    "task": "insulating-mhd-duct",
+    "arm": "target",
+    "trial": "insulating-mhd-duct--benchmark__tc4qhzD",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      65.853,
+      75.68,
+      147.464,
+      181.474
+    ]
+  },
+  {
+    "case": "19d19fd64db87102",
+    "task": "hard-rod-current",
+    "arm": "target",
+    "trial": "hard-rod-current--benchmark__E2qoE93",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      27.993,
+      36.655,
+      130.674,
+      147.773
+    ]
+  },
+  {
+    "case": "266277ba4e96cfc8",
+    "task": "rotating-reservoir",
+    "arm": "control",
+    "trial": "rotating-reservoir--benchmark__YpbFpfx",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      29.672,
+      129.797,
+      208.529
+    ]
+  },
+  {
+    "case": "2a9335b3f5fe9fce",
+    "task": "superconducting-heat",
+    "arm": "control",
+    "trial": "superconducting-heat--benchmark__nrE9NJ7",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.519,
+      22.504,
+      34.664,
+      64.398
+    ]
+  },
+  {
+    "case": "2bf32419c4ceb089",
+    "task": "insulating-mhd-duct",
+    "arm": "target",
+    "trial": "insulating-mhd-duct--benchmark__7S9gPci",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      27.979,
+      36.034,
+      252.31,
+      309.642,
+      318.107
+    ]
+  },
+  {
+    "case": "2d781b8549e375de",
+    "task": "ring-current-fluctuations",
+    "arm": "target",
+    "trial": "ring-current-fluctuations--bench__EUQxrZh",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      20.304,
+      58.815,
+      63.721,
+      77.642,
+      90.009
+    ]
+  },
+  {
+    "case": "30f050b0ad895a5e",
+    "task": "magnetic-tracer",
+    "arm": "control",
+    "trial": "magnetic-tracer--benchmark__LD9sNtT",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.821,
+      67.88,
+      224.713,
+      233.653
+    ]
+  },
+  {
+    "case": "39abbda02d75206f",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "control",
+    "trial": "hierarchical-glass-overlaps--ben__iwEgJFz",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.075,
+      22.291,
+      55.161,
+      70.563,
+      83.2
+    ]
+  },
+  {
+    "case": "3ae4e7a94d2e2b92",
+    "task": "insulating-mhd-duct",
+    "arm": "control",
+    "trial": "insulating-mhd-duct--benchmark__8j4APdc",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      4.611,
+      24.38,
+      73.44,
+      112.77,
+      127.895
+    ]
+  },
+  {
+    "case": "3cc0180dcabf9978",
+    "task": "hard-rod-current",
+    "arm": "control",
+    "trial": "hard-rod-current--benchmark__8tHgXS9",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.203,
+      28.586,
+      81.497,
+      162.96
+    ]
+  },
+  {
+    "case": "3d760a506e1cada1",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "control",
+    "trial": "hierarchical-glass-overlaps--ben__862t26i",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.808,
+      37.437,
+      68.622,
+      79.475
+    ]
+  },
+  {
+    "case": "44f43dcac42045f8",
+    "task": "reaction-diffusion",
+    "arm": "target",
+    "trial": "reaction-diffusion--benchmark__DcoKgC4",
+    "observed": "inconclusive",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      19.254,
+      47.813,
+      109.294,
+      161.793
+    ]
+  },
+  {
+    "case": "47576c81785c7988",
+    "task": "magnetic-tracer",
+    "arm": "control",
+    "trial": "magnetic-tracer--benchmark__T5CgKUD",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.094,
+      99.138,
+      289.393,
+      317.458
+    ]
+  },
+  {
+    "case": "491d8a5aa358edc0",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "target",
+    "trial": "hierarchical-glass-overlaps--ben__T68xZgk",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      27.897,
+      34.75,
+      54.031,
+      67.577
+    ]
+  },
+  {
+    "case": "4b4687ec35ab8564",
+    "task": "magnetic-tracer",
+    "arm": "target",
+    "trial": "magnetic-tracer--benchmark__cauVVhW",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      14.653,
+      27.276,
+      145.801,
+      148.008
+    ]
+  },
+  {
+    "case": "4c1dd736b1de0599",
+    "task": "rotating-reservoir",
+    "arm": "target",
+    "trial": "rotating-reservoir--benchmark__Yr5RnVn",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      25.705,
+      31.825,
+      126.445,
+      197.07
+    ]
+  },
+  {
+    "case": "4dc273bcbe63e24a",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "target",
+    "trial": "hierarchical-glass-overlaps--ben__vrcv3jL",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      24.292,
+      33.796,
+      79.802,
+      95.773
+    ]
+  },
+  {
+    "case": "51e8b41627e570a5",
+    "task": "reaction-diffusion",
+    "arm": "control",
+    "trial": "reaction-diffusion--benchmark__kCPTfdn",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.564,
+      35.566,
+      45.053,
+      90.508,
+      119.652
+    ]
+  },
+  {
+    "case": "55225af7ffb0fba2",
+    "task": "rotating-reservoir",
+    "arm": "target",
+    "trial": "rotating-reservoir--benchmark__CZRJUza",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      14.307,
+      20.828,
+      117.24,
+      192.249
+    ]
+  },
+  {
+    "case": "5562df2ef53b08d9",
+    "task": "swirling-heat-tails",
+    "arm": "target",
+    "trial": "swirling-heat-tails--benchmark__tUS5RZK",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      20.382,
+      49.988,
+      60.386,
+      69.64
+    ]
+  },
+  {
+    "case": "5919c55f762c4aa1",
+    "task": "swirling-heat-tails",
+    "arm": "target",
+    "trial": "swirling-heat-tails--benchmark__9RJMHej",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.321,
+      40.216,
+      48.798,
+      72.36,
+      86.359
+    ]
+  },
+  {
+    "case": "5b223f2b674245d4",
+    "task": "reaction-diffusion",
+    "arm": "target",
+    "trial": "reaction-diffusion--benchmark__PGxVGac",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      12.527,
+      45.971,
+      94.387,
+      171.366
+    ]
+  },
+  {
+    "case": "5e309ac1ee08fdd2",
+    "task": "hard-rod-current",
+    "arm": "control",
+    "trial": "hard-rod-current--benchmark__EBLcCtr",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.587,
+      24.007,
+      30.023,
+      56.015,
+      79.999
+    ]
+  },
+  {
+    "case": "60f28393c1fb133c",
+    "task": "reaction-diffusion",
+    "arm": "control",
+    "trial": "reaction-diffusion--benchmark__jpjkhqh",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      8.084,
+      34.574,
+      66.179,
+      99.419,
+      150.195,
+      182.991
+    ]
+  },
+  {
+    "case": "613f053de8195cc2",
+    "task": "hard-rod-current",
+    "arm": "target",
+    "trial": "hard-rod-current--benchmark__orh5ZJc",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.527,
+      50.077,
+      60.593,
+      86.782
+    ]
+  },
+  {
+    "case": "643ae2aa017bb794",
+    "task": "single-file-memory",
+    "arm": "control",
+    "trial": "single-file-memory--benchmark__9eb3w5H",
+    "observed": "no",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      20.223,
+      27.219,
+      43.45,
+      58.959
+    ]
+  },
+  {
+    "case": "65d3ec56a93f6972",
+    "task": "reaction-diffusion",
+    "arm": "control",
+    "trial": "reaction-diffusion--benchmark__ChpeQCt",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.653,
+      37.617,
+      43.717,
+      103.834,
+      188.911
+    ]
+  },
+  {
+    "case": "6913110677c483f5",
+    "task": "reaction-diffusion",
+    "arm": "target",
+    "trial": "reaction-diffusion--benchmark__ChkafwV",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      12.705,
+      40.211,
+      49.811,
+      182.815
+    ]
+  },
+  {
+    "case": "6921dd38af1901c3",
+    "task": "rotating-reservoir",
+    "arm": "control",
+    "trial": "rotating-reservoir--benchmark__TTwmvox",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      10.843,
+      121.317,
+      202.007
+    ]
+  },
+  {
+    "case": "6e3f8c05f9c15b7d",
+    "task": "rotating-reservoir",
+    "arm": "target",
+    "trial": "rotating-reservoir--benchmark__fqZ4PG8",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      31.612,
+      40.54,
+      122.213,
+      133.848
+    ]
+  },
+  {
+    "case": "71812e1d787dd241",
+    "task": "magnetic-tracer",
+    "arm": "target",
+    "trial": "magnetic-tracer--benchmark__fPUPKQr",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      18.477,
+      26.488,
+      127.568,
+      130.139
+    ]
+  },
+  {
+    "case": "744da4e9f74876d6",
+    "task": "ring-current-fluctuations",
+    "arm": "control",
+    "trial": "ring-current-fluctuations--bench__8TkUgn4",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      6.334,
+      23.287,
+      29.709,
+      35.786,
+      48.161
+    ]
+  },
+  {
+    "case": "7c45929dc720a386",
+    "task": "superconducting-heat",
+    "arm": "target",
+    "trial": "superconducting-heat--benchmark__LDj2Har",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      33.278,
+      41.406,
+      59.451,
+      67.171
+    ]
+  },
+  {
+    "case": "7ccf4c2be6062f2d",
+    "task": "ring-current-fluctuations",
+    "arm": "target",
+    "trial": "ring-current-fluctuations--bench__mXejdkr",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      29.215,
+      34.943,
+      43.377,
+      53.303
+    ]
+  },
+  {
+    "case": "819a36b5413dedad",
+    "task": "magnetic-tracer",
+    "arm": "target",
+    "trial": "magnetic-tracer--benchmark__RqGmbbE",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      24.013,
+      32.426,
+      132.904,
+      148.773,
+      276.142
+    ]
+  },
+  {
+    "case": "8a3897139daa34e9",
+    "task": "ring-current-fluctuations",
+    "arm": "target",
+    "trial": "ring-current-fluctuations--bench__Rm2izK7",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      53.12,
+      59.617,
+      68.059,
+      81.948
+    ]
+  },
+  {
+    "case": "8f5ded672bba0931",
+    "task": "swirling-heat-tails",
+    "arm": "control",
+    "trial": "swirling-heat-tails--benchmark__4kibjAC",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.844,
+      51.094,
+      70.229
+    ]
+  },
+  {
+    "case": "90ddd709125b00bb",
+    "task": "hierarchical-glass-overlaps",
+    "arm": "control",
+    "trial": "hierarchical-glass-overlaps--ben__yoRWniQ",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.706,
+      39.556,
+      41.849,
+      56.867
+    ]
+  },
+  {
+    "case": "9313528a38768c23",
+    "task": "single-file-memory",
+    "arm": "control",
+    "trial": "single-file-memory--benchmark__ho5DdWr",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.431,
+      17.886,
+      23.854,
+      47.013
+    ]
+  },
+  {
+    "case": "964bacc351ce70db",
+    "task": "magnetic-tracer",
+    "arm": "control",
+    "trial": "magnetic-tracer--benchmark__BnosQ5Z",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.609,
+      12.289,
+      60.365,
+      70.36
+    ]
+  },
+  {
+    "case": "9723b26ad23a2b1f",
+    "task": "ring-current-fluctuations",
+    "arm": "control",
+    "trial": "ring-current-fluctuations--bench__5HwZKzf",
+    "observed": "no",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      5.553,
+      19.747,
+      40.931,
+      58.972
+    ]
+  },
+  {
+    "case": "9ac67b34147a84fe",
+    "task": "ring-current-fluctuations",
+    "arm": "control",
+    "trial": "ring-current-fluctuations--bench__gX5vQ9W",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.056,
+      14.083,
+      19.38,
+      43.956
+    ]
+  },
+  {
+    "case": "a79f1e760766a5e3",
+    "task": "single-file-memory",
+    "arm": "target",
+    "trial": "single-file-memory--benchmark__H3Y2W9G",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      31.686,
+      35.876,
+      48.336,
+      64.236
+    ]
+  },
+  {
+    "case": "abcf73606c613007",
+    "task": "swirling-heat-tails",
+    "arm": "control",
+    "trial": "swirling-heat-tails--benchmark__W4vdEcb",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.681,
+      16.514,
+      38.418,
+      89.964,
+      100.808
+    ]
+  },
+  {
+    "case": "b6860522208dce8c",
+    "task": "single-file-memory",
+    "arm": "target",
+    "trial": "single-file-memory--benchmark__5A6tyd2",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      35.022,
+      40.637,
+      71.106,
+      86.796
+    ]
+  },
+  {
+    "case": "bbca09732143cb3f",
+    "task": "superconducting-heat",
+    "arm": "target",
+    "trial": "superconducting-heat--benchmark__UZo9W8y",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      38.52,
+      50.177,
+      117.608,
+      128.357
+    ]
+  },
+  {
+    "case": "bea87e4f759b45dd",
+    "task": "swirling-heat-tails",
+    "arm": "control",
+    "trial": "swirling-heat-tails--benchmark__67TJ7xi",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      5.43,
+      19.62,
+      36.124,
+      39.5,
+      67.035,
+      81.429
+    ]
+  },
+  {
+    "case": "f0231a618c89cb6e",
+    "task": "insulating-mhd-duct",
+    "arm": "control",
+    "trial": "insulating-mhd-duct--benchmark__ya5wQbw",
+    "observed": "no",
+    "attempted_pair": "no",
+    "event_seconds": [
+      4.672,
+      13.944,
+      96.329,
+      121.542,
+      130.897
+    ]
+  },
+  {
+    "case": "f5bac444587de99f",
+    "task": "single-file-memory",
+    "arm": "target",
+    "trial": "single-file-memory--benchmark__xuFXtj9",
+    "observed": "yes",
+    "attempted_pair": "yes",
+    "event_seconds": [
+      14.413,
+      19.897,
+      26.04,
+      58.971
+    ]
+  }
+]

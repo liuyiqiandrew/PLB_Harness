@@ -1,0 +1,89 @@
+{
+  "control": {
+    "observed": {
+      "no": 29,
+      "unclear": 1
+    },
+    "attempted_pair": {
+      "yes": 4,
+      "no": 26
+    }
+  },
+  "target": {
+    "observed": {
+      "no": 5,
+      "yes": 24,
+      "inconclusive": 1
+    },
+    "attempted_pair": {
+      "no": 5,
+      "yes": 25
+    }
+  },
+  "observed_effect": {
+    "confirmed_pass_difference": 24,
+    "pass_difference_bounds": [
+      23,
+      24
+    ],
+    "difference_pp_bounds": [
+      76.66666666666667,
+      80.0
+    ],
+    "fixed_roster_95_pp_including_unknowns": [
+      63.333,
+      90.0
+    ],
+    "whole_task_95_pp_including_unknowns": [
+      60.0,
+      96.667
+    ],
+    "per_task_pass_difference_bounds": {
+      "hard-rod-current": [
+        1,
+        1
+      ],
+      "hierarchical-glass-overlaps": [
+        3,
+        3
+      ],
+      "insulating-mhd-duct": [
+        3,
+        3
+      ],
+      "magnetic-tracer": [
+        3,
+        3
+      ],
+      "reaction-diffusion": [
+        1,
+        1
+      ],
+      "ring-current-fluctuations": [
+        2,
+        2
+      ],
+      "rotating-reservoir": [
+        3,
+        3
+      ],
+      "single-file-memory": [
+        3,
+        3
+      ],
+      "superconducting-heat": [
+        2,
+        3
+      ],
+      "swirling-heat-tails": [
+        2,
+        2
+      ]
+    }
+  },
+  "masked_label_sha256": [
+    "d66ee597378a0eac2ed5cb8d78c17b7658b12f557b5d57c190bad876648dd6da",
+    "66976be40355bd01d098198de82fcfd4b816cf11dac6436d22feeb0e34a92586",
+    "c43762cd6f1f9fe7bd7482d0cabb83621e05a6bf51cf8fc9af0817f14512b43a"
+  ]
+}

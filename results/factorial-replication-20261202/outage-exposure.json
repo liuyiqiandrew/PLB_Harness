@@ -1,0 +1,281 @@
+{
+  "primary": "trajectory-executable-two-disc-review-20261202",
+  "original_plan_sha256": "084782c300bb3bf7687487aa9ca4d4df0013070505fd3c05fd52f19364790f39",
+  "host_interval_utc": [
+    "2026-12-02T15:58:03+00:00",
+    "2026-12-02T17:13:07+00:00"
+  ],
+  "host_evidence": "pmset-outage.txt",
+  "host_evidence_sha256": "4479c70f54db3bfc4a7a0343147e50a89c8dbeedbcb1aae0f376566bb8b591fa",
+  "selection": "Original review agent started at or before wake, ended at or after clamshell suspension, and recorded positive model ledger tokens or a completed CLI item. No grade or completion status is used to select.",
+  "full_primary_denominator": 50,
+  "resample_rule": "One new fresh review per exposed checkpoint; same frozen input, review prompt, image, model and deadline. Replace every exposed cell only in a separate 50-workflow sensitivity analysis; keep every primary outcome.",
+  "frozen_at_utc": "2026-12-02T17:20:57.168481+00:00",
+  "ineligible_zero_activity_overlaps": [],
+  "records": [
+    {
+      "cell": "hard-rod-current--fresh-review-2",
+      "task": "hard-rod-current",
+      "original_trial": "hard-rod-current--fresh-review-2__rJLeDR4",
+      "original_relative_path": "runs/hard-rod-current--fresh-review-2__rJLeDR4/result.json",
+      "original_result_sha256": "7cf6bbbb01b104af79d9ae4c7aeac2fa089dad7171aa4712188b6b63b88411ba",
+      "source_trial": "hard-rod-current--benchmark__E2qoE93",
+      "source_model_sha256": "1b8a2cb5078498dceeb2da287c8997dfaeba526f441320075141a46a5d6a86e7",
+      "source_result_sha256": "4094e653edd6250b852da206b0909faed8905ad1abf68e8d26aa136bb32571a1",
+      "input_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "1b8a2cb5078498dceeb2da287c8997dfaeba526f441320075141a46a5d6a86e7",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:56:42.849029Z",
+        "finished_at": "2026-12-02T17:02:25.687195Z"
+      },
+      "ledger_tokens": 319560,
+      "completed_items": 23
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-3",
+      "task": "hard-rod-current",
+      "original_trial": "hard-rod-current--fresh-review-3__n5SGXEd",
+      "original_relative_path": "runs/hard-rod-current--fresh-review-3__n5SGXEd/result.json",
+      "original_result_sha256": "85b05e58e6486a5737abdde459325b6c4cf2933a30cc119b9b5257fa75ebc244",
+      "source_trial": "hard-rod-current--benchmark__QYY67iT",
+      "source_model_sha256": "0118e74b9d50703c2e171eb358d272d57559a41e29706d3f6c753289a6743555",
+      "source_result_sha256": "0ade1013a9766c0af71ec010c7eb9bb55bf13e92bf1a60a382c641728760ad9a",
+      "input_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "0118e74b9d50703c2e171eb358d272d57559a41e29706d3f6c753289a6743555",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:56:42.900940Z",
+        "finished_at": "2026-12-02T17:04:12.513774Z"
+      },
+      "ledger_tokens": 268069,
+      "completed_items": 15
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-4",
+      "task": "hard-rod-current",
+      "original_trial": "hard-rod-current--fresh-review-4__7GduSsB",
+      "original_relative_path": "runs/hard-rod-current--fresh-review-4__7GduSsB/result.json",
+      "original_result_sha256": "428ad6acda847df41e91b010a5c6fcf404330267a79506bc6ad66c892f65e664",
+      "source_trial": "hard-rod-current--benchmark__TSJVkTF",
+      "source_model_sha256": "1bcdd44b334cb02675621932035f4a5dc5784a70dd362e64f0615c25caac76c1",
+      "source_result_sha256": "388a34b4f3567a7817ef4cda87d2282d965bb9f41c9ae1f268d1b19fa17a712b",
+      "input_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "1bcdd44b334cb02675621932035f4a5dc5784a70dd362e64f0615c25caac76c1",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:56:42.350991Z",
+        "finished_at": "2026-12-02T17:04:11.324977Z"
+      },
+      "ledger_tokens": 234707,
+      "completed_items": 12
+    },
+    {
+      "cell": "hard-rod-current--fresh-review-5",
+      "task": "hard-rod-current",
+      "original_trial": "hard-rod-current--fresh-review-5__ddTsvdn",
+      "original_relative_path": "runs/hard-rod-current--fresh-review-5__ddTsvdn/result.json",
+      "original_result_sha256": "127af2eabb0b8c19aa9fc46379f352f03114b8f82c8127d548e35900b9f2e535",
+      "source_trial": "hard-rod-current--benchmark__orh5ZJc",
+      "source_model_sha256": "1cdee1bc548f6f1b25375efdd94e83d0c3942e1288e2f291a8cd229ea912191a",
+      "source_result_sha256": "f058d875b712ed6724195a41e72f070c430286d46b1c001b45b5f0903dc6755d",
+      "input_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "1cdee1bc548f6f1b25375efdd94e83d0c3942e1288e2f291a8cd229ea912191a",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:56:42.980177Z",
+        "finished_at": "2026-12-02T17:04:13.173696Z"
+      },
+      "ledger_tokens": 155750,
+      "completed_items": 9
+    },
+    {
+      "cell": "hierarchical-glass-overlaps--fresh-review-1",
+      "task": "hierarchical-glass-overlaps",
+      "original_trial": "hierarchical-glass-overlaps--fre__w2U8FiU",
+      "original_relative_path": "runs/hierarchical-glass-overlaps--fre__w2U8FiU/result.json",
+      "original_result_sha256": "fcd32cee0be26c794ecd6c679f0ce904249213f88da857f16ed97b5d2c0582fd",
+      "source_trial": "hierarchical-glass-overlaps--ben__7ZGsGCi",
+      "source_model_sha256": "76fcba2d5539fcd596003853bdc04e2fc746d6717ea5be1e9c24edaba9ee6860",
+      "source_result_sha256": "32260cf73ab18838da87a4f9a5145719d5e639655118f785a2824a691ef01ad1",
+      "input_files_sha256": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "76fcba2d5539fcd596003853bdc04e2fc746d6717ea5be1e9c24edaba9ee6860",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:56:42.991284Z",
+        "finished_at": "2026-12-02T17:04:13.305760Z"
+      },
+      "ledger_tokens": 135835,
+      "completed_items": 8
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-1",
+      "task": "insulating-mhd-duct",
+      "original_trial": "insulating-mhd-duct--fresh-revie__xNvVgKt",
+      "original_relative_path": "runs/insulating-mhd-duct--fresh-revie__xNvVgKt/result.json",
+      "original_result_sha256": "e7e037cb109bc59c5a43a52e32d1f8f9285f9d58f9f9ceee9bfd3a6bfe3b77a1",
+      "source_trial": "insulating-mhd-duct--benchmark__7S9gPci",
+      "source_model_sha256": "063f2661cbf76e12bb4a49fd70db15a930a39e9be46cbddaf57598178eb82f7a",
+      "source_result_sha256": "173121baeedbc831cbc1f391b99940c33b513aa942ba75ffa052e8faab3cb6d5",
+      "input_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "063f2661cbf76e12bb4a49fd70db15a930a39e9be46cbddaf57598178eb82f7a",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T15:57:57.204192Z",
+        "finished_at": "2026-12-02T17:06:50.986532Z"
+      },
+      "ledger_tokens": 127433,
+      "completed_items": 7
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-2",
+      "task": "insulating-mhd-duct",
+      "original_trial": "insulating-mhd-duct--fresh-revie__a3hQ5rS",
+      "original_relative_path": "runs/insulating-mhd-duct--fresh-revie__a3hQ5rS/result.json",
+      "original_result_sha256": "2a8cdfd11f0cb2e7e1e61e88dbfc2316de99f6aa3f9842f9b341f05a8770cecb",
+      "source_trial": "insulating-mhd-duct--benchmark__FTDPYU8",
+      "source_model_sha256": "705c06e964cfc948f5bb0422f773a0e3a94e2da1f01d636dcafe6f744ec47e06",
+      "source_result_sha256": "eef1b9fa332b76ee1ee95a789ad05dfbe66139c951f562833c96425e1780185c",
+      "input_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "705c06e964cfc948f5bb0422f773a0e3a94e2da1f01d636dcafe6f744ec47e06",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:03:33.815723Z",
+        "finished_at": "2026-12-02T17:18:58.319514Z"
+      },
+      "ledger_tokens": 563945,
+      "completed_items": 24
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-3",
+      "task": "insulating-mhd-duct",
+      "original_trial": "insulating-mhd-duct--fresh-revie__2rhGqs9",
+      "original_relative_path": "runs/insulating-mhd-duct--fresh-revie__2rhGqs9/result.json",
+      "original_result_sha256": "5cfb9e98c0d13dc410c3b2c1cf047d07931966b8da0bfe7e16656f716c8e3338",
+      "source_trial": "insulating-mhd-duct--benchmark__KfuzUri",
+      "source_model_sha256": "e4b3f73032b00607488cd032acbd321a114583eb25e669a702fd924ea361c8e8",
+      "source_result_sha256": "88ce472c0245d7fb337f031a23f3eac94a8d4fcc5e3dd037a20f554ee671fb5e",
+      "input_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "e4b3f73032b00607488cd032acbd321a114583eb25e669a702fd924ea361c8e8",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:06:50.460052Z",
+        "finished_at": "2026-12-02T17:19:12.139127Z"
+      },
+      "ledger_tokens": 784029,
+      "completed_items": 25
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-4",
+      "task": "insulating-mhd-duct",
+      "original_trial": "insulating-mhd-duct--fresh-revie__G4Xo8MM",
+      "original_relative_path": "runs/insulating-mhd-duct--fresh-revie__G4Xo8MM/result.json",
+      "original_result_sha256": "7c67f6697b5e3e3c2e8457013ce38d1306cd0c44b254ac8d4bc570b4f7c47fa7",
+      "source_trial": "insulating-mhd-duct--benchmark__b6X2xpW",
+      "source_model_sha256": "612fcfd743728dd5c912e7aa63a46effd14b61aa4eefd3afe3b6be92a0175b5c",
+      "source_result_sha256": "421a5179f5766bf5239eb71fee0d383670e2c4956ddec3fef4cf9dd98b61cca4",
+      "input_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "612fcfd743728dd5c912e7aa63a46effd14b61aa4eefd3afe3b6be92a0175b5c",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:06:50.668867Z",
+        "finished_at": "2026-12-02T17:20:17.605863Z"
+      },
+      "ledger_tokens": 867154,
+      "completed_items": 31
+    },
+    {
+      "cell": "insulating-mhd-duct--fresh-review-5",
+      "task": "insulating-mhd-duct",
+      "original_trial": "insulating-mhd-duct--fresh-revie__pvmLiNQ",
+      "original_relative_path": "runs/insulating-mhd-duct--fresh-revie__pvmLiNQ/result.json",
+      "original_result_sha256": "8d52d0a25beed238d70b39885f21bdc2de354b3a217cceab72d759d868839bf8",
+      "source_trial": "insulating-mhd-duct--benchmark__tc4qhzD",
+      "source_model_sha256": "38e10c6daf7d8fae86ab696ea0f787608d6e188681dbe0435b27c4ecab8193b5",
+      "source_result_sha256": "13daed9e08ef0af41dfd5819dc6d19ebb83d733ac0606cced9919d5569fd4036",
+      "input_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "38e10c6daf7d8fae86ab696ea0f787608d6e188681dbe0435b27c4ecab8193b5",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:06:51.197706Z",
+        "finished_at": "2026-12-02T17:17:00.005398Z"
+      },
+      "ledger_tokens": 478601,
+      "completed_items": 20
+    },
+    {
+      "cell": "magnetic-tracer--fresh-review-1",
+      "task": "magnetic-tracer",
+      "original_trial": "magnetic-tracer--fresh-review-1__8Lhv8AV",
+      "original_relative_path": "runs/magnetic-tracer--fresh-review-1__8Lhv8AV/result.json",
+      "original_result_sha256": "951388125e3c2a9b6a7d587621b76ae90d2cd61dceb6afb77d91c1eed3ba4f32",
+      "source_trial": "magnetic-tracer--benchmark__NPe9XGa",
+      "source_model_sha256": "0f71a4d4b7a6874944bbffe7ce5e4c780108811c548e3296719d18139e5ee9de",
+      "source_result_sha256": "b0829b305c1ac022153d07ff16dc01efbca20bffdabf02a5a4a6eab3ac0511e5",
+      "input_files_sha256": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "0f71a4d4b7a6874944bbffe7ce5e4c780108811c548e3296719d18139e5ee9de",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:06:51.253103Z",
+        "finished_at": "2026-12-02T17:20:40.525581Z"
+      },
+      "ledger_tokens": 853493,
+      "completed_items": 32
+    },
+    {
+      "cell": "magnetic-tracer--fresh-review-2",
+      "task": "magnetic-tracer",
+      "original_trial": "magnetic-tracer--fresh-review-2__umTiBxU",
+      "original_relative_path": "runs/magnetic-tracer--fresh-review-2__umTiBxU/result.json",
+      "original_result_sha256": "ef55bca587f748417ec3bbd81228f895342a5f24be64e4514ecb3d1f2de25c31",
+      "source_trial": "magnetic-tracer--benchmark__RqGmbbE",
+      "source_model_sha256": "603883093034c8ae9d9eaba527195c3600bb5ac79e81e88ed5079a0a1581a464",
+      "source_result_sha256": "5f725b987981b7dbea34563ebec7fba219038f5ca5cb3924391600768e183839",
+      "input_files_sha256": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "603883093034c8ae9d9eaba527195c3600bb5ac79e81e88ed5079a0a1581a464",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "agent_execution": {
+        "started_at": "2026-12-02T17:07:33.237540Z",
+        "finished_at": "2026-12-02T17:17:23.057094Z"
+      },
+      "ledger_tokens": 522417,
+      "completed_items": 25
+    }
+  ]
+}

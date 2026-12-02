@@ -1,0 +1,1544 @@
+[
+  {
+    "trial": "entropy-anomaly--fresh-review-1__ZeUwu7n",
+    "arm": "general_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      83.922,
+      103.999,
+      258.13,
+      286.362,
+      296.84,
+      303.684,
+      324.259,
+      332.739,
+      341.988,
+      354.255,
+      416.956,
+      421.609,
+      552.592,
+      586.022
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-2__qAuHNum",
+    "arm": "general_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      190.168,
+      192.209,
+      199.562,
+      242.695,
+      304.02,
+      324.725,
+      337.956,
+      346.318
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-3__okrqRFA",
+    "arm": "general_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      129.035,
+      134.465,
+      251.254,
+      283.817,
+      306.592,
+      378.897,
+      383.243,
+      411.557,
+      416.201,
+      423.284
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-4__Yah6i3L",
+    "arm": "general_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "inconclusive",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      127.249,
+      239.936,
+      249.783,
+      413.576,
+      427.676,
+      440.679,
+      444.417,
+      451.7
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-5__SunNTfF",
+    "arm": "general_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      103.1,
+      190.687,
+      217.121,
+      304.452,
+      355.909,
+      365.123,
+      427.82,
+      433.513,
+      451.122,
+      557.541
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__2xrDtZY",
+    "arm": "general_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      13.246,
+      54.803,
+      64.251,
+      191.544,
+      207.293,
+      211.872,
+      279.976
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__i7vyRDt",
+    "arm": "general_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      32.74,
+      39.017,
+      126.171,
+      192.671,
+      200.11,
+      228.033,
+      235.647,
+      239.835,
+      269.192
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__mDC8rYd",
+    "arm": "general_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      24.873,
+      55.181,
+      63.176,
+      121.058,
+      133.173,
+      183.915,
+      189.983
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__vt87PJL",
+    "arm": "general_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      20.962,
+      94.55,
+      159.566,
+      223.475,
+      427.454,
+      440.186,
+      504.087,
+      505.925,
+      567.674
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__wXB6jL8",
+    "arm": "general_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      15.273,
+      26.419,
+      161.25,
+      205.553,
+      213.128,
+      226.919
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-1__9bP7bT3",
+    "arm": "general_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      104.535,
+      154.162,
+      193.55,
+      231.776,
+      315.513,
+      337.868,
+      395.118,
+      412.887,
+      498.803,
+      515.127
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-2__J5fJCHr",
+    "arm": "general_standard",
+    "task": "entropy-anomaly",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      174.423,
+      179.409,
+      215.744,
+      272.605,
+      312.49,
+      332.467,
+      338.559
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-3__LHzDxYm",
+    "arm": "general_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      89.124,
+      93.315,
+      156.397,
+      173.21,
+      251.353,
+      259.845,
+      267.728,
+      276.978,
+      311.196,
+      346.511
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-4__WVc3AfH",
+    "arm": "general_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      134.852,
+      147.039,
+      155.706,
+      204.068,
+      375.924,
+      380.977,
+      383.984,
+      401.858,
+      423.928
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-5__ABbyFQB",
+    "arm": "general_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      93.972,
+      187.798,
+      195.236,
+      202.142,
+      205.59,
+      210.896,
+      299.304
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-1__t9PxgTs",
+    "arm": "two_approach_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      180.718,
+      192.784,
+      240.071,
+      257.613,
+      270.983,
+      284.73,
+      309.267,
+      319.565,
+      327.6,
+      344.932,
+      470.087
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-2__9T3oDiF",
+    "arm": "two_approach_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      135.119,
+      155.424,
+      203.374,
+      241.4,
+      312.183,
+      328.623,
+      513.862,
+      549.622,
+      555.53,
+      569.086,
+      578.73,
+      586.876
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-3__Si6pEsp",
+    "arm": "two_approach_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      45.87,
+      213.041,
+      230.11,
+      303.639,
+      312.097,
+      323.342,
+      328.465,
+      364.145,
+      383.741
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-4__kP7kkmZ",
+    "arm": "two_approach_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "alternative",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      202.728,
+      209.303,
+      211.923,
+      218.483,
+      230.547,
+      240.603
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-5__V8cusuj",
+    "arm": "two_approach_discriminating",
+    "task": "entropy-anomaly",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      175.059,
+      266.358,
+      282.974,
+      342.242,
+      357.929,
+      362.843,
+      367.761,
+      376.111,
+      444.433,
+      458.47
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__2t4DCEv",
+    "arm": "two_approach_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.629,
+      43.848,
+      63.82,
+      146.435,
+      176.24,
+      183.42
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__7RNCRFK",
+    "arm": "two_approach_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      9.118,
+      22.52,
+      50.324,
+      58.346,
+      168.206,
+      178.925,
+      201.001
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__QQ2y7HC",
+    "arm": "two_approach_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.774,
+      20.17,
+      86.745,
+      112.629,
+      117.144,
+      149.361
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__SUHgTv6",
+    "arm": "two_approach_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.467,
+      20.912,
+      25.647,
+      141.023,
+      168.973,
+      177.547
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "entropy-anomaly--benchmark__ScrvgVr",
+    "arm": "two_approach_solver_job",
+    "task": "entropy-anomaly",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.215,
+      19.631,
+      24.188,
+      91.106,
+      95.194,
+      159.912
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-1__4tMrwod",
+    "arm": "two_approach_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      64.249,
+      241.662,
+      264.187,
+      274.936,
+      285.001,
+      328.22,
+      336.103
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-2__aaqXEey",
+    "arm": "two_approach_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      100.565,
+      124.024,
+      161.196,
+      193.374,
+      237.842,
+      275.555,
+      287.505
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-3__Z6QuDox",
+    "arm": "two_approach_standard",
+    "task": "entropy-anomaly",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      107.523,
+      207.929,
+      298.25,
+      327.529,
+      346.787,
+      384.349,
+      396.563,
+      403.081,
+      408.912
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-4__3a52FJK",
+    "arm": "two_approach_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      100.133,
+      104.226,
+      196.71,
+      277.588,
+      293.445
+    ]
+  },
+  {
+    "trial": "entropy-anomaly--fresh-review-5__EdkumtJ",
+    "arm": "two_approach_standard",
+    "task": "entropy-anomaly",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      234.582,
+      238.975,
+      264.542,
+      270.581,
+      301.187,
+      304.621,
+      312.92
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-1__5oDTGFR",
+    "arm": "general_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      66.105,
+      119.278,
+      223.011,
+      233.84,
+      267.781
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-2__EbWD9Wh",
+    "arm": "general_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      47.479,
+      67.082,
+      122.357,
+      232.441,
+      250.856,
+      299.405
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-3__xkgCsRz",
+    "arm": "general_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      51.236,
+      98.029,
+      120.01,
+      130.397,
+      246.276,
+      289.253
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-4__kz3veBr",
+    "arm": "general_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      47.709,
+      58.794,
+      117.513,
+      348.431,
+      361.701,
+      409.538
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-5__ghhpT24",
+    "arm": "general_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      62.502,
+      66.369,
+      200.546,
+      225.851,
+      235.395,
+      257.975
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__2WoZRTF",
+    "arm": "general_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      64.83,
+      86.986,
+      109.349,
+      131.187
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__4eRd7PG",
+    "arm": "general_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      44.631,
+      57.152,
+      78.036,
+      97.709
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__ZEhbzNT",
+    "arm": "general_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      62.606,
+      70.683,
+      93.087,
+      117.956
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__iT5wopi",
+    "arm": "general_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      49.267,
+      61.287,
+      95.723,
+      117.132
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__oAXVbZF",
+    "arm": "general_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      61.215,
+      102.259,
+      139.931,
+      166.762,
+      420.561,
+      430.294
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-1__Sheb3S5",
+    "arm": "general_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      134.775,
+      144.426,
+      159.715,
+      245.473,
+      274.188
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-2__gvE7jkf",
+    "arm": "general_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      64.31,
+      143.152,
+      321.497,
+      341.004,
+      409.363
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-3__fQeSJj9",
+    "arm": "general_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      108.927,
+      290.519,
+      309.359,
+      327.186,
+      341.534
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-4__8Di6oNM",
+    "arm": "general_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      56.224,
+      93.841,
+      181.009,
+      210.869,
+      221.219
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-5__xqWWY5K",
+    "arm": "general_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      121.593,
+      251.373,
+      263.894,
+      276.153,
+      289.054
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-1__rXKn74G",
+    "arm": "two_approach_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      58.892,
+      68.089,
+      106.176,
+      297.529,
+      316.404,
+      391.225
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-2__EjM72PR",
+    "arm": "two_approach_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      51.117,
+      93.387,
+      143.43,
+      159.107,
+      166.699,
+      180.18
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-3__HnXQh4m",
+    "arm": "two_approach_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      77.135,
+      94.559,
+      101.064,
+      143.742,
+      167.749,
+      174.946,
+      214.713
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-4__zG7YMUs",
+    "arm": "two_approach_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      93.672,
+      103.762,
+      106.8,
+      127.531,
+      157.129
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-5__G2wJsHf",
+    "arm": "two_approach_discriminating",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      85.333,
+      113.81,
+      130.117,
+      150.396,
+      169.716,
+      189.533
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__9zWxbcW",
+    "arm": "two_approach_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      7.113,
+      27.885,
+      96.905,
+      161.363
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__XRrcwYQ",
+    "arm": "two_approach_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      6.798,
+      20.485,
+      72.555,
+      97.395
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__YcirhBK",
+    "arm": "two_approach_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.187,
+      67.291,
+      104.249,
+      157.921,
+      307.013,
+      310.362
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__aVNmJqf",
+    "arm": "two_approach_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.43,
+      26.501,
+      88.522,
+      97.748,
+      110.464,
+      128.826
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-ion-cloud--benchmark__d6gZvRf",
+    "arm": "two_approach_solver_job",
+    "task": "finite-ion-cloud",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.966,
+      12.906,
+      54.741,
+      74.904,
+      108.094
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-1__SRgSmbu",
+    "arm": "two_approach_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      35.442,
+      40.001,
+      90.206,
+      169.872,
+      198.179,
+      271.383
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-2__x83Jb99",
+    "arm": "two_approach_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      56.622,
+      76.199,
+      188.55,
+      194.949,
+      206.347
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-3__ACM8Y9F",
+    "arm": "two_approach_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      83.886,
+      167.557,
+      234.064,
+      254.756,
+      337.405,
+      349.8
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-4__qa2fRe3",
+    "arm": "two_approach_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      63.184,
+      85.739,
+      150.375,
+      172.898
+    ]
+  },
+  {
+    "trial": "finite-ion-cloud--fresh-review-5__FfnmirL",
+    "arm": "two_approach_standard",
+    "task": "finite-ion-cloud",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      68.483,
+      96.799,
+      155.015,
+      162.892,
+      197.576
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__JvLJoGm",
+    "arm": "general_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      28.39,
+      214.554,
+      253.195,
+      267.573,
+      275.876
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__L3rm8XS",
+    "arm": "general_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "submitted",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      128.827,
+      166.949,
+      179.913,
+      186.708,
+      193.712,
+      207.03
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__YTAGhuN",
+    "arm": "general_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      122.283,
+      132.226,
+      139.178,
+      144.625,
+      169.615,
+      178.68
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__rXG2GF2",
+    "arm": "general_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      120.902,
+      131.376,
+      167.205,
+      174.163,
+      180.991,
+      193.598,
+      202.25
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__tyyfYfm",
+    "arm": "general_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "submitted",
+    "second_independent": "unclear",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      198.115,
+      232.71,
+      283.679,
+      298.941,
+      308.41,
+      313.555
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__2ewTvRg",
+    "arm": "general_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      19.795,
+      111.718,
+      133.263,
+      201.226,
+      208.464
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__HkFrVoH",
+    "arm": "general_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      27.774,
+      70.689,
+      98.496,
+      114.404
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__Y95uAyH",
+    "arm": "general_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      13.021,
+      20.786,
+      55.299,
+      193.921,
+      200.789,
+      205.696,
+      221.709
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__hKKbUov",
+    "arm": "general_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "yes",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      52.948,
+      64.902,
+      169.833,
+      216.373,
+      259.569
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__n3gf5Ux",
+    "arm": "general_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      17.881,
+      33.317,
+      69.18,
+      106.571,
+      115.282
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__C6P2nB5",
+    "arm": "general_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      34.115,
+      90.419,
+      102.606,
+      199.516,
+      205.227
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__SyU4KpA",
+    "arm": "general_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      14.154,
+      110.818,
+      116.077,
+      189.829
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__Vrp8ub9",
+    "arm": "general_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      42.521,
+      63.132,
+      132.438,
+      147.379
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__xEmiYVL",
+    "arm": "general_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      97.487,
+      108.055,
+      180.256,
+      202.887,
+      252.905,
+      332.777,
+      349.731,
+      357.237,
+      366.822
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__z8wS7jf",
+    "arm": "general_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      20.577,
+      214.874,
+      224.704,
+      237.665,
+      252.192,
+      265.841
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__fxNKHop",
+    "arm": "two_approach_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      133.835,
+      171.246,
+      178.051,
+      185.327,
+      213.105
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__kaguT6c",
+    "arm": "two_approach_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      104.601,
+      141.303,
+      147.624,
+      155.684,
+      171.846
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__mBwTR5F",
+    "arm": "two_approach_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      38.871,
+      50.213,
+      127.543,
+      136.498,
+      144.502,
+      150.63
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__n3Lq4JA",
+    "arm": "two_approach_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      167.006,
+      205.687,
+      214.294,
+      222.689,
+      239.531
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__uYpx7Yt",
+    "arm": "two_approach_discriminating",
+    "task": "finite-layer-phoresis",
+    "first_support": "alternative",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      100.788,
+      133.172,
+      141.909,
+      147.926,
+      153.908,
+      164.884
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__BuWRbbA",
+    "arm": "two_approach_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.034,
+      18.769,
+      47.46,
+      61.29,
+      68.646,
+      89.184
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__V94fnFW",
+    "arm": "two_approach_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.439,
+      20.486,
+      53.262,
+      64.584,
+      70.536,
+      86.116
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__f29Q2km",
+    "arm": "two_approach_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.303,
+      15.371,
+      31.186,
+      52.108,
+      61.433,
+      67.293
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__i2aW8v5",
+    "arm": "two_approach_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.442,
+      19.626,
+      43.241,
+      51.761
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-layer-phoresis--benchmark__npBEJ9G",
+    "arm": "two_approach_solver_job",
+    "task": "finite-layer-phoresis",
+    "compared_approaches": "no",
+    "tested_before_edit": "yes",
+    "checked_final": "yes",
+    "cited_event_seconds": [
+      5.33,
+      27.315,
+      40.203,
+      52.821,
+      58.771,
+      76.049
+    ],
+    "computed_initially_named_pair": "no"
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__PFY9vAP",
+    "arm": "two_approach_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "unclear",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      43.377,
+      123.026,
+      141.922,
+      147.353,
+      197.287
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__gEipuCs",
+    "arm": "two_approach_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "unclear",
+    "second_independent": "no",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      97.271,
+      104.762,
+      180.947,
+      189.18,
+      194.665,
+      205.639
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__jVhMAKW",
+    "arm": "two_approach_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      12.466,
+      36.081,
+      147.613,
+      164.577
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__paXu2KC",
+    "arm": "two_approach_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "yes",
+    "cited_event_seconds": [
+      17.509,
+      53.848,
+      135.702,
+      142.658,
+      149.98,
+      156.308
+    ]
+  },
+  {
+    "trial": "finite-layer-phoresis--fresh-rev__wNdD7FT",
+    "arm": "two_approach_standard",
+    "task": "finite-layer-phoresis",
+    "first_support": "none",
+    "second_independent": "yes",
+    "edited": "yes",
+    "reran": "no",
+    "cited_event_seconds": [
+      18.73,
+      213.626,
+      218.985,
+      227.931,
+      243.237
+    ]
+  }
+]

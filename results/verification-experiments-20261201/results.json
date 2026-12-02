@@ -1,0 +1,1839 @@
+{
+  "source_sha256": {
+    "hint-placement-all-20261127": {
+      "plan.json": "86519f918826d175d19dbd44d366c1bde4f3540f7fb9767148888a4d59b065dc",
+      "summary.json": "8793f41d75aba04026fbcc9c5f62e22d15a50a4d7814a7d2ce2911d9256f3b49"
+    },
+    "single-pass-fresh-review-20261129": {
+      "plan.json": "bfb4e2e7d2803451bd54d1ecb8f7cf2174c01eea1029a041238a2650c70eb73d",
+      "summary.json": "9ec397e9d71571df5ec4b1038f3fe9fe4bcb83e682389e729bfa70a557cbe34e"
+    },
+    "discriminating-review-20261201": {
+      "plan.json": "05a2ce8d633e1c5665dbd54f99a1073330199f78c84fff1bc1c652698cc178e5",
+      "summary.json": "f9dbe9ad281892abf43e1be21d87db08b6d89f2a78ed35964f1d272960decf4e"
+    },
+    "two-approach-solve-20261201": {
+      "plan.json": "2072c23aab64827ed6224ceaf6698129b359793bff9f013b3cc48bf8b560abd5",
+      "summary.json": "5d68989314677faac92c3bb5e86c5a60d35a26d81bd6db6a8d7d7dff35ed3b9b"
+    },
+    "two-approach-fresh-review-20261201": {
+      "plan.json": "e25049f27cc0d8d51458d7bc6f9f1e52a2e2db3dda614d8e80f218eca2c7da83",
+      "summary.json": "2c6e60be9f62d19cce91016469815a32fe91ee1a63a6b0265bf0feff2e1ba6ee"
+    },
+    "context-crossover-20261201": {
+      "plan.json": "3385990a4b1fe75d7e615d477de264eb347b8cd6f5831ebb4cfe63eac70cea39",
+      "summary.json": "6ee6e06eb6824063c99e15069b53b69561048e998573b756b633af91ed36559e"
+    }
+  },
+  "stages": {
+    "original_solve": {
+      "attempts": 39,
+      "on_time_passes": 4,
+      "passes_within_token_threshold": 4,
+      "stage_outcomes": {
+        "pass": 4,
+        "fail": 35
+      },
+      "confirmed_hidden_passes": 4,
+      "unknown_grades": 0,
+      "agent_seconds": 8632.873754,
+      "tokens": 15210654,
+      "input_tokens": 14785077,
+      "cached_input_tokens": 13760512,
+      "output_tokens": 425577
+    },
+    "archived_review": {
+      "attempts": 39,
+      "on_time_passes": 16,
+      "passes_within_token_threshold": 15,
+      "stage_outcomes": {
+        "pass": 16,
+        "fail": 20,
+        "timeout": 3
+      },
+      "confirmed_hidden_passes": 16,
+      "unknown_grades": 0,
+      "agent_seconds": 12583.811747,
+      "tokens": 23694897,
+      "input_tokens": 23102707,
+      "cached_input_tokens": 21534336,
+      "output_tokens": 592190
+    },
+    "fresh": {
+      "attempts": 39,
+      "on_time_passes": 11,
+      "passes_within_token_threshold": 11,
+      "stage_outcomes": {
+        "pass": 11,
+        "fail": 24,
+        "timeout": 4
+      },
+      "confirmed_hidden_passes": 11,
+      "unknown_grades": 0,
+      "agent_seconds": 12442.91033,
+      "tokens": 23293014,
+      "input_tokens": 22695674,
+      "cached_input_tokens": 21354240,
+      "output_tokens": 597340
+    },
+    "resumed": {
+      "attempts": 39,
+      "on_time_passes": 7,
+      "passes_within_token_threshold": 7,
+      "stage_outcomes": {
+        "pass": 7,
+        "fail": 32
+      },
+      "confirmed_hidden_passes": 7,
+      "unknown_grades": 0,
+      "agent_seconds": 5929.694448,
+      "tokens": 15461559,
+      "input_tokens": 15189355,
+      "cached_input_tokens": 13690368,
+      "output_tokens": 272204
+    },
+    "discriminating_review": {
+      "attempts": 39,
+      "on_time_passes": 14,
+      "passes_within_token_threshold": 14,
+      "stage_outcomes": {
+        "timeout": 3,
+        "pass": 14,
+        "fail": 22
+      },
+      "confirmed_hidden_passes": 16,
+      "unknown_grades": 0,
+      "agent_seconds": 13731.923691,
+      "tokens": 20475688,
+      "input_tokens": 19846736,
+      "cached_input_tokens": 18435584,
+      "output_tokens": 628952
+    },
+    "alternative_solve": {
+      "attempts": 39,
+      "on_time_passes": 1,
+      "passes_within_token_threshold": 1,
+      "stage_outcomes": {
+        "fail": 38,
+        "pass": 1
+      },
+      "confirmed_hidden_passes": 1,
+      "unknown_grades": 0,
+      "agent_seconds": 7690.885646,
+      "tokens": 12749756,
+      "input_tokens": 12385392,
+      "cached_input_tokens": 11314048,
+      "output_tokens": 364364
+    },
+    "alternative_review": {
+      "attempts": 39,
+      "on_time_passes": 12,
+      "passes_within_token_threshold": 11,
+      "stage_outcomes": {
+        "pass": 12,
+        "fail": 25,
+        "timeout": 2
+      },
+      "confirmed_hidden_passes": 12,
+      "unknown_grades": 0,
+      "agent_seconds": 12934.849874,
+      "tokens": 23210957,
+      "input_tokens": 22590695,
+      "cached_input_tokens": 21181440,
+      "output_tokens": 620262
+    }
+  },
+  "workflows": {
+    "fresh": {
+      "stage_executions": 78,
+      "agent_seconds": 21075.784084,
+      "tokens": 38503668,
+      "attempts": 39,
+      "on_time_passes": 11
+    },
+    "resumed": {
+      "stage_executions": 78,
+      "agent_seconds": 14562.568202,
+      "tokens": 30672213,
+      "attempts": 39,
+      "on_time_passes": 7
+    },
+    "discriminating_review": {
+      "stage_executions": 78,
+      "agent_seconds": 22364.797445,
+      "tokens": 35686342,
+      "attempts": 39,
+      "on_time_passes": 14
+    },
+    "alternative_review": {
+      "stage_executions": 78,
+      "agent_seconds": 20625.73552,
+      "tokens": 35960713,
+      "attempts": 39,
+      "on_time_passes": 12
+    }
+  },
+  "new_inference": {
+    "stage_executions": 195,
+    "agent_seconds": 52730.263989,
+    "tokens": 95190974,
+    "first_trial_started": "2026-12-01T20:03:55.144590+00:00",
+    "last_trial_finished": "2026-12-01T23:04:14.889572+00:00",
+    "elapsed_wall_seconds": 10819.744982
+  },
+  "comparisons": {
+    "review_prompt": {
+      "pass_difference": 3,
+      "percentage_points": 7.692,
+      "task_bootstrap_95_pp": [
+        -10.256,
+        25.641
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": -2,
+        "finite-ion-cloud": 2,
+        "finite-layer-phoresis": 0,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": -1,
+        "magnetic-tracer": 2,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 1,
+        "rotating-reservoir": 0,
+        "single-file-memory": 1,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 0
+      },
+      "treatment_only_passes": 7,
+      "control_only_passes": 4
+    },
+    "solver_prompt_end_to_end": {
+      "pass_difference": 1,
+      "percentage_points": 2.564,
+      "task_bootstrap_95_pp": [
+        -10.256,
+        15.385
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": -1,
+        "finite-ion-cloud": 2,
+        "finite-layer-phoresis": 0,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 0,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 1,
+        "rotating-reservoir": 0,
+        "single-file-memory": 0,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": -1
+      }
+    },
+    "context_with_token_threshold": {
+      "pass_difference": 4,
+      "percentage_points": 10.256,
+      "task_bootstrap_95_pp": [
+        -7.692,
+        28.205
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 2,
+        "finite-ion-cloud": -2,
+        "finite-layer-phoresis": 2,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 0,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 0,
+        "rotating-reservoir": 0,
+        "single-file-memory": 1,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 1
+      },
+      "treatment_only_passes": 6,
+      "control_only_passes": 2
+    },
+    "context_on_time": {
+      "pass_difference": 4,
+      "percentage_points": 10.256,
+      "task_bootstrap_95_pp": [
+        -7.692,
+        28.205
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 2,
+        "finite-ion-cloud": -2,
+        "finite-layer-phoresis": 2,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 0,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 0,
+        "rotating-reservoir": 0,
+        "single-file-memory": 1,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 1
+      },
+      "treatment_only_passes": 6,
+      "control_only_passes": 2
+    },
+    "solver_prompt_first_stage": {
+      "pass_difference": -3,
+      "percentage_points": -7.692,
+      "task_bootstrap_95_pp": [
+        -20.513,
+        5.128
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": -1,
+        "finite-ion-cloud": 1,
+        "finite-layer-phoresis": 0,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": -2,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 0,
+        "rotating-reservoir": 0,
+        "single-file-memory": 0,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": -1
+      }
+    },
+    "standard_review_repeat": {
+      "pass_difference": -5,
+      "percentage_points": -12.821,
+      "task_bootstrap_95_pp": [
+        -33.333,
+        2.564
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 0,
+        "finite-ion-cloud": -3,
+        "finite-layer-phoresis": 1,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 0,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": -1,
+        "rotating-reservoir": 0,
+        "single-file-memory": -2,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 0
+      },
+      "treatment_only_passes": 1,
+      "control_only_passes": 6
+    },
+    "fresh_review_gain": {
+      "pass_difference": 7,
+      "percentage_points": 17.949,
+      "task_bootstrap_95_pp": [
+        2.564,
+        35.897
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 2,
+        "finite-ion-cloud": 0,
+        "finite-layer-phoresis": 3,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 0,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 0,
+        "rotating-reservoir": 0,
+        "single-file-memory": 1,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 1
+      },
+      "treatment_only_passes": 7,
+      "control_only_passes": 0
+    },
+    "discriminating_review_gain": {
+      "pass_difference": 10,
+      "percentage_points": 25.641,
+      "task_bootstrap_95_pp": [
+        5.128,
+        46.154
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 0,
+        "finite-ion-cloud": 2,
+        "finite-layer-phoresis": 3,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": -1,
+        "magnetic-tracer": 2,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 1,
+        "rotating-reservoir": 0,
+        "single-file-memory": 2,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 1
+      },
+      "treatment_only_passes": 12,
+      "control_only_passes": 2
+    },
+    "alternative_review_gain": {
+      "pass_difference": 11,
+      "percentage_points": 28.205,
+      "task_bootstrap_95_pp": [
+        12.821,
+        46.154
+      ],
+      "per_task_pass_difference": {
+        "entropy-anomaly": 2,
+        "finite-ion-cloud": 1,
+        "finite-layer-phoresis": 3,
+        "hard-rod-current": 0,
+        "hierarchical-glass-overlaps": 0,
+        "insulating-mhd-duct": 2,
+        "magnetic-tracer": 0,
+        "reaction-diffusion": 0,
+        "ring-current-fluctuations": 1,
+        "rotating-reservoir": 0,
+        "single-file-memory": 1,
+        "superconducting-heat": 0,
+        "swirling-heat-tails": 1
+      },
+      "treatment_only_passes": 11,
+      "control_only_passes": 0
+    }
+  },
+  "per_task": {
+    "entropy-anomaly": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "pass": 1,
+          "fail": 2
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 982.297712,
+        "tokens": 1818167,
+        "input_tokens": 1768077,
+        "cached_input_tokens": 1659392,
+        "output_tokens": 50090
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 1196.931393,
+        "tokens": 1926590,
+        "input_tokens": 1865434,
+        "cached_input_tokens": 1740928,
+        "output_tokens": 61156
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 1043.0892410000001,
+        "tokens": 1837487,
+        "input_tokens": 1785415,
+        "cached_input_tokens": 1680896,
+        "output_tokens": 52072
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "pass": 1,
+          "fail": 2
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 483.875461,
+        "tokens": 1228964,
+        "input_tokens": 1205107,
+        "cached_input_tokens": 1063936,
+        "output_tokens": 23857
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "timeout": 1,
+          "pass": 1,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1489.114764,
+        "tokens": 2600176,
+        "input_tokens": 2528856,
+        "cached_input_tokens": 2389120,
+        "output_tokens": 71320
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 518.768553,
+        "tokens": 974148,
+        "input_tokens": 949354,
+        "cached_input_tokens": 856832,
+        "output_tokens": 24794
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1139.394159,
+        "tokens": 2115225,
+        "input_tokens": 2059677,
+        "cached_input_tokens": 1949952,
+        "output_tokens": 55548
+      }
+    },
+    "finite-ion-cloud": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 386.904922,
+        "tokens": 746208,
+        "input_tokens": 728330,
+        "cached_input_tokens": 663296,
+        "output_tokens": 17878
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 1125.0159469999999,
+        "tokens": 1981189,
+        "input_tokens": 1936350,
+        "cached_input_tokens": 1756160,
+        "output_tokens": 44839
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 734.510039,
+        "tokens": 1147933,
+        "input_tokens": 1114465,
+        "cached_input_tokens": 1027200,
+        "output_tokens": 33468
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 792.565642,
+        "tokens": 1953654,
+        "input_tokens": 1921340,
+        "cached_input_tokens": 1777536,
+        "output_tokens": 32314
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1062.198751,
+        "tokens": 1959525,
+        "input_tokens": 1916518,
+        "cached_input_tokens": 1807872,
+        "output_tokens": 43007
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 644.307537,
+        "tokens": 837238,
+        "input_tokens": 806880,
+        "cached_input_tokens": 715776,
+        "output_tokens": 30358
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 848.353265,
+        "tokens": 1467563,
+        "input_tokens": 1429422,
+        "cached_input_tokens": 1309056,
+        "output_tokens": 38141
+      }
+    },
+    "finite-layer-phoresis": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 260.543848,
+        "tokens": 507217,
+        "input_tokens": 495771,
+        "cached_input_tokens": 454912,
+        "output_tokens": 11446
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 624.639152,
+        "tokens": 850333,
+        "input_tokens": 820420,
+        "cached_input_tokens": 736768,
+        "output_tokens": 29913
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 732.137006,
+        "tokens": 954472,
+        "input_tokens": 919103,
+        "cached_input_tokens": 836992,
+        "output_tokens": 35369
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 455.07306100000005,
+        "tokens": 490502,
+        "input_tokens": 468653,
+        "cached_input_tokens": 399360,
+        "output_tokens": 21849
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 592.755516,
+        "tokens": 528478,
+        "input_tokens": 498907,
+        "cached_input_tokens": 432768,
+        "output_tokens": 29571
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 283.46007599999996,
+        "tokens": 480396,
+        "input_tokens": 467815,
+        "cached_input_tokens": 414336,
+        "output_tokens": 12581
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 843.266189,
+        "tokens": 981783,
+        "input_tokens": 939099,
+        "cached_input_tokens": 854016,
+        "output_tokens": 42684
+      }
+    },
+    "hard-rod-current": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 512.541385,
+        "tokens": 894724,
+        "input_tokens": 869550,
+        "cached_input_tokens": 788224,
+        "output_tokens": 25174
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 626.394663,
+        "tokens": 1324457,
+        "input_tokens": 1293746,
+        "cached_input_tokens": 1173504,
+        "output_tokens": 30711
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 968.343977,
+        "tokens": 2290659,
+        "input_tokens": 2250798,
+        "cached_input_tokens": 2118272,
+        "output_tokens": 39861
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 292.97541,
+        "tokens": 624508,
+        "input_tokens": 610676,
+        "cached_input_tokens": 509952,
+        "output_tokens": 13832
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1003.308974,
+        "tokens": 1481347,
+        "input_tokens": 1437827,
+        "cached_input_tokens": 1304192,
+        "output_tokens": 43520
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 912.2428639999999,
+        "tokens": 1361986,
+        "input_tokens": 1316476,
+        "cached_input_tokens": 1203584,
+        "output_tokens": 45510
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 905.101883,
+        "tokens": 1558157,
+        "input_tokens": 1516654,
+        "cached_input_tokens": 1392640,
+        "output_tokens": 41503
+      }
+    },
+    "hierarchical-glass-overlaps": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 400.802056,
+        "tokens": 436599,
+        "input_tokens": 416761,
+        "cached_input_tokens": 370560,
+        "output_tokens": 19838
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 576.6060170000001,
+        "tokens": 599660,
+        "input_tokens": 570808,
+        "cached_input_tokens": 489472,
+        "output_tokens": 28852
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 532.073707,
+        "tokens": 591748,
+        "input_tokens": 564685,
+        "cached_input_tokens": 502272,
+        "output_tokens": 27063
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 296.774204,
+        "tokens": 423883,
+        "input_tokens": 409198,
+        "cached_input_tokens": 337536,
+        "output_tokens": 14685
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 763.3704280000001,
+        "tokens": 739800,
+        "input_tokens": 701886,
+        "cached_input_tokens": 634624,
+        "output_tokens": 37914
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 441.19965,
+        "tokens": 417553,
+        "input_tokens": 395670,
+        "cached_input_tokens": 329472,
+        "output_tokens": 21883
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 530.49284,
+        "tokens": 744278,
+        "input_tokens": 717685,
+        "cached_input_tokens": 648832,
+        "output_tokens": 26593
+      }
+    },
+    "insulating-mhd-duct": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 899.215533,
+        "tokens": 1340195,
+        "input_tokens": 1296609,
+        "cached_input_tokens": 1190144,
+        "output_tokens": 43586
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 950.8883860000001,
+        "tokens": 1394568,
+        "input_tokens": 1348666,
+        "cached_input_tokens": 1246720,
+        "output_tokens": 45902
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1124.900796,
+        "tokens": 1754621,
+        "input_tokens": 1702824,
+        "cached_input_tokens": 1586048,
+        "output_tokens": 51797
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 375.358177,
+        "tokens": 688272,
+        "input_tokens": 671708,
+        "cached_input_tokens": 555776,
+        "output_tokens": 16564
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "timeout": 1,
+          "fail": 1,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1341.9272,
+        "tokens": 1979899,
+        "input_tokens": 1917406,
+        "cached_input_tokens": 1788544,
+        "output_tokens": 62493
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 497.60790699999995,
+        "tokens": 770720,
+        "input_tokens": 749086,
+        "cached_input_tokens": 671744,
+        "output_tokens": 21634
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1287.7118189999999,
+        "tokens": 1870989,
+        "input_tokens": 1812002,
+        "cached_input_tokens": 1696640,
+        "output_tokens": 58987
+      }
+    },
+    "magnetic-tracer": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1068.753895,
+        "tokens": 2604926,
+        "input_tokens": 2552384,
+        "cached_input_tokens": 2434688,
+        "output_tokens": 52542
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "timeout": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1618.511918,
+        "tokens": 4087751,
+        "input_tokens": 4009490,
+        "cached_input_tokens": 3846016,
+        "output_tokens": 78261
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "timeout": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1709.582187,
+        "tokens": 4749149,
+        "input_tokens": 4663532,
+        "cached_input_tokens": 4487552,
+        "output_tokens": 85617
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 701.752764,
+        "tokens": 2184907,
+        "input_tokens": 2151068,
+        "cached_input_tokens": 1977088,
+        "output_tokens": 33839
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 1194.11678,
+        "tokens": 2582312,
+        "input_tokens": 2523400,
+        "cached_input_tokens": 2388096,
+        "output_tokens": 58912
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 814.651293,
+        "tokens": 1946593,
+        "input_tokens": 1907231,
+        "cached_input_tokens": 1802368,
+        "output_tokens": 39362
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1452.604241,
+        "tokens": 3318389,
+        "input_tokens": 3246976,
+        "cached_input_tokens": 3108224,
+        "output_tokens": 71413
+      }
+    },
+    "reaction-diffusion": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 873.7292699999999,
+        "tokens": 1182682,
+        "input_tokens": 1138143,
+        "cached_input_tokens": 1056384,
+        "output_tokens": 44539
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1101.846041,
+        "tokens": 1925035,
+        "input_tokens": 1876577,
+        "cached_input_tokens": 1757440,
+        "output_tokens": 48458
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1137.332147,
+        "tokens": 1832081,
+        "input_tokens": 1773391,
+        "cached_input_tokens": 1663104,
+        "output_tokens": 58690
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 406.353217,
+        "tokens": 1108292,
+        "input_tokens": 1088554,
+        "cached_input_tokens": 968448,
+        "output_tokens": 19738
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 981.36619,
+        "tokens": 1420340,
+        "input_tokens": 1371445,
+        "cached_input_tokens": 1271552,
+        "output_tokens": 48895
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 956.386551,
+        "tokens": 1206651,
+        "input_tokens": 1158339,
+        "cached_input_tokens": 1068288,
+        "output_tokens": 48312
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1165.082692,
+        "tokens": 1987065,
+        "input_tokens": 1934527,
+        "cached_input_tokens": 1824768,
+        "output_tokens": 52538
+      }
+    },
+    "ring-current-fluctuations": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 304.724831,
+        "tokens": 413033,
+        "input_tokens": 398482,
+        "cached_input_tokens": 356736,
+        "output_tokens": 14551
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "pass": 1,
+          "fail": 2
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 731.118649,
+        "tokens": 1331818,
+        "input_tokens": 1297250,
+        "cached_input_tokens": 1200768,
+        "output_tokens": 34568
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 542.637823,
+        "tokens": 575206,
+        "input_tokens": 549483,
+        "cached_input_tokens": 498944,
+        "output_tokens": 25723
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 183.286417,
+        "tokens": 318335,
+        "input_tokens": 310269,
+        "cached_input_tokens": 253568,
+        "output_tokens": 8066
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 1099.546778,
+        "tokens": 1290911,
+        "input_tokens": 1244013,
+        "cached_input_tokens": 1150208,
+        "output_tokens": 46898
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 254.499774,
+        "tokens": 352238,
+        "input_tokens": 340579,
+        "cached_input_tokens": 297216,
+        "output_tokens": 11659
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "pass": 1,
+          "fail": 2
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 762.821903,
+        "tokens": 1175491,
+        "input_tokens": 1138616,
+        "cached_input_tokens": 1049472,
+        "output_tokens": 36875
+      }
+    },
+    "rotating-reservoir": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1108.919972,
+        "tokens": 1485747,
+        "input_tokens": 1431045,
+        "cached_input_tokens": 1325056,
+        "output_tokens": 54702
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1150.901675,
+        "tokens": 2136939,
+        "input_tokens": 2090297,
+        "cached_input_tokens": 1971712,
+        "output_tokens": 46642
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1129.040121,
+        "tokens": 2043424,
+        "input_tokens": 1995659,
+        "cached_input_tokens": 1886976,
+        "output_tokens": 47765
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 722.455497,
+        "tokens": 2472170,
+        "input_tokens": 2443454,
+        "cached_input_tokens": 2271232,
+        "output_tokens": 28716
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1560.392967,
+        "tokens": 1866235,
+        "input_tokens": 1815670,
+        "cached_input_tokens": 1707008,
+        "output_tokens": 50565
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 904.100312,
+        "tokens": 1345426,
+        "input_tokens": 1306543,
+        "cached_input_tokens": 1207808,
+        "output_tokens": 38883
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1214.494004,
+        "tokens": 2200342,
+        "input_tokens": 2144918,
+        "cached_input_tokens": 2009344,
+        "output_tokens": 55424
+      }
+    },
+    "single-file-memory": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 203.994203,
+        "tokens": 234267,
+        "input_tokens": 224945,
+        "cached_input_tokens": 200576,
+        "output_tokens": 9322
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 3,
+        "passes_within_token_threshold": 3,
+        "stage_outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "unknown_grades": 0,
+        "agent_seconds": 744.3092049999999,
+        "tokens": 1508477,
+        "input_tokens": 1471750,
+        "cached_input_tokens": 1352064,
+        "output_tokens": 36727
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 485.485323,
+        "tokens": 510209,
+        "input_tokens": 485526,
+        "cached_input_tokens": 432512,
+        "output_tokens": 24683
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 271.319789,
+        "tokens": 335376,
+        "input_tokens": 322294,
+        "cached_input_tokens": 275712,
+        "output_tokens": 13082
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 517.118785,
+        "tokens": 737712,
+        "input_tokens": 711550,
+        "cached_input_tokens": 632448,
+        "output_tokens": 26162
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 281.975207,
+        "tokens": 314859,
+        "input_tokens": 302705,
+        "cached_input_tokens": 256896,
+        "output_tokens": 12154
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 664.772868,
+        "tokens": 920646,
+        "input_tokens": 886763,
+        "cached_input_tokens": 812928,
+        "output_tokens": 33883
+      }
+    },
+    "superconducting-heat": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1020.8703419999999,
+        "tokens": 2857800,
+        "input_tokens": 2807187,
+        "cached_input_tokens": 2666240,
+        "output_tokens": 50613
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1469.788838,
+        "tokens": 3981447,
+        "input_tokens": 3909676,
+        "cached_input_tokens": 3735168,
+        "output_tokens": 71771
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "timeout": 1,
+          "fail": 2
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1590.955994,
+        "tokens": 4290173,
+        "input_tokens": 4212140,
+        "cached_input_tokens": 4030976,
+        "output_tokens": 78033
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 681.15791,
+        "tokens": 3227771,
+        "input_tokens": 3195066,
+        "cached_input_tokens": 2991360,
+        "output_tokens": 32705
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1228.561677,
+        "tokens": 2342359,
+        "input_tokens": 2279504,
+        "cached_input_tokens": 2131584,
+        "output_tokens": 62855
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 834.544567,
+        "tokens": 2375652,
+        "input_tokens": 2335252,
+        "cached_input_tokens": 2187136,
+        "output_tokens": 40400
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 1569.080405,
+        "tokens": 4334019,
+        "input_tokens": 4255406,
+        "cached_input_tokens": 4084608,
+        "output_tokens": 78613
+      }
+    },
+    "swirling-heat-tails": {
+      "original_solve": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 609.575785,
+        "tokens": 689089,
+        "input_tokens": 657793,
+        "cached_input_tokens": 594304,
+        "output_tokens": 31296
+      },
+      "archived_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 666.859863,
+        "tokens": 646633,
+        "input_tokens": 612243,
+        "cached_input_tokens": 527616,
+        "output_tokens": 34390
+      },
+      "fresh": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 712.821969,
+        "tokens": 715852,
+        "input_tokens": 678653,
+        "cached_input_tokens": 602496,
+        "output_tokens": 37199
+      },
+      "resumed": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 266.746899,
+        "tokens": 404925,
+        "input_tokens": 391968,
+        "cached_input_tokens": 308864,
+        "output_tokens": 12957
+      },
+      "discriminating_review": {
+        "attempts": 3,
+        "on_time_passes": 2,
+        "passes_within_token_threshold": 2,
+        "stage_outcomes": {
+          "pass": 2,
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 2,
+        "unknown_grades": 0,
+        "agent_seconds": 898.1448809999999,
+        "tokens": 946594,
+        "input_tokens": 899754,
+        "cached_input_tokens": 797568,
+        "output_tokens": 46840
+      },
+      "alternative_solve": {
+        "attempts": 3,
+        "on_time_passes": 0,
+        "passes_within_token_threshold": 0,
+        "stage_outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "unknown_grades": 0,
+        "agent_seconds": 347.141355,
+        "tokens": 366296,
+        "input_tokens": 349462,
+        "cached_input_tokens": 302592,
+        "output_tokens": 16834
+      },
+      "alternative_review": {
+        "attempts": 3,
+        "on_time_passes": 1,
+        "passes_within_token_threshold": 1,
+        "stage_outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "unknown_grades": 0,
+        "agent_seconds": 551.673606,
+        "tokens": 537010,
+        "input_tokens": 508950,
+        "cached_input_tokens": 440960,
+        "output_tokens": 28060
+      }
+    }
+  }
+}

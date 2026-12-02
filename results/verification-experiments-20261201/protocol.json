@@ -1,0 +1,32 @@
+{
+  "roster": "13 frozen PhysLiteBench tasks, three attempts per task in every workflow",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "high",
+  "seconds_per_stage": 600,
+  "source_solver_job": "hint-placement-all-20261127",
+  "archived_control_job": "single-pass-fresh-review-20261129",
+  "experiments": {
+    "discriminating_review": {
+      "intervention": "Ask a fresh reviewer to test a public input that distinguishes two plausible implementations.",
+      "job": "discriminating-review-20261201",
+      "control": "Contemporary standard fresh review of the same 39 source submissions",
+      "primary": "Difference in on-time passes, intervention minus control"
+    },
+    "two_approach_solver": {
+      "intervention": "Ask the solver to compare two plausible approaches using public evidence, then apply the standard fresh reviewer.",
+      "solver_job": "two-approach-solve-20261201",
+      "review_job": "two-approach-fresh-review-20261201",
+      "control": "Original solver cohort plus contemporary standard fresh reviews",
+      "primary": "Difference in final on-time passes, intervention minus control, compared by task. Both stages must finish before their deadlines. Keep all 39 planned attempts in the denominator, including stage-one timeouts."
+    },
+    "clean_context": {
+      "intervention": "Standard fresh review versus native continuation of the original solver session using the same submitted file, task and review prompt.",
+      "job": "context-crossover-20261201",
+      "direction": "Fresh minus resumed",
+      "primary": "Difference in on-time passes completed within 1000000 second-stage input plus output tokens",
+      "secondary": "Difference in on-time passes without the additional token criterion",
+      "token_accounting": "Count cached input once and exclude the original solver turn. The threshold applies to scoring. Both arms use the same native token settings."
+    }
+  },
+  "analysis": "Report task-level counts and descriptive 95% intervals by resampling whole tasks with replacement, 20000 draws, seed 20261201. For shared initial submissions also count discordant outcomes. Retain genuine failures and deadline misses. Replace only infrastructure failures with their first valid retry and list exclusions. Compare elapsed agent time and recorded token use. Archive comparisons are secondary."
+}

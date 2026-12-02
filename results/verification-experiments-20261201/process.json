@@ -1,0 +1,55 @@
+{
+  "discriminating_review": {
+    "labels": {
+      "executed": 38,
+      "reported_only": 1
+    },
+    "label_and_outcome": {
+      "executed / timeout": 3,
+      "executed / pass": 13,
+      "executed / fail": 22,
+      "reported_only / pass": 1
+    },
+    "reviewed_checkpoints": 39,
+    "protocol_sha256": "0dd0414af14aea8f4700671c0578003fe8bd2ac2c2e2e3c38771d6c8d8affedb",
+    "receipt_sha256": "fb75ed0249ed3fbd1c84c0235a97e0f3cde9fc1f59b8d463f4d069897c4e45e0",
+    "rubric": {
+      "executed": "A recorded tool observation shows the submitted implementation and competing assumption predict distinguishable results for the same identified valid public input, before a change to model.py. A directly calculated alternative paired with an executed model output is eligible if the derivation is identifiable.",
+      "reported_only": "An explicit same-input contrast between two predictions is recorded, but execution on the original implementation before editing is unverified.",
+      "undemonstrated": "The trace contains no documented contrast satisfying either condition."
+    }
+  },
+  "two_approach_solver": {
+    "trials": 39,
+    "two_approaches_before_edit": 39,
+    "supported_choice_before_edit": 38,
+    "empirical_comparator": 29,
+    "coding": "One observer, grade-blind, outward assistant messages and public-input commands before first attempted edit. Empirical comparator was an exploratory category added after two transcripts. Counts measure what was visible, not semantic accuracy.",
+    "source_sha256": {
+      "adherence-rubric.json": "3f1d04ee40c5463971959568e4957510aeb975bf9d1b2c8d3e36d71ea295d315",
+      "adherence.json": "de735296abab4b1f85ce3a30d26ff0dde345e962b34c8bd2f648cd56f391ff7f"
+    }
+  },
+  "exploratory_standard_review_comparison": {
+    "checkpoints": 39,
+    "treatment": {
+      "executed": 38,
+      "reported_only": 1
+    },
+    "contemporary_standard": {
+      "undemonstrated": 20,
+      "executed": 15,
+      "reported_only": 4
+    },
+    "documented_executed_pairs": {
+      "both": 15,
+      "treatment_only": 23,
+      "standard_only": 0,
+      "neither": 1
+    },
+    "design": "Exploratory control coding, applying the same rubric to public-work traces before reading paired grades. Single rater. The treatment explicitly asks for comparison and reporting; observable documentation may differ from unrecorded reasoning. No accuracy claim.",
+    "protocol_sha256": "0dd0414af14aea8f4700671c0578003fe8bd2ac2c2e2e3c38771d6c8d8affedb",
+    "treatment_receipts_sha256": "fb75ed0249ed3fbd1c84c0235a97e0f3cde9fc1f59b8d463f4d069897c4e45e0",
+    "control_receipts_sha256": "70d18a1baf5f36dfb2b2283e15da5e28a43dd547f050c21a731c960fcf8a1f33"
+  }
+}

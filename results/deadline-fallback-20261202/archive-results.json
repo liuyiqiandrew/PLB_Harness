@@ -1,0 +1,7537 @@
+{
+  "choices_sha256": "e1cab9dd32a19a2da3857a2ec2566146526e1d44246261f6efa9766432d010dd",
+  "replicates": 20000,
+  "bootstrap_seed": 20261202,
+  "interval_units": "percentage-point difference from comparator, percentile 95% (lower/upper possible grades)",
+  "cohorts": {
+    "general": {
+      "initial": {
+        "n": 30,
+        "source_misses": 0,
+        "source_native_timeouts": 0,
+        "watchdog_cutoffs": {
+          "standard": 4,
+          "discriminating": 2
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "discriminating": 28,
+          "standard": 2
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 8,
+            "fail": 22,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 5,
+            "fail": 25,
+            "unknown": 0
+          },
+          "disc_to_solver": {
+            "pass": 9,
+            "fail": 21,
+            "unknown": 0
+          },
+          "two_branch": {
+            "pass": 9,
+            "fail": 21,
+            "unknown": 0
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 3,
+            "fail": 27,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 5,
+            "fail": 25,
+            "unknown": 0
+          },
+          "discriminating": {
+            "pass": 9,
+            "fail": 21,
+            "unknown": 0
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 2,
+          "win": 0,
+          "loss": 0,
+          "both_pass": 1,
+          "both_fail": 1,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              1,
+              1
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              1,
+              1
+            ]
+          },
+          "standard": {
+            "rescues": [
+              5,
+              5
+            ],
+            "losses": [
+              1,
+              1
+            ],
+            "net": [
+              4,
+              4
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              0,
+              0
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              0,
+              0
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 30,
+              "tokens": 12139062,
+              "agent_seconds": 7003.127
+            },
+            "standard": {
+              "calls": 30,
+              "tokens": 19353122,
+              "agent_seconds": 9933.174
+            },
+            "discriminating": {
+              "calls": 30,
+              "tokens": 15387509,
+              "agent_seconds": 10587.855
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 30,
+              "tokens": 12139062,
+              "agent_seconds": 7003.127
+            },
+            "standard": {
+              "calls": 30,
+              "tokens": 19353122,
+              "agent_seconds": 9933.174
+            },
+            "discriminating": {
+              "calls": 30,
+              "tokens": 15387509,
+              "agent_seconds": 10587.855
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 2,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 1,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 2,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 1,
+              "discriminating": 2
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  1,
+                  1
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              0.0,
+              10.0
+            ],
+            "whole_tasks": [
+              0.0,
+              10.0
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              0.0,
+              26.6667
+            ],
+            "whole_tasks": [
+              0.0,
+              26.6667
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              0.0
+            ],
+            "whole_tasks": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "replication": {
+        "n": 50,
+        "source_misses": 2,
+        "source_native_timeouts": 2,
+        "watchdog_cutoffs": {
+          "standard": 3,
+          "discriminating": 9
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "discriminating": 40,
+          "standard": 7,
+          "source_miss": 2,
+          "solver": 1
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 14,
+            "fail": 36,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 13,
+            "fail": 37,
+            "unknown": 0
+          },
+          "disc_to_solver": {
+            "pass": 14,
+            "fail": 36,
+            "unknown": 0
+          },
+          "two_branch": {
+            "pass": 16,
+            "fail": 34,
+            "unknown": 0
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 3,
+            "fail": 47,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 14,
+            "fail": 36,
+            "unknown": 0
+          },
+          "discriminating": {
+            "pass": 15,
+            "fail": 35,
+            "unknown": 0
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 8,
+          "win": 1,
+          "loss": 0,
+          "both_pass": 1,
+          "both_fail": 6,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              2,
+              2
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              2,
+              2
+            ]
+          },
+          "standard": {
+            "rescues": [
+              7,
+              7
+            ],
+            "losses": [
+              4,
+              4
+            ],
+            "net": [
+              3,
+              3
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              2,
+              2
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              2,
+              2
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 50,
+              "tokens": 21813285,
+              "agent_seconds": 12879.881
+            },
+            "standard": {
+              "calls": 50,
+              "tokens": 31195001,
+              "agent_seconds": 17665.012
+            },
+            "discriminating": {
+              "calls": 50,
+              "tokens": 27361382,
+              "agent_seconds": 19122.23
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 50,
+              "tokens": 21813285,
+              "agent_seconds": 12879.881
+            },
+            "standard": {
+              "calls": 48,
+              "tokens": 29226447,
+              "agent_seconds": 16871.432
+            },
+            "discriminating": {
+              "calls": 48,
+              "tokens": 25850151,
+              "agent_seconds": 18081.012
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 4,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 2,
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 1,
+              "loss": 0,
+              "both_pass": 1,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 5,
+            "source_misses": 1,
+            "source_native_timeouts": 1,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3,
+              "source_miss": 1,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  3,
+                  3
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  3,
+                  3
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 5,
+            "source_misses": 1,
+            "source_native_timeouts": 1,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 4,
+              "source_miss": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  1,
+                  1
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 1,
+              "discriminating": 4
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 3
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 2,
+              "standard": 2,
+              "solver": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 3,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 3,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  3,
+                  3
+                ],
+                "net": [
+                  -2,
+                  -2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              0.0,
+              8.0
+            ],
+            "whole_tasks": [
+              0.0,
+              12.0
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              -4.0,
+              18.0
+            ],
+            "whole_tasks": [
+              -8.0,
+              22.0
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              8.0
+            ],
+            "whole_tasks": [
+              0.0,
+              12.0
+            ]
+          }
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "source_misses": 2,
+        "source_native_timeouts": 2,
+        "watchdog_cutoffs": {
+          "standard": 7,
+          "discriminating": 11
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "discriminating": 68,
+          "standard": 9,
+          "source_miss": 2,
+          "solver": 1
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 22,
+            "fail": 58,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 18,
+            "fail": 62,
+            "unknown": 0
+          },
+          "disc_to_solver": {
+            "pass": 23,
+            "fail": 57,
+            "unknown": 0
+          },
+          "two_branch": {
+            "pass": 25,
+            "fail": 55,
+            "unknown": 0
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 6,
+            "fail": 74,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 19,
+            "fail": 61,
+            "unknown": 0
+          },
+          "discriminating": {
+            "pass": 24,
+            "fail": 56,
+            "unknown": 0
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 10,
+          "win": 1,
+          "loss": 0,
+          "both_pass": 2,
+          "both_fail": 7,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              3,
+              3
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              3,
+              3
+            ]
+          },
+          "standard": {
+            "rescues": [
+              12,
+              12
+            ],
+            "losses": [
+              5,
+              5
+            ],
+            "net": [
+              7,
+              7
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              2,
+              2
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              2,
+              2
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 80,
+              "tokens": 33952347,
+              "agent_seconds": 19883.008
+            },
+            "standard": {
+              "calls": 80,
+              "tokens": 50548123,
+              "agent_seconds": 27598.186
+            },
+            "discriminating": {
+              "calls": 80,
+              "tokens": 42748891,
+              "agent_seconds": 29710.085
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 80,
+              "tokens": 33952347,
+              "agent_seconds": 19883.008
+            },
+            "standard": {
+              "calls": 78,
+              "tokens": 48579569,
+              "agent_seconds": 26804.606
+            },
+            "discriminating": {
+              "calls": 78,
+              "tokens": 41237660,
+              "agent_seconds": 28668.867
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 2,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 7,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 3
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5,
+              "standard": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 7,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 7,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 7,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 3,
+              "win": 1,
+              "loss": 0,
+              "both_pass": 2,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  3,
+                  3
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  3,
+                  3
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 8,
+            "source_misses": 1,
+            "source_native_timeouts": 1,
+            "watchdog_cutoffs": {
+              "standard": 2,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 6,
+              "source_miss": 1,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  5,
+                  5
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  5,
+                  5
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 8,
+            "source_misses": 1,
+            "source_native_timeouts": 1,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 7,
+              "source_miss": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  1,
+                  1
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 2,
+              "discriminating": 6
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 2,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  3,
+                  3
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  3,
+                  3
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 2,
+              "discriminating": 3
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5,
+              "standard": 2,
+              "solver": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 3,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 3,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  4,
+                  4
+                ],
+                "net": [
+                  -2,
+                  -2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              1.25,
+              7.5
+            ],
+            "whole_tasks": [
+              0.0,
+              11.25
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              0.0,
+              17.5
+            ],
+            "whole_tasks": [
+              -3.75,
+              23.75
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              5.0
+            ],
+            "whole_tasks": [
+              0.0,
+              7.5
+            ]
+          }
+        }
+      }
+    },
+    "two_approach": {
+      "initial": {
+        "n": 30,
+        "source_misses": 0,
+        "source_native_timeouts": 0,
+        "watchdog_cutoffs": {
+          "standard": 2,
+          "discriminating": 2
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "standard": 2,
+          "discriminating": 28
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 11,
+            "fail": 19,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 5,
+            "fail": 25,
+            "unknown": 0
+          },
+          "disc_to_solver": {
+            "pass": 11,
+            "fail": 19,
+            "unknown": 0
+          },
+          "two_branch": {
+            "pass": 12,
+            "fail": 18,
+            "unknown": 0
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 0,
+            "fail": 30,
+            "unknown": 0
+          },
+          "standard": {
+            "pass": 5,
+            "fail": 25,
+            "unknown": 0
+          },
+          "discriminating": {
+            "pass": 11,
+            "fail": 19,
+            "unknown": 0
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 2,
+          "win": 1,
+          "loss": 0,
+          "both_pass": 0,
+          "both_fail": 1,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              1,
+              1
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              1,
+              1
+            ]
+          },
+          "standard": {
+            "rescues": [
+              8,
+              8
+            ],
+            "losses": [
+              1,
+              1
+            ],
+            "net": [
+              7,
+              7
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              1,
+              1
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              1,
+              1
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 30,
+              "tokens": 10457974,
+              "agent_seconds": 6244.349
+            },
+            "standard": {
+              "calls": 30,
+              "tokens": 18646386,
+              "agent_seconds": 10103.836
+            },
+            "discriminating": {
+              "calls": 30,
+              "tokens": 15023832,
+              "agent_seconds": 10931.436
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 30,
+              "tokens": 10457974,
+              "agent_seconds": 6244.349
+            },
+            "standard": {
+              "calls": 30,
+              "tokens": 18646386,
+              "agent_seconds": 10103.836
+            },
+            "discriminating": {
+              "calls": 30,
+              "tokens": 15023832,
+              "agent_seconds": 10931.436
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 1,
+              "discriminating": 2
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  1,
+                  1
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 2,
+                "fail": 1,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 2,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 1,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 3,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              0.0,
+              10.0
+            ],
+            "whole_tasks": [
+              0.0,
+              10.0
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              10.0,
+              36.6667
+            ],
+            "whole_tasks": [
+              6.6667,
+              43.3333
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              10.0
+            ],
+            "whole_tasks": [
+              0.0,
+              10.0
+            ]
+          }
+        }
+      },
+      "replication": {
+        "n": 50,
+        "source_misses": 0,
+        "source_native_timeouts": 0,
+        "watchdog_cutoffs": {
+          "standard": 3,
+          "discriminating": 6
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "discriminating": 44,
+          "standard": 5,
+          "solver": 1
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 13,
+            "fail": 36,
+            "unknown": 1
+          },
+          "standard": {
+            "pass": 10,
+            "fail": 39,
+            "unknown": 1
+          },
+          "disc_to_solver": {
+            "pass": 13,
+            "fail": 36,
+            "unknown": 1
+          },
+          "two_branch": {
+            "pass": 14,
+            "fail": 35,
+            "unknown": 1
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 1,
+            "fail": 48,
+            "unknown": 1
+          },
+          "standard": {
+            "pass": 10,
+            "fail": 39,
+            "unknown": 1
+          },
+          "discriminating": {
+            "pass": 15,
+            "fail": 34,
+            "unknown": 1
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 6,
+          "win": 0,
+          "loss": 1,
+          "both_pass": 1,
+          "both_fail": 4,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              1,
+              1
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              1,
+              1
+            ]
+          },
+          "standard": {
+            "rescues": [
+              9,
+              10
+            ],
+            "losses": [
+              5,
+              6
+            ],
+            "net": [
+              3,
+              5
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              1,
+              1
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              1,
+              1
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 50,
+              "tokens": 19329887,
+              "agent_seconds": 10662.715
+            },
+            "standard": {
+              "calls": 50,
+              "tokens": 29372525,
+              "agent_seconds": 16536.802
+            },
+            "discriminating": {
+              "calls": 50,
+              "tokens": 24410870,
+              "agent_seconds": 17528.173
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 50,
+              "tokens": 19329887,
+              "agent_seconds": 10662.715
+            },
+            "standard": {
+              "calls": 50,
+              "tokens": 29372525,
+              "agent_seconds": 16536.802
+            },
+            "discriminating": {
+              "calls": 50,
+              "tokens": 24410870,
+              "agent_seconds": 17528.173
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 4,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 4,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 2,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 1,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 1,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  2,
+                  2
+                ],
+                "net": [
+                  -1,
+                  -1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 2,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 1,
+              "discriminating": 4
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  3,
+                  3
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  3,
+                  3
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 4,
+                "unknown": 1
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  1
+                ],
+                "losses": [
+                  0,
+                  1
+                ],
+                "net": [
+                  -1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 4,
+              "solver": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 1,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 4,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 5,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  4,
+                  4
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  4,
+                  4
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 3,
+              "standard": 2
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 2,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 5,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 5
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 3,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  3,
+                  3
+                ],
+                "net": [
+                  -3,
+                  -3
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              0.0,
+              6.0
+            ],
+            "whole_tasks": [
+              0.0,
+              6.0
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              -4.0,
+              20.0
+            ],
+            "whole_tasks": [
+              -16.0,
+              32.0
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              6.0
+            ],
+            "whole_tasks": [
+              0.0,
+              6.0
+            ]
+          }
+        }
+      },
+      "pooled": {
+        "n": 80,
+        "source_misses": 0,
+        "source_native_timeouts": 0,
+        "watchdog_cutoffs": {
+          "standard": 5,
+          "discriminating": 8
+        },
+        "normal_but_over_600": {
+          "standard": 0,
+          "discriminating": 0
+        },
+        "two_branch_selections": {
+          "standard": 7,
+          "discriminating": 72,
+          "solver": 1
+        },
+        "on_time": {
+          "discriminating": {
+            "pass": 24,
+            "fail": 55,
+            "unknown": 1
+          },
+          "standard": {
+            "pass": 15,
+            "fail": 64,
+            "unknown": 1
+          },
+          "disc_to_solver": {
+            "pass": 24,
+            "fail": 55,
+            "unknown": 1
+          },
+          "two_branch": {
+            "pass": 26,
+            "fail": 53,
+            "unknown": 1
+          }
+        },
+        "saved_grades": {
+          "solver": {
+            "pass": 1,
+            "fail": 78,
+            "unknown": 1
+          },
+          "standard": {
+            "pass": 15,
+            "fail": 64,
+            "unknown": 1
+          },
+          "discriminating": {
+            "pass": 26,
+            "fail": 53,
+            "unknown": 1
+          }
+        },
+        "fallback_vs_saved_late_discriminating": {
+          "eligible_source_and_late_disc": 8,
+          "win": 1,
+          "loss": 1,
+          "both_pass": 1,
+          "both_fail": 5,
+          "unknown": 0
+        },
+        "matched": {
+          "discriminating": {
+            "rescues": [
+              2,
+              2
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              2,
+              2
+            ]
+          },
+          "standard": {
+            "rescues": [
+              17,
+              18
+            ],
+            "losses": [
+              6,
+              7
+            ],
+            "net": [
+              10,
+              12
+            ]
+          },
+          "disc_to_solver": {
+            "rescues": [
+              2,
+              2
+            ],
+            "losses": [
+              0,
+              0
+            ],
+            "net": [
+              2,
+              2
+            ]
+          }
+        },
+        "resources": {
+          "observed_archive": {
+            "solver": {
+              "calls": 80,
+              "tokens": 29787861,
+              "agent_seconds": 16907.065
+            },
+            "standard": {
+              "calls": 80,
+              "tokens": 48018911,
+              "agent_seconds": 26640.639
+            },
+            "discriminating": {
+              "calls": 80,
+              "tokens": 39434702,
+              "agent_seconds": 28459.609
+            }
+          },
+          "parallel_policy_if_review_only_timely_sources": {
+            "solver": {
+              "calls": 80,
+              "tokens": 29787861,
+              "agent_seconds": 16907.065
+            },
+            "standard": {
+              "calls": 80,
+              "tokens": 48018911,
+              "agent_seconds": 26640.639
+            },
+            "discriminating": {
+              "calls": 80,
+              "tokens": 39434702,
+              "agent_seconds": 28459.609
+            }
+          }
+        },
+        "per_task": {
+          "hard-rod-current": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "standard": 2,
+              "discriminating": 6
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 2,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  2,
+                  2
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "hierarchical-glass-overlaps": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "insulating-mhd-duct": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 7,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 6,
+                "fail": 2,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 1,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  3,
+                  3
+                ],
+                "net": [
+                  -1,
+                  -1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              }
+            }
+          },
+          "magnetic-tracer": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 3,
+              "discriminating": 1
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 7,
+              "standard": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 5,
+                "fail": 3,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 1,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 1,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  5,
+                  5
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  5,
+                  5
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "reaction-diffusion": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 7,
+                "unknown": 1
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  1
+                ],
+                "losses": [
+                  0,
+                  1
+                ],
+                "net": [
+                  -1,
+                  1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "ring-current-fluctuations": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 6,
+              "standard": 1,
+              "solver": 1
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 1,
+                "fail": 7,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 1,
+              "loss": 1,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  1,
+                  1
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  1,
+                  1
+                ]
+              }
+            }
+          },
+          "rotating-reservoir": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "single-file-memory": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 8,
+                "fail": 0,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 8,
+                "fail": 0,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 8,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 2,
+                "fail": 6,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 8,
+                "fail": 0,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  6,
+                  6
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  6,
+                  6
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "superconducting-heat": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 1,
+              "discriminating": 2
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 6,
+              "standard": 2
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 2,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 2,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "swirling-heat-tails": {
+            "n": 8,
+            "source_misses": 0,
+            "source_native_timeouts": 0,
+            "watchdog_cutoffs": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "normal_but_over_600": {
+              "standard": 0,
+              "discriminating": 0
+            },
+            "two_branch_selections": {
+              "discriminating": 8
+            },
+            "on_time": {
+              "discriminating": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "disc_to_solver": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              },
+              "two_branch": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "saved_grades": {
+              "solver": {
+                "pass": 0,
+                "fail": 8,
+                "unknown": 0
+              },
+              "standard": {
+                "pass": 4,
+                "fail": 4,
+                "unknown": 0
+              },
+              "discriminating": {
+                "pass": 3,
+                "fail": 5,
+                "unknown": 0
+              }
+            },
+            "fallback_vs_saved_late_discriminating": {
+              "eligible_source_and_late_disc": 0,
+              "win": 0,
+              "loss": 0,
+              "both_pass": 0,
+              "both_fail": 0,
+              "unknown": 0
+            },
+            "matched": {
+              "discriminating": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              },
+              "standard": {
+                "rescues": [
+                  2,
+                  2
+                ],
+                "losses": [
+                  3,
+                  3
+                ],
+                "net": [
+                  -1,
+                  -1
+                ]
+              },
+              "disc_to_solver": {
+                "rescues": [
+                  0,
+                  0
+                ],
+                "losses": [
+                  0,
+                  0
+                ],
+                "net": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "bootstrap_pp": {
+          "discriminating": {
+            "fixed_roster": [
+              0.0,
+              6.25
+            ],
+            "whole_tasks": [
+              0.0,
+              6.25
+            ]
+          },
+          "standard": {
+            "fixed_roster": [
+              3.75,
+              23.75
+            ],
+            "whole_tasks": [
+              -5.0,
+              35.0
+            ]
+          },
+          "disc_to_solver": {
+            "fixed_roster": [
+              0.0,
+              6.25
+            ],
+            "whole_tasks": [
+              0.0,
+              6.25
+            ]
+          }
+        }
+      }
+    }
+  }
+}

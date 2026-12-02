@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "c5a619577e8bbc7c96058539490514243f659ec6b97cba4fb4c119cf0f4ca847",
+  "choices_sha256": "e1cab9dd32a19a2da3857a2ec2566146526e1d44246261f6efa9766432d010dd",
+  "rows": 160,
+  "unique_sessions": 480,
+  "readiness": "arm-local native agent execution seconds"
+}

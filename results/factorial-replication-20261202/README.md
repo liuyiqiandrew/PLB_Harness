@@ -4,12 +4,13 @@ Discriminating review helped the two-approach solver in both cohorts. The origin
 
 | Solver and fresh reviewer | Original 3 per task | New 5 per task | All 8 per task | New saved-code passes | New reviewer timeouts |
 |---|---:|---:|---:|---:|---:|
+| General hint only (no review) | 4/39 | 9/65 | 13/104 | 9/65 | N/A |
 | General + standard | 11/39 | 25/65 | 36/104 | 26/65 | 3/65 |
 | General + discriminating | 14/39 | 26/65 | 40/104 | 28/65 | 11/65 |
 | Two approaches + standard | 12/39 | 17–18/65 | 29–30/104 | 17–18/65 | 3/65 |
 | Two approaches + discriminating | 18/39 | 23–24/65 | 41–42/104 | 26–27/65 | 7/65 |
 
-An on-time pass requires both agents to finish within their deadlines and the final saved code to pass. Two timely reviewers exceeded the grader's limit on one task. Regrading each identical file reached the same limit, so each range allows both outcomes. Each solver receives the general hint. The two-approach solver also compares two plausible approaches before editing. Discriminating reviewers seek a public input on which the submitted implementation and an alternative predict different results.
+The no-review row scores the same general-hint submissions before either reviewer saw them, counting each submission once. An on-time pass requires the solver and any reviewer to finish within their deadlines and the final saved code to pass. Two timely reviewers exceeded the grader's limit on one task. Regrading each identical file reached the same limit, so each range allows both outcomes. Each solver receives the general hint. The two-approach solver also compares two plausible approaches before editing. Discriminating reviewers seek a public input on which the submitted implementation and an alternative predict different results.
 
 ## What replicated
 

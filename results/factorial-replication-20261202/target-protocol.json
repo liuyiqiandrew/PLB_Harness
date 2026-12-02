@@ -1,0 +1,30 @@
+{
+  "variant": "executable-two-approach-comparison",
+  "stage": "solver",
+  "solver_job": "trajectory-executable-two-solve-20261202",
+  "review_job": "trajectory-executable-two-disc-review-20261202",
+  "control_arm": "two_approach_discriminating",
+  "control_solver_job": "replication-two-approach-solve-20261202",
+  "control_review_job": "replication-two-approach-discriminating-review-20261202",
+  "tasks": [
+    "hard-rod-current",
+    "hierarchical-glass-overlaps",
+    "insulating-mhd-duct",
+    "magnetic-tracer",
+    "reaction-diffusion",
+    "ring-current-fluctuations",
+    "rotating-reservoir",
+    "single-file-memory",
+    "superconducting-heat",
+    "swirling-heat-tails"
+  ],
+  "draws_per_task": 5,
+  "development_evidence": "Across the three development tasks, all 15 two-approach solvers tested a prediction before editing. None calculated predictions for both of the approaches it had originally named. Their solver-only grade was 0/15, compared with 6/15 for the general solver on these same tasks.",
+  "instruction": "Before your first edit to /app/model.py, run a small calculation for each of the two approaches you outlined on the same valid public input. Choose a case where they make distinguishable predictions. Record both predictions and use a public observation or an independently derived constraint to choose between them. If the available evidence cannot distinguish the approaches, state what remains unresolved and proceed with your best-supported implementation.",
+  "instruction_sha256": "d0d55fe5a88fd5806da6bcc9575b18b148b68d45b5972fa451c5e17aba8278d7",
+  "comparison": "One extra solver paragraph. Keep the original general hint, two-approach prompt, public starter files, model, stage deadlines and fresh discriminating reviewer. Five independent new solver draws for each held-out task. Match on the public task and starter. The independent solver submissions do not have a natural one-to-one pairing.",
+  "primary": "On-time end-to-end passes out of all 50 planned workflows in each arm. Secondary outcomes include solver-only performance, saved grades, stage deadlines, review fixes and losses, per-stage time and ledger tokens. Preserve model timeouts. Replay only a grader on its exact saved files when a grader alone times out. Show bounds for unknown grades.",
+  "uncertainty": "20,000 bootstrap draws with seed 20261202. Resample five independent draws within task and arm for fixed-roster intervals. Resample whole paired tasks for task-to-task intervals. Show missing-grade endpoint sensitivity. Report the target as a separate follow-up.",
+  "fidelity": "Grade-blind coding of three of five solver traces per task and arm (60 total), using the three smallest SHA256 values of 20261202:trial-ID within each task/arm. An observed comparison requires that both initially proposed explanations make distinct predictions on the same valid public input, both computed before the first model edit. Distinguish explicit inconclusive or insufficient trace evidence. Audit the matched frozen reviewer instruction, checkpoint identity and grader order for all workflows.",
+  "limitations": "The ten test tasks were reserved from new detailed trajectory analysis during selection; they are familiar benchmark tasks. The replication control ran earlier than the variant. Both use three workers per solver arm and six reviewers; the original two solver arms also shared six total workers."
+}

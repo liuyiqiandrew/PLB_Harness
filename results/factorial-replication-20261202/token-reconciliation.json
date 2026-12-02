@@ -1,0 +1,282 @@
+{
+  "waves": {
+    "initial": {
+      "review_general_standard": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 22695674,
+          "n_cache_tokens": 21354240,
+          "n_output_tokens": 597340
+        },
+        "codex": {
+          "n_input_tokens": 22695674,
+          "n_cache_tokens": 21354240,
+          "n_output_tokens": 597340
+        }
+      },
+      "unique_total": {
+        "runs": 234,
+        "harbor": {
+          "n_input_tokens": 111554025,
+          "n_cache_tokens": 103721856,
+          "n_output_tokens": 3256651
+        },
+        "codex": {
+          "n_input_tokens": 111581980,
+          "n_cache_tokens": 103748224,
+          "n_output_tokens": 3257617
+        }
+      },
+      "solver_general": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 14785077,
+          "n_cache_tokens": 13760512,
+          "n_output_tokens": 425577
+        },
+        "codex": {
+          "n_input_tokens": 14785077,
+          "n_cache_tokens": 13760512,
+          "n_output_tokens": 425577
+        }
+      },
+      "review_general_discriminating": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 19846736,
+          "n_cache_tokens": 18435584,
+          "n_output_tokens": 628952
+        },
+        "codex": {
+          "n_input_tokens": 19846736,
+          "n_cache_tokens": 18435584,
+          "n_output_tokens": 628952
+        }
+      },
+      "review_two_approach_standard": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 22590695,
+          "n_cache_tokens": 21181440,
+          "n_output_tokens": 620262
+        },
+        "codex": {
+          "n_input_tokens": 22590695,
+          "n_cache_tokens": 21181440,
+          "n_output_tokens": 620262
+        }
+      },
+      "solver_two_approach": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 12385392,
+          "n_cache_tokens": 11314048,
+          "n_output_tokens": 364364
+        },
+        "codex": {
+          "n_input_tokens": 12385392,
+          "n_cache_tokens": 11314048,
+          "n_output_tokens": 364364
+        }
+      },
+      "review_two_approach_discriminating": {
+        "runs": 39,
+        "harbor": {
+          "n_input_tokens": 19250451,
+          "n_cache_tokens": 17676032,
+          "n_output_tokens": 620156
+        },
+        "codex": {
+          "n_input_tokens": 19278406,
+          "n_cache_tokens": 17702400,
+          "n_output_tokens": 621122
+        }
+      }
+    },
+    "replication": {
+      "review_general_standard": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 39198036,
+          "n_cache_tokens": 36459392,
+          "n_output_tokens": 1060808
+        },
+        "codex": {
+          "n_input_tokens": 39198036,
+          "n_cache_tokens": 36459392,
+          "n_output_tokens": 1060808
+        }
+      },
+      "unique_total": {
+        "runs": 390,
+        "harbor": {
+          "n_input_tokens": 188359399,
+          "n_cache_tokens": 173975424,
+          "n_output_tokens": 5647727
+        },
+        "codex": {
+          "n_input_tokens": 188549717,
+          "n_cache_tokens": 174162816,
+          "n_output_tokens": 5652457
+        }
+      },
+      "solver_general": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 26780367,
+          "n_cache_tokens": 24673920,
+          "n_output_tokens": 798716
+        },
+        "codex": {
+          "n_input_tokens": 26780367,
+          "n_cache_tokens": 24673920,
+          "n_output_tokens": 798716
+        }
+      },
+      "review_general_discriminating": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 34378229,
+          "n_cache_tokens": 31704704,
+          "n_output_tokens": 1134753
+        },
+        "codex": {
+          "n_input_tokens": 34512881,
+          "n_cache_tokens": 31836672,
+          "n_output_tokens": 1137338
+        }
+      },
+      "review_two_approach_standard": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 35094187,
+          "n_cache_tokens": 32587264,
+          "n_output_tokens": 980277
+        },
+        "codex": {
+          "n_input_tokens": 35094187,
+          "n_cache_tokens": 32587264,
+          "n_output_tokens": 980277
+        }
+      },
+      "solver_two_approach": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 22490339,
+          "n_cache_tokens": 20518656,
+          "n_output_tokens": 634701
+        },
+        "codex": {
+          "n_input_tokens": 22490339,
+          "n_cache_tokens": 20518656,
+          "n_output_tokens": 634701
+        }
+      },
+      "review_two_approach_discriminating": {
+        "runs": 65,
+        "harbor": {
+          "n_input_tokens": 30418241,
+          "n_cache_tokens": 28031488,
+          "n_output_tokens": 1038472
+        },
+        "codex": {
+          "n_input_tokens": 30473907,
+          "n_cache_tokens": 28086912,
+          "n_output_tokens": 1040617
+        }
+      }
+    }
+  },
+  "mismatches": [
+    {
+      "wave": "initial",
+      "arm": "review_two_approach_discriminating",
+      "result": "combo-discriminating-20261202/runs/ring-current-fluctuations--fresh__nz3mNGU/result.json",
+      "result_sha256": "79a0008cbd1419f4ce09fbfe5382dd255c3ec5222ffe8af6d60ca8f6bc6273e6",
+      "rollout_sha256": "53affcd3c16f3b93e16a9da63944c8699b9001bd3f0e345848f495ae1a32d55f",
+      "status": "timeout",
+      "harbor": {
+        "n_input_tokens": 401964,
+        "n_cache_tokens": 363392,
+        "n_output_tokens": 10391
+      },
+      "codex": {
+        "n_input_tokens": 429919,
+        "n_cache_tokens": 389760,
+        "n_output_tokens": 11357
+      }
+    },
+    {
+      "wave": "replication",
+      "arm": "review_general_discriminating",
+      "result": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-1__ZeUwu7n/result.json",
+      "result_sha256": "104c27d53fd910e50b4b02598c5380e071ada2f419ebfeb8eb1f61c07a4417ad",
+      "rollout_sha256": "6f5d877458ded9d14029ca2b671a6fca95de97aef07f992e784a301b867aaefa",
+      "status": "timeout",
+      "harbor": {
+        "n_input_tokens": 1089720,
+        "n_cache_tokens": 1042048,
+        "n_output_tokens": 26503
+      },
+      "codex": {
+        "n_input_tokens": 1141516,
+        "n_cache_tokens": 1093248,
+        "n_output_tokens": 27297
+      }
+    },
+    {
+      "wave": "replication",
+      "arm": "review_general_discriminating",
+      "result": "replication-general-discriminating-review-20261202/runs/entropy-anomaly--fresh-review-5__SunNTfF/result.json",
+      "result_sha256": "62c34c16a7da9038692d96603899029f9b66c849ea9e44fd4ed84c3d5020c742",
+      "rollout_sha256": "812aff43eedc748d5ab69a07ceed4374ecc8f6bd6811ea2790813e56c372972c",
+      "status": "timeout",
+      "harbor": {
+        "n_input_tokens": 706255,
+        "n_cache_tokens": 665088,
+        "n_output_tokens": 27107
+      },
+      "codex": {
+        "n_input_tokens": 753745,
+        "n_cache_tokens": 710912,
+        "n_output_tokens": 28259
+      }
+    },
+    {
+      "wave": "replication",
+      "arm": "review_general_discriminating",
+      "result": "replication-general-discriminating-review-20261202/runs/reaction-diffusion--fresh-review__C2pXkrx/result.json",
+      "result_sha256": "b516f4ab8a45b4fdcc9499f2e4751ca4aabad6b52822b61c051da9aab23effc7",
+      "rollout_sha256": "67261e4d7ac01e9bc91b54028caaae1aa25f193dd12417d8ebe6117b332deaa6",
+      "status": "timeout",
+      "harbor": {
+        "n_input_tokens": 551670,
+        "n_cache_tokens": 515456,
+        "n_output_tokens": 16616
+      },
+      "codex": {
+        "n_input_tokens": 587036,
+        "n_cache_tokens": 550400,
+        "n_output_tokens": 17255
+      }
+    },
+    {
+      "wave": "replication",
+      "arm": "review_two_approach_discriminating",
+      "result": "replication-two-approach-discriminating-review-20261202/runs/insulating-mhd-duct--fresh-revie__jPZdV3w/result.json",
+      "result_sha256": "8b1630eb423b457babd0141d6c8fee4dee771f14f0831c03a868a2250c1eb164",
+      "rollout_sha256": "dcb4dcbaa620c095d78224f83d499e61f1ab3d2c4e5b2e36d7c5b75b094ca1d2",
+      "status": "timeout",
+      "harbor": {
+        "n_input_tokens": 735349,
+        "n_cache_tokens": 685312,
+        "n_output_tokens": 24809
+      },
+      "codex": {
+        "n_input_tokens": 791015,
+        "n_cache_tokens": 740736,
+        "n_output_tokens": 26954
+      }
+    }
+  ]
+}

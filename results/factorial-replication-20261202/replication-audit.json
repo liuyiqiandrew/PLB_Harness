@@ -1,0 +1,15 @@
+{
+  "finished": true,
+  "review_count": 260,
+  "pending_model_attempts": [],
+  "pending_verifier_replays": [],
+  "native_unknown_review_grades": 2,
+  "unknown_primary_after_replay": 2,
+  "summaries_sha256": {
+    "replication-general-standard-review-20261202": "fbee3d9a5a73df0ffed103e16d4a8a1851f154610c81e2b81572b884d70af534",
+    "replication-general-discriminating-review-20261202": "26a56e60f865ba98a82294e98e1b1205cdbfc564a2392f75eab043b624653f61",
+    "replication-two-approach-standard-review-20261202": "3fc56cbdface884c0dbb262ad1449f7947ff433c59a021307cc8a51f66e39f2c",
+    "replication-two-approach-discriminating-review-20261202": "2241b6c13ce52e0c1d56b663690f183f4ace6de098742a05f81d2a74be4613f6"
+  },
+  "audited_reviews_sha256": "8f44e022a5f0c061afd3623e44b4cd69fa289234c9b6964d533d86fe6b742c20"
+}

@@ -1,22 +1,30 @@
-# Combining and replicating the two-stage harness
+# Two solvers and two fresh reviewers
 
-## Original three attempts per task
+Discriminating review helped the two-approach solver in both cohorts. The original leader changed in the replication. With five new attempts per task, the general-hint solver led under both reviewers. After pooling all eight attempts, the two discriminating-review configurations finished within two passes of each other.
 
-| Solver | Standard fresh review | Discriminating fresh review |
-|---|---:|---:|
-| General hint | 11/39 (28.2%) | 14/39 (35.9%) |
-| General hint plus two approaches | 12/39 (30.8%) | 18/39 (46.2%) |
+| Solver and fresh reviewer | Original 3 per task | New 5 per task | All 8 per task | New saved-code passes | New reviewer timeouts |
+|---|---:|---:|---:|---:|---:|
+| General + standard | 11/39 | 25/65 | 36/104 | 26/65 | 3/65 |
+| General + discriminating | 14/39 | 26/65 | 40/104 | 28/65 | 11/65 |
+| Two approaches + standard | 12/39 | 17–18/65 | 29–30/104 | 17–18/65 | 3/65 |
+| Two approaches + discriminating | 18/39 | 23–24/65 | 41–42/104 | 26–27/65 | 7/65 |
 
-On the same 39 two-approach submissions, discriminating review gained nine passes and lost three. Both reviews finished on time for 34 pairs, where the scores were 17 and 11. All three timeouts in the combination had failing saved code. The six-pass net gain was 15.4 percentage points (fixed-roster bootstrap 95% interval 2.6 to 28.2, whole-task interval −2.6 to 33.3).
+An on-time pass requires both agents to finish within their deadlines and the final saved code to pass. Two timely reviewers exceeded the grader's limit on one task. Regrading each identical file reached the same limit, so each range allows both outcomes. Each solver receives the general hint. The two-approach solver also compares two plausible approaches before editing. Discriminating reviewers seek a public input on which the submitted implementation and an alternative predict different results.
 
-The observed interaction was three passes, or 7.7 points (both bootstrap intervals −10.3 to 25.6). The original arms ran at different times and worker counts. The five new attempts per task provide a separate comparison. Counts, transitions, time and tokens are in `initial.json`.
+## What replicated
 
-## Study design
+On the original 39 two-approach submissions, discriminating review gained nine passes and lost three against standard review. The advantage held among the 34 pairs where both reviews finished on time (17 versus 11). On 65 new submissions, it added 5–7 passes. The general solver gained three passes originally and one in replication.
 
-Every solver receives the public task and the original general hint. One solver also compares two plausible approaches before editing. Each saved implementation receives two independent fresh reviews. The standard reviewer uses the general review prompt. The discriminating-check reviewer also looks for a public input on which two plausible implementations make different predictions.
+Pooling both cohorts, the reviewer change added 11–13 passes per 104 two-approach submissions. The 95% bootstrap interval was +2.9 to +20.2 percentage points on the fixed roster and −3.8 to +28.8 when resampling whole tasks. The difference between the reviewer gains after the two solvers was 7–9 passes per 104, with a fixed-roster interval of −4.8 to +20.2 points. Thirteen familiar tasks and independent solver draws limit conclusions about which solver will win elsewhere.
 
-The initial comparison completes the four combinations on the original three submissions per solver and task. The replication adds five independent submissions per solver on each of the same 13 tasks. It requires 130 new solves and 260 reviews to produce 65 new outcomes per configuration. Reusing a submission across the two reviewers lets us count which of them passed the same code. The two solvers produce independent submissions, so their comparison is by task.
+## Deadlines and resources
 
-An on-time pass requires both model stages to finish within their deadlines and the submitted artifact to pass the official grader. We report the grade at cutoff separately. The primary stability check compares the initial and replication cohorts before pooling their eight attempts per task. The interaction measures whether discriminating review adds more passes after the two-approach solver than after the general solver. The design is recorded in `protocol.json`.
+The replication had two genuine solver timeouts, both under the general solver. Both saved files still went to both reviewers. Of 24 reviewer timeouts, six saved passing code. On the subset where both reviewers and the solver finished on time and both grades were known, discriminating review beat standard review 26–21 on 51 general submissions and 21–16 on 54 two-approach submissions. These subsets omit the timeouts. All planned attempts are included in the main table.
 
-The trajectory follow-up uses the three established development tasks to choose one change. The other ten tasks are reserved for its test. The benchmark tasks have been used in earlier studies. The follow-up holds out their new detailed trajectories from prompt design.
+Before review, the new general solver passed 9/65 and the two-approach solver passed 1/65, with one unknown two-approach source grade. All 130 checkpoints were preserved. The two reviewers received identical implementations and ran in fresh sessions. All 260 prompts and starting inventories matched the frozen inputs. Every grader ran after its agent exited. There were no replacement model runs.
+
+The five-run replication used 194,202,174 input-plus-output tokens and 33.36 agent-hours across 130 solves and 260 reviews, counting shared solves once. The solver jobs took 1 h 38 min of wall time and the review job took 4 h 25 min, followed by grader-only replays. Finishing the original missing combination added 42 min of wall time and 19,899,528 tokens. The usage ledger includes cached input once. Native Harbor summaries omitted 223,969 tokens across five deadline cases in the two cohorts.
+
+The design was fixed in `protocol.json`. Reviewers are paired by exact submission. Solvers are compared by task. Both bootstrap procedures use 20,000 draws and preserve the pairing. Interval envelopes include both outcomes for missing grades. The original reviewer arms ran at different times and worker counts. The replication interleaved all four arms with six workers.
+
+The plot is `replication.png`. Per-workflow receipts are in `observations.jsonl`, effect estimates in `results.json`, and token checks in `token-reconciliation.json`. Run `python3 report.py` and `python3 plot.py` in this directory with the archived Harbor jobs available.

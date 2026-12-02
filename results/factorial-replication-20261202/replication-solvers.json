@@ -1,0 +1,82 @@
+{
+  "general": {
+    "job": "replication-general-solve-20261202",
+    "measurements_sha256": "a70fb9f60e53d247c76f3d58714c2053dc6547e32ffa8cc48ac527ee9c487492",
+    "plan_sha256": "c70da551f6516d1e676e3c9aa009c0ed93a4b119e2ecb08c1cf92af1ff0e70dc",
+    "outcomes": {
+      "fail": 54,
+      "pass": 9,
+      "timeout": 2
+    },
+    "hidden_passes": 9,
+    "missing_grades": 0,
+    "native_missing_grades": 0,
+    "on_time_solves": 63,
+    "on_time_passes": 9,
+    "saved_checkpoints": 65,
+    "agent_seconds": {
+      "sum": 16496.342054,
+      "recorded": 65
+    },
+    "input_tokens": {
+      "sum": 26780367,
+      "recorded": 65
+    },
+    "cache_tokens": {
+      "sum": 24673920,
+      "recorded": 65
+    },
+    "output_tokens": {
+      "sum": 798716,
+      "recorded": 65
+    },
+    "cost_usd": {
+      "sum": 1.873227,
+      "recorded": 65
+    }
+  },
+  "two_approach": {
+    "job": "replication-two-approach-solve-20261202",
+    "measurements_sha256": "a60bf9de8519031f49f61ea7ac41dd79c028ec0981e4a53b6b2fd81c82248a64",
+    "plan_sha256": "0827fb55496bf242d3bed5ee68672b580dbe591ce01fe18ef48471a31ad7ea3c",
+    "outcomes": {
+      "fail": 63,
+      "pass": 1,
+      "ungraded": 1
+    },
+    "hidden_passes": 1,
+    "missing_grades": 1,
+    "native_missing_grades": 1,
+    "on_time_solves": 65,
+    "on_time_passes": 1,
+    "saved_checkpoints": 65,
+    "agent_seconds": {
+      "sum": 13012.758791,
+      "recorded": 65
+    },
+    "input_tokens": {
+      "sum": 22490339,
+      "recorded": 65
+    },
+    "cache_tokens": {
+      "sum": 20518656,
+      "recorded": 65
+    },
+    "output_tokens": {
+      "sum": 634701,
+      "recorded": 65
+    },
+    "cost_usd": {
+      "sum": 1.5663509199999999,
+      "recorded": 65
+    },
+    "verifier_replays": [
+      {
+        "source_trial": "reaction-diffusion--benchmark__kS4yMJj",
+        "receipt_sha256": "474a8d275115aaa219711778c73e853ef7451a6029605992dbf3d0686b1a7d11",
+        "native_exception": "VerifierTimeoutError",
+        "replay_exception": "VerifierTimeoutError"
+      }
+    ]
+  }
+}

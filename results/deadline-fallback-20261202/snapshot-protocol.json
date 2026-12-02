@@ -1,0 +1,8 @@
+{
+  "purpose": "Exploratory audit of a cheaper public-test checkpoint policy, specified after aggregate parallel-review results were known.",
+  "development": "All three late discriminating reviews on general-solver development inputs had a successful public test after their final edit, at least 30 seconds before their observed watchdog cutoff.",
+  "sample": "General-hint solver only, on the same ten reserved tasks. Report the 50 replication checkpoints and 30 earlier checkpoints separately.",
+  "rule": "Keep a timely normal discriminating artifact first. If that reviewer is cut off, use the latest snapshot from a successful unmodified public test which finished at least 30 seconds before its first native watchdog cutoff. If there was no eligible test, keep the original timely solver. Late source solvers miss.",
+  "identification": "Reconstruct and verify the complete public app at the test event before assigning it the archived grade of an identical artifact. Account for edits, other files, and changes to the tests. A possible eligible event or snapshot with unresolved identity or grade contributes an unknown outcome bounded from zero to one. Do not silently substitute the source or saved reviewer grade for such cases.",
+  "freeze": "Freeze choices, evidence status and verified identities before joining grades. No new inference. Historical logs establish reconstruction only; they did not publish these snapshots at runtime."
+}

@@ -1,0 +1,50 @@
+{
+  "study": "Two solvers crossed with two fresh reviewers",
+  "frozen_before_first_combination_grade": true,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "high",
+  "seconds_per_stage": 600,
+  "review_cleanup_reserve_seconds": 5,
+  "roster": "The same 13 frozen PhysLiteBench tasks",
+  "solvers": ["general", "two-approach"],
+  "reviewers": ["standard", "discriminating"],
+  "waves": {
+    "initial": {
+      "attempts_per_task": 3,
+      "general_solver_job": "hint-placement-all-20261127",
+      "two_approach_solver_job": "two-approach-solve-20261201",
+      "general_standard": "context-crossover-20261201",
+      "general_standard_filter": "fresh",
+      "general_discriminating": "discriminating-review-20261201",
+      "two_approach_standard": "two-approach-fresh-review-20261201",
+      "two_approach_discriminating": "combo-discriminating-20261202"
+    },
+    "replication": {
+      "attempts_per_task": 5,
+      "general_solver_job": "replication-general-solve-20261202",
+      "two_approach_solver_job": "replication-two-approach-solve-20261202",
+      "general_standard": "replication-general-standard-review-20261202",
+      "general_discriminating": "replication-general-discriminating-review-20261202",
+      "two_approach_standard": "replication-two-approach-standard-review-20261202",
+      "two_approach_discriminating": "replication-two-approach-discriminating-review-20261202"
+    }
+  },
+  "order": [
+    "Complete the open combination on all 39 existing two-approach submissions.",
+    "Generate five independent new submissions per solver and task. Review each checkpoint under both settings. No reuse of old model samples in this wave.",
+    "After replication, inspect public development trajectories, freeze one targeted change, and evaluate it against the closest unmodified control on the other ten tasks."
+  ],
+  "outcomes": {
+    "primary": "Private grader pass with both model stages completed before their deadlines, divided by all planned attempts.",
+    "secondary": "Grade of the saved artifact, including genuine timeouts; keep missing grades explicit. Report stage-specific timeouts, review gains and losses, agent time, and input plus output tokens, counting cached input once.",
+    "technical_exclusions": "Only technical failures may be replaced. Retain the first valid attempt, preserve rejected records, and never rerun a model because it failed a test or exceeded its time.",
+    "comparisons": "Report the initial 39 and fresh 65 separately, then pool to 104 trials per configuration. Compare reviewers on identical checkpoints and compare solvers by task. The interaction is the improvement from discriminating review after the two-approach solver minus the improvement from that review after the general solver.",
+    "uncertainty": "Descriptive 95% bootstrap intervals. For the fixed roster resample solver attempts within task, wave and solver type, keeping paired review outputs together. Also resample whole tasks to describe task-to-task variation. Seed 20261202, 20000 draws."
+  },
+  "targeted_followup": {
+    "development_tasks": ["entropy-anomaly", "finite-ion-cloud", "finite-layer-phoresis"],
+    "test_tasks": "The remaining ten roster tasks. These task names and older results are familiar; their new detailed trajectories are reserved from intervention design.",
+    "selection": "Use observable development behavior to select one public-evidence intervention and its nearest control. Write down the precise change, comparison, and scoring rule before running it on the test set. Keep private solutions, author hints and grader feedback out of all agent inputs.",
+    "test": "For a reviewer change reuse the five frozen submissions per test task, with the matching replication control. For a solver change use five independent new solves per test task and the same reviewer as its replication control. Report the targeted hypothesis as a separate study, not part of the four-way ranking."
+  }
+}

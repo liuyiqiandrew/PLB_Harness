@@ -1,0 +1,115 @@
+{
+  "complete": true,
+  "issues": [],
+  "trial_issues": [],
+  "checked": 39,
+  "roster": 13,
+  "expected_per_task": 3,
+  "sessions": 117,
+  "message_session_grade_order_checked_per_arm": 39,
+  "sorted_job_relative_path_session_and_prompt_receipts_sha256": "cf5c6b33ba44d12fb3ad5974c69238decc00397810e9e97ba070fb75eae53773",
+  "native_labels_normalized_to_timeout": {
+    "ApiRateLimitError": 1,
+    "NonZeroAgentExitCodeError": 2
+  },
+  "transport_labels_normalized_to_timeout": {
+    "ApiRateLimitError": 1
+  },
+  "transport_labeled_timeouts_with_structured_stream_errors": {},
+  "structured_stream_error_events": {},
+  "hashes_per_arm": 840,
+  "changed_instructions": 39,
+  "statuses": {
+    "pass": 18,
+    "fail": 18,
+    "timeout": 3
+  },
+  "grades": {
+    "1.0": 18,
+    "0.0": 21
+  },
+  "versus_standard": {
+    "0": 27,
+    "-1": 3,
+    "1": 9
+  },
+  "both_ontime": {
+    "eligible": 34,
+    "new": 17,
+    "standard": 11
+  },
+  "per_task": {
+    "entropy-anomaly": 1,
+    "finite-ion-cloud": 3,
+    "finite-layer-phoresis": 3,
+    "hard-rod-current": 1,
+    "hierarchical-glass-overlaps": 0,
+    "insulating-mhd-duct": 2,
+    "magnetic-tracer": 2,
+    "reaction-diffusion": 0,
+    "ring-current-fluctuations": 0,
+    "rotating-reservoir": 0,
+    "single-file-memory": 3,
+    "superconducting-heat": 0,
+    "swirling-heat-tails": 3
+  },
+  "versus_standard_by_task": {
+    "entropy-anomaly": -1,
+    "finite-ion-cloud": 1,
+    "finite-layer-phoresis": 0,
+    "hard-rod-current": 1,
+    "hierarchical-glass-overlaps": 0,
+    "insulating-mhd-duct": 0,
+    "magnetic-tracer": 2,
+    "reaction-diffusion": 0,
+    "ring-current-fluctuations": -1,
+    "rotating-reservoir": 0,
+    "single-file-memory": 2,
+    "superconducting-heat": 0,
+    "swirling-heat-tails": 2
+  },
+  "review_totals": {
+    "seconds": {
+      "sum": 14056.850566,
+      "observed": 39
+    },
+    "n_input_tokens": {
+      "sum": 19250451,
+      "observed": 39
+    },
+    "n_cache_tokens": {
+      "sum": 17676032,
+      "observed": 39
+    },
+    "n_output_tokens": {
+      "sum": 620156,
+      "observed": 39
+    },
+    "cost_usd": {
+      "sum": 1.41259164,
+      "observed": 39
+    }
+  },
+  "first_stage_totals": {
+    "seconds": {
+      "sum": 7690.885646,
+      "observed": 39
+    },
+    "n_input_tokens": {
+      "sum": 12385392,
+      "observed": 39
+    },
+    "n_cache_tokens": {
+      "sum": 11314048,
+      "observed": 39
+    },
+    "n_output_tokens": {
+      "sum": 364364,
+      "observed": 39
+    },
+    "cost_usd": {
+      "sum": 0.87778656,
+      "observed": 39
+    }
+  }
+}

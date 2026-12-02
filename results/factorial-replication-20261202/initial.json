@@ -1,0 +1,296 @@
+{
+  "initial": {
+    "arms": {
+      "general_standard": {
+        "attempts": 39,
+        "on_time": 11,
+        "graded_passes": 11,
+        "unknown_grades": 0,
+        "solver_timeouts": 0,
+        "review_timeouts": 4,
+        "workflows_with_timeout": 4,
+        "passing_at_cutoff": 0,
+        "solver_on_time_passes": 4,
+        "on_time_fixes": 7,
+        "on_time_regressions": 0,
+        "graded_fixes": 7,
+        "graded_regressions": 0,
+        "solver_seconds": 8632.873754,
+        "review_seconds": 12442.91033,
+        "solver_tokens": 15210654,
+        "review_tokens": 23293014,
+        "median_workflow_seconds": 520.4096589999999
+      },
+      "general_discriminating": {
+        "attempts": 39,
+        "on_time": 14,
+        "graded_passes": 16,
+        "unknown_grades": 0,
+        "solver_timeouts": 0,
+        "review_timeouts": 3,
+        "workflows_with_timeout": 3,
+        "passing_at_cutoff": 2,
+        "solver_on_time_passes": 4,
+        "on_time_fixes": 12,
+        "on_time_regressions": 2,
+        "graded_fixes": 12,
+        "graded_regressions": 0,
+        "solver_seconds": 8632.873754,
+        "review_seconds": 13731.923691,
+        "solver_tokens": 15210654,
+        "review_tokens": 20475688,
+        "median_workflow_seconds": 575.729429
+      },
+      "two_approach_standard": {
+        "attempts": 39,
+        "on_time": 12,
+        "graded_passes": 12,
+        "unknown_grades": 0,
+        "solver_timeouts": 0,
+        "review_timeouts": 2,
+        "workflows_with_timeout": 2,
+        "passing_at_cutoff": 0,
+        "solver_on_time_passes": 1,
+        "on_time_fixes": 11,
+        "on_time_regressions": 0,
+        "graded_fixes": 11,
+        "graded_regressions": 0,
+        "solver_seconds": 7690.885646,
+        "review_seconds": 12934.849874,
+        "solver_tokens": 12749756,
+        "review_tokens": 23210957,
+        "median_workflow_seconds": 511.94118000000003
+      },
+      "two_approach_discriminating": {
+        "attempts": 39,
+        "on_time": 18,
+        "graded_passes": 18,
+        "unknown_grades": 0,
+        "solver_timeouts": 0,
+        "review_timeouts": 3,
+        "workflows_with_timeout": 3,
+        "passing_at_cutoff": 0,
+        "solver_on_time_passes": 1,
+        "on_time_fixes": 17,
+        "on_time_regressions": 0,
+        "graded_fixes": 17,
+        "graded_regressions": 0,
+        "solver_seconds": 7690.885646,
+        "review_seconds": 14056.850566,
+        "solver_tokens": 12749756,
+        "review_tokens": 19870607,
+        "median_workflow_seconds": 541.158945
+      }
+    },
+    "unique_resources": {
+      "solver_executions": 78,
+      "review_executions": 156,
+      "agent_seconds": 69490.293861,
+      "tokens": 114810676
+    },
+    "per_task_on_time": {
+      "entropy-anomaly": {
+        "general_standard": 3,
+        "general_discriminating": 1,
+        "two_approach_standard": 2,
+        "two_approach_discriminating": 1
+      },
+      "finite-ion-cloud": {
+        "general_standard": 0,
+        "general_discriminating": 2,
+        "two_approach_standard": 2,
+        "two_approach_discriminating": 3
+      },
+      "finite-layer-phoresis": {
+        "general_standard": 3,
+        "general_discriminating": 3,
+        "two_approach_standard": 3,
+        "two_approach_discriminating": 3
+      },
+      "hard-rod-current": {
+        "general_standard": 0,
+        "general_discriminating": 0,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 1
+      },
+      "hierarchical-glass-overlaps": {
+        "general_standard": 0,
+        "general_discriminating": 0,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 0
+      },
+      "insulating-mhd-duct": {
+        "general_standard": 2,
+        "general_discriminating": 1,
+        "two_approach_standard": 2,
+        "two_approach_discriminating": 2
+      },
+      "magnetic-tracer": {
+        "general_standard": 0,
+        "general_discriminating": 2,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 2
+      },
+      "reaction-diffusion": {
+        "general_standard": 0,
+        "general_discriminating": 0,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 0
+      },
+      "ring-current-fluctuations": {
+        "general_standard": 0,
+        "general_discriminating": 1,
+        "two_approach_standard": 1,
+        "two_approach_discriminating": 0
+      },
+      "rotating-reservoir": {
+        "general_standard": 0,
+        "general_discriminating": 0,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 0
+      },
+      "single-file-memory": {
+        "general_standard": 1,
+        "general_discriminating": 2,
+        "two_approach_standard": 1,
+        "two_approach_discriminating": 3
+      },
+      "superconducting-heat": {
+        "general_standard": 0,
+        "general_discriminating": 0,
+        "two_approach_standard": 0,
+        "two_approach_discriminating": 0
+      },
+      "swirling-heat-tails": {
+        "general_standard": 2,
+        "general_discriminating": 2,
+        "two_approach_standard": 1,
+        "two_approach_discriminating": 3
+      }
+    },
+    "effects": {
+      "discriminating_after_general": {
+        "pass_difference": 3,
+        "pp": 7.692,
+        "saved_grade_pass_difference_bounds": [
+          5,
+          5
+        ],
+        "fixed_roster_95_pp": [
+          -5.128,
+          20.513
+        ],
+        "task_bootstrap_95_pp": [
+          -10.256,
+          25.641
+        ]
+      },
+      "discriminating_after_two_approach": {
+        "pass_difference": 6,
+        "pp": 15.385,
+        "saved_grade_pass_difference_bounds": [
+          6,
+          6
+        ],
+        "fixed_roster_95_pp": [
+          2.564,
+          28.205
+        ],
+        "task_bootstrap_95_pp": [
+          -2.564,
+          33.333
+        ]
+      },
+      "two_approach_with_standard": {
+        "pass_difference": 1,
+        "pp": 2.564,
+        "saved_grade_pass_difference_bounds": [
+          1,
+          1
+        ],
+        "fixed_roster_95_pp": [
+          -10.256,
+          15.385
+        ],
+        "task_bootstrap_95_pp": [
+          -10.256,
+          17.949
+        ]
+      },
+      "two_approach_with_discriminating": {
+        "pass_difference": 4,
+        "pp": 10.256,
+        "saved_grade_pass_difference_bounds": [
+          2,
+          2
+        ],
+        "fixed_roster_95_pp": [
+          -2.564,
+          23.077
+        ],
+        "task_bootstrap_95_pp": [
+          0.0,
+          20.513
+        ]
+      },
+      "combination_vs_general_standard": {
+        "pass_difference": 7,
+        "pp": 17.949,
+        "saved_grade_pass_difference_bounds": [
+          7,
+          7
+        ],
+        "fixed_roster_95_pp": [
+          7.692,
+          28.205
+        ],
+        "task_bootstrap_95_pp": [
+          -2.564,
+          41.026
+        ]
+      },
+      "interaction": {
+        "pass_difference": 3,
+        "pp": 7.692,
+        "saved_grade_pass_difference_bounds": [
+          1,
+          1
+        ],
+        "fixed_roster_95_pp": [
+          -10.256,
+          25.641
+        ],
+        "task_bootstrap_95_pp": [
+          -10.256,
+          25.641
+        ]
+      }
+    },
+    "matched_reviewer_outcomes": {
+      "general": {
+        "both": 7,
+        "standard_only": 4,
+        "discriminating_only": 7,
+        "neither": 21
+      },
+      "two_approach": {
+        "both": 9,
+        "standard_only": 3,
+        "discriminating_only": 9,
+        "neither": 18
+      }
+    },
+    "matched_pairs_finishing_both_reviews_on_time": {
+      "general": {
+        "pairs": 32,
+        "standard_passes": 9,
+        "discriminating_passes": 13
+      },
+      "two_approach": {
+        "pairs": 34,
+        "standard_passes": 11,
+        "discriminating_passes": 17
+      }
+    }
+  }
+}

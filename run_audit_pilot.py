@@ -82,10 +82,14 @@ def read_trial(path, condition):
             cutoff = logs / "phase-cutoff.txt"
             if not closed:
                 errors.add("MissingPhaseCleanup")
-            if cutoff.is_file() and cutoff.read_text() == "deadline\n" and raw_error in (
-                None, "NonZeroAgentExitCodeError", "AgentTimeoutError"
-            ):
-                error = "AgentTimeoutError"
+            if cutoff.is_file() and cutoff.read_text() == "deadline\n":
+                if raw_error in (None, "NonZeroAgentExitCodeError", "AgentTimeoutError"):
+                    error = "AgentTimeoutError"
+                elif raw_error in ("ApiRateLimitError", "NetworkConnectionError") and closed:
+                    # Harbor can label a watchdog termination from an earlier CLI retry.
+                    exit_code = logs / "phase-exit-code.txt"
+                    if exit_code.is_file() and exit_code.read_text() == "124\n":
+                        error = "AgentTimeoutError"
         if error:
             errors.add(error)
         steps.append({"name": name, "seconds": elapsed(phase.get("agent_execution")),

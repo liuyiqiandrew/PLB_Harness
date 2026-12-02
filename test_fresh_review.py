@@ -11,7 +11,8 @@ from harbor.models.task.task import Task
 
 from benchmark import ROOT
 from run_audit_pilot import read_trial, write_json
-from run_fresh_review import INDEPENDENT_CHECK, prepare_review, summarize_review
+from run_fresh_review import (DISCRIMINATING_CHECK, INDEPENDENT_CHECK, digest, prepare_review,
+                              review_replay_outcome, saved_checkpoints, summarize_review)
 from run_hint_placement import GENERAL_HINT
 from test_physics_audit import files
 
@@ -41,6 +42,133 @@ def write_source_batch(root, tasks):
 
 
 class FreshReviewTest(unittest.TestCase):
+    def test_review_replay_preserves_unknown_grade_and_agent_deadline(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            native = root / "runs/native/result.json"
+            replay = root / "verifier-replays/native/runs/replay/result.json"
+            phase = {"exception_info": {"exception_type": "TimeoutError"}, "verifier_result": None}
+            for path, agent in ((native, "codex"), (replay, "nop")):
+                output = path.parent / "steps/repair/artifacts/app/model.py"
+                output.parent.mkdir(parents=True)
+                output.write_text("# frozen model\n")
+                write_json(path, {"config": {"agent": {"name": agent}}, "step_results": [phase]})
+            logs = native.parent / "steps/repair/agent"
+            logs.mkdir()
+            (logs / "phase-closed.txt").write_text("reaped\n")
+            (logs / "phase-exit-code.txt").write_text("0\n")
+            receipt_path = root / "verifier-replays/native/receipt.json"
+            receipt = {"source_trial": "native", "source_result_sha256": digest(native), "source_reward": None,
+                       "source_exception": "TimeoutError", "source_agent_on_time": True, "model_sha256": digest(output),
+                       "agent_name": "nop", "model_tokens": 0, "replay_result": str(replay.relative_to(root)),
+                       "replay_result_sha256": digest(replay), "replay_exception": "TimeoutError", "replay_reward": None}
+            write_json(receipt_path, receipt)
+            outcome = review_replay_outcome(root, native, receipt_path)
+            self.assertTrue(outcome["agent_on_time"])
+            self.assertIsNone(outcome["reward"])
+            (logs / "phase-cutoff.txt").write_text("deadline\n")
+            (logs / "phase-exit-code.txt").write_text("124\n")
+            with self.assertRaisesRegex(ValueError, "Invalid review verifier replay"):
+                review_replay_outcome(root, native, receipt_path)
+            write_json(receipt_path, dict(receipt, source_agent_on_time=False))
+            self.assertFalse(review_replay_outcome(root, native, receipt_path)["agent_on_time"])
+
+    def test_opt_in_preserves_native_solver_and_verifier_deadlines(self):
+        task = "entropy-anomaly"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_source_batch(root, [task])
+            trial = root / "runs" / f"{task}--benchmark"
+            native = trial / "result.json"
+            result = json.loads(native.read_bytes())
+            config = Path(result["config"]["task"]["path"])
+            config.mkdir()
+            (config / "task.toml").write_text("[agent]\ntimeout_sec = 600\n[verifier]\ntimeout_sec = 60\n")
+            model = trial / "artifacts/app/model.py"
+            grade = trial / "verifier/reward.txt"
+            grade.parent.mkdir()
+            result["agent_execution"]["finished_at"] = "2026-11-27T12:10:00Z"
+            result["finished_at"] = "2026-11-27T12:11:05Z"
+            result["exception_info"] = {"exception_type": "AgentTimeoutError"}
+            grade.write_text("0\n")
+            write_json(native, result)
+            with self.assertRaises(ValueError):
+                saved_checkpoints(root, [task], "benchmark", 1)
+            def checkpoint():
+                records, _ = saved_checkpoints(root, [task], "benchmark", 1, preserve_source_attempts=True)
+                return records[task][0]
+            source = checkpoint()
+            self.assertFalse(source["source_outcome"]["agent_on_time"])
+            self.assertEqual((source["before"]["status"], source["source_outcome"]["reward"]), ("timeout", 0))
+            self.assertEqual(source["model_sha256"], digest(model))
+            result["verifier_result"] = None
+            grade.unlink()
+            write_json(native, result)
+            self.assertIsNone(checkpoint()["source_outcome"]["reward"])
+            result["agent_execution"]["finished_at"] = "2026-11-27T12:00:01Z"
+            write_json(native, result)
+            with self.assertRaisesRegex(ValueError, "timing"):
+                checkpoint()
+
+            result.update(agent_result={"n_input_tokens": 100}, exception_info={"exception_type": "VerifierTimeoutError"},
+                          verifier={"started_at": "2026-11-27T12:00:05Z", "finished_at": "2026-11-27T12:01:05Z"})
+            write_json(native, result)
+            source = checkpoint()
+            self.assertTrue(source["source_outcome"]["agent_on_time"])
+            self.assertIsNone(source["source_outcome"]["reward"])
+            self.assertEqual(source["before"]["status"], "error")
+            receipt_dir = root / "verifier-replays" / trial.name
+            replay = receipt_dir / "runs/replay/result.json"
+            replay_model = replay.parent / "artifacts/app/model.py"
+            replay_model.parent.mkdir(parents=True)
+            replay_model.write_bytes(model.read_bytes())
+            write_json(replay, {"config": {"agent": {"name": "nop"}}, "verifier_result": {"rewards": {"reward": 1}}})
+            receipt = receipt_dir / "receipt.json"
+            write_json(receipt, {"source_trial": trial.name, "source_result_sha256": digest(native), "model_sha256": digest(model),
+                                 "source_reward": None, "source_exception": "VerifierTimeoutError", "replay_exception": None,
+                                 "replay_result": str(replay.relative_to(root)), "replay_result_sha256": digest(replay),
+                                 "agent_name": "nop", "replay_reward": 1})
+            source = checkpoint()
+            self.assertEqual(source["source_outcome"]["reward"], 1)
+            self.assertIsNone(source["source_outcome"]["native_reward"])
+            self.assertEqual(source["source_outcome"]["replay_receipt_sha256"], digest(receipt))
+            replay_model.write_text("# altered\n")
+            with self.assertRaisesRegex(ValueError, "replay receipt"):
+                checkpoint()
+
+    def test_starter_review_uses_the_frozen_public_model_without_a_solve(self):
+        task = "finite-ion-cloud"
+        with tempfile.TemporaryDirectory() as temp:
+            source = Path(temp)
+            write_source_batch(source, [task])
+            archived = Path(f"tasks/{task}--benchmark/environment/model.py")
+            (source / archived).parent.mkdir(parents=True)
+            starter = (ROOT / "tasks" / task / "environment/model.py").read_bytes()
+            (source / archived).write_bytes(starter)
+            source_plan = json.loads((source / "plan.json").read_text())
+            model_hash = sha256(starter).hexdigest()
+            source_plan["staged_sha256"][str(archived)] = model_hash
+            write_json(source / "plan.json", source_plan)
+            prepare_review(source / "control", source, source_condition="benchmark")
+            (source / "runs").rename(source / "archived-runs")
+            source_plan["trials_per_cell"] = 3
+            write_json(source / "plan.json", source_plan)
+            review = source / "review"
+            prepare_review(review, source, source_condition="starter")
+            plan = json.loads((review / "plan.json").read_text())
+            self.assertEqual(plan["source_condition"], "starter")
+            self.assertNotIn("original_hint", plan)
+            self.assertEqual(len(plan["checkpoints"]), 3)
+            control = files(source / "control/tasks" / f"{task}--fresh-review-1" / "steps/repair")
+            control[Path("workdir/model.py")] = starter
+            for cell, checkpoint in plan["checkpoints"].items():
+                self.assertEqual(checkpoint["model_source"], str(archived))
+                self.assertEqual(checkpoint["model_sha256"], model_hash)
+                self.assertEqual(checkpoint["input_sha256"]["model.py"], model_hash)
+                self.assertNotIn("source_trial", checkpoint)
+                self.assertNotIn("before", checkpoint)
+                self.assertEqual(files(review / "tasks" / cell / "steps/repair"), control)
+
     def test_review_source_changes_only_the_submitted_model(self):
         task = "finite-ion-cloud"
         with tempfile.TemporaryDirectory() as temp:
@@ -92,6 +220,17 @@ class FreshReviewTest(unittest.TestCase):
             self.assertIn(GENERAL_HINT.encode(), default_prompt)
             self.assertIn(b"You have 600 seconds", independent_prompt)
             self.assertEqual(Task(variant / "tasks" / cell).config.steps[0].agent.timeout_sec, 600)
+
+            contrast = root / "contrast"
+            prepare_review(contrast, root, tasks=[task], discriminating_check=True)
+            contrast_plan = json.loads((contrast / "plan.json").read_text())
+            self.assertEqual(contrast_plan["review_method"], "discriminating-check")
+            self.assertEqual(contrast_plan["checkpoints"], selected["checkpoints"])
+            staged = files(contrast / "tasks" / cell)
+            prompt = staged.pop(instruction)
+            self.assertEqual(staged, before)
+            self.assertEqual(prompt.replace((DISCRIMINATING_CHECK + "\n\n").encode(), b"", 1), default_prompt)
+            self.assertIn(DISCRIMINATING_CHECK.encode(), prompt)
 
             reordered = root / "reordered"
             prepare_review(reordered, root, tasks=tasks[::-1])
@@ -199,6 +338,24 @@ class FreshReviewTest(unittest.TestCase):
             self.assertEqual((cutoff["status"], cutoff["reward"]), ("timeout", 1))
             self.assertEqual(cutoff["errors"], ["AgentTimeoutError"])
 
+            native = json.loads(result_path.read_text())
+            for label in ("ApiRateLimitError", "NetworkConnectionError"):
+                native["step_results"][0]["exception_info"] = {"exception_type": label}
+                write_json(result_path, native)
+                for code, expected in (("0\n", "error"), ("124\n", "timeout")):
+                    (logs / "phase-exit-code.txt").write_text(code)
+                    observed = read_trial(result_path, "fresh-review-1")
+                    self.assertEqual((observed["status"], observed["reward"]), (expected, 1))
+                    self.assertEqual(observed["steps"][0]["harbor_exception"], label)
+            (logs / "phase-cutoff.txt").unlink()
+            self.assertEqual(read_trial(result_path, "fresh-review-1")["status"], "error")
+            (logs / "phase-cutoff.txt").write_text("deadline\n")
+            native["exception_info"] = {"exception_type": "VerifierError"}
+            write_json(result_path, native)
+            self.assertIn("VerifierError", read_trial(result_path, "fresh-review-1")["errors"])
+            self.assertEqual(read_trial(result_path, "fresh-review-1")["status"], "error")
+            del native["exception_info"]
+            write_json(result_path, native)
             (logs / "phase-closed.txt").unlink()
             missing = read_trial(result_path, "fresh-review-1")
             self.assertEqual(missing["status"], "error")
@@ -257,6 +414,63 @@ class FreshReviewTest(unittest.TestCase):
             self.assertEqual(comparison["hidden_delta_percentage_points"], 0)
             self.assertEqual(comparison["on_time_delta_percentage_points"], 0)
             self.assertEqual(comparison["combined_agent_seconds_median"], 16)
+
+            starter_plan = dict(plan, source_condition="starter", checkpoints={
+                cell: {k: v for k, v in checkpoint.items() if k not in ("source_trial", "before")}
+                for cell, checkpoint in plan["checkpoints"].items()})
+            del starter_plan["original_hint"]
+            write_json(directory / "plan.json", starter_plan)
+            with redirect_stdout(io.StringIO()):
+                self.assertTrue(summarize_review(directory))
+            independent = json.loads((directory / "summary.json").read_text())
+            self.assertTrue(independent["on_time_complete"])
+            self.assertEqual(independent["overall"], {"after": dict(comparison["after"], missing_private_grades=0)})
+            self.assertNotIn("original_hint", independent)
+            self.assertEqual(independent["per_task"]["example"], independent["overall"])
+            for row in independent["trials"]:
+                self.assertNotIn("before", row)
+                self.assertNotIn("source_trial", row)
+                self.assertTrue(row["model_changed"])
+                self.assertEqual(row["model_sha256"], sha256(b"reviewed implementation\n").hexdigest())
+            step = results[0].parent / "steps/repair"
+            original = results[0].read_bytes()
+            timed_out = json.loads(original)
+            timed_out["verifier_result"] = None
+            timed_out["step_results"][0].update(verifier_result=None, exception_info={"exception_type": "AgentTimeoutError"})
+            write_json(results[0], timed_out)
+            (step / "verifier/reward.txt").unlink()
+            (step / "agent/phase-cutoff.txt").write_text("deadline\n")
+            (step / "agent/phase-exit-code.txt").write_text("124\n")
+            with redirect_stdout(io.StringIO()):
+                self.assertTrue(summarize_review(directory))
+            ungraded = json.loads((directory / "summary.json").read_text())
+            self.assertFalse(ungraded["complete"])
+            self.assertTrue(ungraded["on_time_complete"])
+            self.assertEqual(ungraded["trials"][0]["verification_errors"], ["Private grade is missing"])
+            after = ungraded["overall"]["after"]
+            self.assertEqual(after["missing_private_grades"], 1)
+            self.assertIsNone(after["hidden_pass_rate"])
+            self.assertEqual(after["on_time_pass_rate"], 0)
+
+            (step / "agent/phase-cutoff.txt").unlink()
+            with redirect_stdout(io.StringIO()):
+                self.assertFalse(summarize_review(directory))
+            (step / "agent/phase-cutoff.txt").write_text("deadline\n")
+            (step / "verifier/reward.txt").write_text("1\n")
+            with redirect_stdout(io.StringIO()):
+                self.assertFalse(summarize_review(directory))
+            inconsistent = json.loads((directory / "summary.json").read_text())
+            self.assertFalse(inconsistent["on_time_complete"])
+            self.assertIsNone(inconsistent["overall"]["after"]["on_time_pass_rate"])
+            self.assertEqual(inconsistent["trials"][0]["verification_errors"], ["Private grade is inconsistent"])
+
+            write_json(directory / "plan.json", plan)
+            (step / "verifier/reward.txt").unlink()
+            with redirect_stdout(io.StringIO()):
+                self.assertFalse(summarize_review(directory))
+            self.assertNotIn("on_time_complete", json.loads((directory / "summary.json").read_text()))
+            results[0].write_bytes(original)
+            (step / "verifier/reward.txt").write_text("1\n")
 
             (results[0].parent / "steps/repair/agent/phase-cutoff.txt").write_text("deadline\n")
             with redirect_stdout(io.StringIO()):

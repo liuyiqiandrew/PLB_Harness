@@ -1,0 +1,15 @@
+{
+  "original_result": "runs/reaction-diffusion--review-start__HYeAMdy/result.json",
+  "original_result_sha256": "289844627b15623f502b7b274d2dae1aa612699e45c3a2629a395d5aae837a44",
+  "model_sha256": "72e788c25116f3cf81fec575a229d7ad4aeeedd2c8ce84114ae85f1ebad81440",
+  "replay_result": "runs/reaction-diffusion--review-start__9cjAJZt/result.json",
+  "replay_result_sha256": "ec04c99794826fd8c9a0b9ecc75aa75b4699de8b55ace42aeb071d5c26e84181",
+  "agent_name": "nop",
+  "model_tokens": 0,
+  "replay_reward": null,
+  "trial_exception": null,
+  "step_exception": "TimeoutError",
+  "verifier_seconds": 600.16897,
+  "wall_seconds": 609.97464,
+  "source_grade_modified": false
+}

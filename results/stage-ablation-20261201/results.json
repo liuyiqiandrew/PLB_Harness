@@ -1,0 +1,1176 @@
+{
+  "tasks": 13,
+  "trials_per_task_per_model_arm": 3,
+  "arms": {
+    "solve_only": {
+      "trials": 39,
+      "on_time_passes": 4,
+      "outcomes": {
+        "fail": 35,
+        "pass": 4
+      },
+      "confirmed_hidden_passes": 4,
+      "missing_private_grades": 0,
+      "hidden_pass_bounds": [
+        4,
+        4
+      ],
+      "hidden_passes": 4,
+      "sessions": 39,
+      "agent_seconds": 8632.873754,
+      "inclusive_tokens": 15210654,
+      "sessions_with_seconds": 39,
+      "sessions_with_tokens": 39
+    },
+    "review_only": {
+      "trials": 39,
+      "on_time_passes": 2,
+      "outcomes": {
+        "fail": 35,
+        "pass": 2,
+        "timeout": 2
+      },
+      "confirmed_hidden_passes": 2,
+      "missing_private_grades": 1,
+      "hidden_pass_bounds": [
+        2,
+        3
+      ],
+      "hidden_passes": null,
+      "sessions": 39,
+      "agent_seconds": 9406.774624,
+      "inclusive_tokens": 16386160,
+      "sessions_with_seconds": 39,
+      "sessions_with_tokens": 39
+    },
+    "solve_review": {
+      "trials": 39,
+      "on_time_passes": 16,
+      "outcomes": {
+        "fail": 20,
+        "pass": 16,
+        "timeout": 3
+      },
+      "confirmed_hidden_passes": 16,
+      "missing_private_grades": 0,
+      "hidden_pass_bounds": [
+        16,
+        16
+      ],
+      "hidden_passes": 16,
+      "sessions": 78,
+      "agent_seconds": 21216.685501,
+      "inclusive_tokens": 38905551,
+      "sessions_with_seconds": 78,
+      "sessions_with_tokens": 78
+    },
+    "starter": {
+      "trials": 13,
+      "on_time_passes": 0,
+      "outcomes": {
+        "fail": 13
+      },
+      "confirmed_hidden_passes": 0,
+      "missing_private_grades": 0,
+      "hidden_pass_bounds": [
+        0,
+        0
+      ],
+      "hidden_passes": 0,
+      "sessions": 0,
+      "agent_seconds": 0,
+      "inclusive_tokens": 0,
+      "sessions_with_seconds": 0,
+      "sessions_with_tokens": 0
+    }
+  },
+  "contrasts": {
+    "on_time": {
+      "remove_solve_loss_pp": 35.897436,
+      "remove_review_loss_pp": 30.769231,
+      "review_minus_solve_gain_pp": -5.128205,
+      "task_bootstrap_gap_ci95_pp": [
+        -17.948718,
+        5.128205
+      ],
+      "paired_solve_to_full_fixes": 12,
+      "paired_solve_to_full_regressions": 0,
+      "solve_added_to_starter_pp": 10.25641,
+      "review_added_to_starter_pp": 5.128205,
+      "interaction_pp": 25.641026
+    },
+    "hidden": {
+      "remove_solve_loss_pp": null,
+      "remove_review_loss_pp": 30.769231,
+      "review_minus_solve_gain_pp": null,
+      "task_bootstrap_gap_ci95_pp": null,
+      "paired_solve_to_full_fixes": 12,
+      "paired_solve_to_full_regressions": 0,
+      "solve_added_to_starter_pp": 10.25641,
+      "review_added_to_starter_pp": null,
+      "interaction_pp": null
+    }
+  },
+  "per_task": {
+    "entropy-anomaly": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 1,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          1,
+          1
+        ],
+        "hidden_passes": 1,
+        "sessions": 3,
+        "agent_seconds": 982.297712,
+        "inclusive_tokens": 1818167,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 731.132176,
+        "inclusive_tokens": 1338958,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 3,
+        "outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          3,
+          3
+        ],
+        "hidden_passes": 3,
+        "sessions": 6,
+        "agent_seconds": 2179.229105,
+        "inclusive_tokens": 3744757,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "finite-ion-cloud": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 386.904922,
+        "inclusive_tokens": 746208,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 1,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          1,
+          1
+        ],
+        "hidden_passes": 1,
+        "sessions": 3,
+        "agent_seconds": 592.717851,
+        "inclusive_tokens": 974535,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 3,
+        "outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          3,
+          3
+        ],
+        "hidden_passes": 3,
+        "sessions": 6,
+        "agent_seconds": 1511.920869,
+        "inclusive_tokens": 2727397,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "finite-layer-phoresis": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 260.543848,
+        "inclusive_tokens": 507217,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 328.563372,
+        "inclusive_tokens": 470884,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 2,
+        "outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          2,
+          2
+        ],
+        "hidden_passes": 2,
+        "sessions": 6,
+        "agent_seconds": 885.183,
+        "inclusive_tokens": 1357550,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "hard-rod-current": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 512.541385,
+        "inclusive_tokens": 894724,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 662.984201,
+        "inclusive_tokens": 1281043,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 1138.936048,
+        "inclusive_tokens": 2219181,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "hierarchical-glass-overlaps": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 400.802056,
+        "inclusive_tokens": 436599,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 426.533741,
+        "inclusive_tokens": 445919,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 977.408073,
+        "inclusive_tokens": 1036259,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "insulating-mhd-duct": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 2,
+        "outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          2,
+          2
+        ],
+        "hidden_passes": 2,
+        "sessions": 3,
+        "agent_seconds": 899.215533,
+        "inclusive_tokens": 1340195,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 437.825226,
+        "inclusive_tokens": 847454,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 2,
+        "outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          2,
+          2
+        ],
+        "hidden_passes": 2,
+        "sessions": 6,
+        "agent_seconds": 1850.103919,
+        "inclusive_tokens": 2734763,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "magnetic-tracer": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1068.753895,
+        "inclusive_tokens": 2604926,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1182.207076,
+        "inclusive_tokens": 2871946,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1,
+          "timeout": 2
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 2687.265813,
+        "inclusive_tokens": 6692677,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "reaction-diffusion": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 873.72927,
+        "inclusive_tokens": 1182682,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 1,
+        "hidden_pass_bounds": [
+          0,
+          1
+        ],
+        "hidden_passes": null,
+        "sessions": 3,
+        "agent_seconds": 1247.232379,
+        "inclusive_tokens": 1803631,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 1975.575311,
+        "inclusive_tokens": 3107717,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "ring-current-fluctuations": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 304.724831,
+        "inclusive_tokens": 413033,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 399.710244,
+        "inclusive_tokens": 408940,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 1,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          1,
+          1
+        ],
+        "hidden_passes": 1,
+        "sessions": 6,
+        "agent_seconds": 1035.84348,
+        "inclusive_tokens": 1744851,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "rotating-reservoir": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1108.919972,
+        "inclusive_tokens": 1485747,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1181.462656,
+        "inclusive_tokens": 2006857,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 2259.821647,
+        "inclusive_tokens": 3622686,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "single-file-memory": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 203.994203,
+        "inclusive_tokens": 234267,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 230.876028,
+        "inclusive_tokens": 337257,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 3,
+        "outcomes": {
+          "pass": 3
+        },
+        "confirmed_hidden_passes": 3,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          3,
+          3
+        ],
+        "hidden_passes": 3,
+        "sessions": 6,
+        "agent_seconds": 948.303408,
+        "inclusive_tokens": 1742744,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "superconducting-heat": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 3
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1020.870342,
+        "inclusive_tokens": 2857800,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 3,
+        "agent_seconds": 1362.877553,
+        "inclusive_tokens": 2924552,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 2,
+          "timeout": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 6,
+        "agent_seconds": 2490.65918,
+        "inclusive_tokens": 6839247,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    },
+    "swirling-heat-tails": {
+      "solve_only": {
+        "trials": 3,
+        "on_time_passes": 1,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          1,
+          1
+        ],
+        "hidden_passes": 1,
+        "sessions": 3,
+        "agent_seconds": 609.575785,
+        "inclusive_tokens": 689089,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "review_only": {
+        "trials": 3,
+        "on_time_passes": 1,
+        "outcomes": {
+          "fail": 2,
+          "pass": 1
+        },
+        "confirmed_hidden_passes": 1,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          1,
+          1
+        ],
+        "hidden_passes": 1,
+        "sessions": 3,
+        "agent_seconds": 622.652121,
+        "inclusive_tokens": 674184,
+        "sessions_with_seconds": 3,
+        "sessions_with_tokens": 3
+      },
+      "solve_review": {
+        "trials": 3,
+        "on_time_passes": 2,
+        "outcomes": {
+          "fail": 1,
+          "pass": 2
+        },
+        "confirmed_hidden_passes": 2,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          2,
+          2
+        ],
+        "hidden_passes": 2,
+        "sessions": 6,
+        "agent_seconds": 1276.435648,
+        "inclusive_tokens": 1335722,
+        "sessions_with_seconds": 6,
+        "sessions_with_tokens": 6
+      },
+      "starter": {
+        "trials": 1,
+        "on_time_passes": 0,
+        "outcomes": {
+          "fail": 1
+        },
+        "confirmed_hidden_passes": 0,
+        "missing_private_grades": 0,
+        "hidden_pass_bounds": [
+          0,
+          0
+        ],
+        "hidden_passes": 0,
+        "sessions": 0,
+        "agent_seconds": 0,
+        "inclusive_tokens": 0,
+        "sessions_with_seconds": 0,
+        "sessions_with_tokens": 0
+      }
+    }
+  },
+  "bootstrap": {
+    "unit": "task",
+    "resamples": 20000,
+    "seed": 20261201,
+    "interval": "95% percentile"
+  },
+  "review_manifest": {
+    "files_per_arm": 840,
+    "changed_models": 39
+  },
+  "provenance": {
+    "source": {
+      "job": "hint-placement-all-20261127",
+      "job_sha256": "6c417f0404c9865e7c4a08641ed97159945373de36562d82b048c6374ec16a0a",
+      "plan_sha256": "86519f918826d175d19dbd44d366c1bde4f3540f7fb9767148888a4d59b065dc"
+    },
+    "full": {
+      "job": "single-pass-fresh-review-20261129",
+      "job_sha256": "d12b10dfe00cc6c8f56a84152bf64f77a008215e91ed41ea6ba52235aa737c3e",
+      "plan_sha256": "bfb4e2e7d2803451bd54d1ecb8f7cf2174c01eea1029a041238a2650c70eb73d",
+      "summary_sha256": "9ec397e9d71571df5ec4b1038f3fe9fe4bcb83e682389e729bfa70a557cbe34e"
+    },
+    "review_only": {
+      "job": "stage-ablation-review-only-20261201",
+      "job_sha256": "8e97a29b172e85d8779c8c2e32b358512a9f9cafbfa1c6e64862d69d17050674",
+      "plan_sha256": "a59c3a2bfd7092ba792a540e6562f78ea4ee6c1110b3ad5ee3abf35acd206c03",
+      "summary_sha256": "76ea161de6f8e38ef710b593f9a1d6f4d559759f341774170749d538d7e6aca7"
+    },
+    "starter": {
+      "job": "stage-ablation-starters-20261201",
+      "summary_sha256": "2f6ebeb091d515bea2ad6db1ea5d23d7c558f3e0c53992da20b18d19fd42db86"
+    }
+  }
+}

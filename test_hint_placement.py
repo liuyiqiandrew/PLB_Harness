@@ -26,6 +26,20 @@ SOURCE = ROOT / "tasks/finite-ion-cloud"
 
 
 class HintPlacementTest(unittest.TestCase):
+    def test_two_approaches_changes_only_the_solver_prompt(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for label in ("standard", "two-approaches"):
+                prepare_experiment(root / label, [SOURCE.name], ["benchmark"], 3, 2,
+                                   two_approaches=label == "two-approaches")
+            before = files(root / "standard/tasks")
+            after = files(root / "two-approaches/tasks")
+            prompt = Path(f"{SOURCE.name}--benchmark/instruction.md")
+            self.assertEqual(before.keys(), after.keys())
+            self.assertEqual([p for p in before if before[p] != after[p]], [prompt])
+            self.assertEqual(after[prompt], before[prompt].rstrip() + b"\n\n" +
+                             run_hint_placement.TWO_APPROACHES.encode() + b"\n")
+
     def test_solve_and_review_uses_only_a_completed_benchmark_batch(self):
         argv = ["run_hint_placement.py", "--solve-and-review", "--tasks", SOURCE.name,
                 "--trials", "1", "--concurrency", "2"]

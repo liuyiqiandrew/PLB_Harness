@@ -10,6 +10,14 @@ single-pass solutions, this workflow raised passes from 4 to 16 and took a
 median of 9.2 agent minutes per attempt across both stages.
 [Full-roster results](results/single-pass-fresh-review-20261129/README.md)
 
+The five-run replication compares both solvers and both fresh reviewers across all 13 tasks. A separate ten-task study tests how many passes a fallback can recover when review times out. [Replication results](results/factorial-replication-20261202/README.md) · [Deadline fallback results](results/deadline-fallback-20261202/README.md)
+
+The stage ablation scored 4/39 for solve only, 2/39 for review only, and 16/39
+for the full harness. [Stage ablation and per-task results](results/stage-ablation-20261201/README.md)
+
+A follow-up tested a discriminating review check, two solver approaches, and
+fresh versus resumed review. [Three-experiment report](results/verification-experiments-20261201/README.md)
+
 The hint-placement experiment runs three repeats on each development task with
 GPT-5.6 Luna at high effort. From this directory, run `python3 run_hint_placement.py`.
 It compares the same general hint at the front of the task prompt, appended in

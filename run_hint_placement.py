@@ -17,6 +17,11 @@ from run_audit_pilot import TASKS, prepare, summarize, write_json
 CONDITIONS = ("front", "benchmark", "after-derivation")
 GENERAL_HINT = "Check your implementation carefully and test its correctness before finishing."
 GUIDANCE = "Additional guidance:\n" + GENERAL_HINT
+TWO_APPROACHES = (
+    "Before implementing, briefly outline two plausible approaches to the requested predictions. "
+    "Identify an assumption on which they differ. Use the public task description, calibration data, "
+    "or a small independent calculation to choose between them, then implement and test your choice."
+)
 
 
 def prepare_hint(task, condition):
@@ -93,8 +98,18 @@ def prepare_hint(task, condition):
     config.write_text(toml)
 
 
-def prepare_experiment(directory, tasks, conditions, trials, concurrency, image_template=None):
-    prepare(directory, tasks, conditions, trials, concurrency, prepare_task=prepare_hint)
+def prepare_experiment(directory, tasks, conditions, trials, concurrency, image_template=None,
+                       two_approaches=False):
+    if two_approaches and tuple(conditions) != ("benchmark",):
+        raise ValueError("The two-approach solver requires the benchmark condition")
+
+    def stage(task, condition):
+        prepare_hint(task, condition)
+        if two_approaches:
+            prompt = task / "instruction.md"
+            prompt.write_text(prompt.read_text().rstrip() + "\n\n" + TWO_APPROACHES + "\n")
+
+    prepare(directory, tasks, conditions, trials, concurrency, prepare_task=stage)
     images = {}
     if image_template:
         for cell in (directory / "tasks").iterdir():
@@ -106,6 +121,8 @@ def prepare_experiment(directory, tasks, conditions, trials, concurrency, image_
                 "[environment]", f"[environment]\ndocker_image = {json.dumps(image)}"
             ))
     plan = json.loads((directory / "plan.json").read_text())
+    if two_approaches:
+        plan.update(solver_method="two-approaches", solver_instruction=TWO_APPROACHES)
     plan.update(
         hint=GENERAL_HINT,
         hint_source="results/hint-comparison-20261014/plan.json",
@@ -134,17 +151,20 @@ def main():
     selection.add_argument("--tasks", choices=sorted(roster), nargs="+", default=TASKS)
     selection.add_argument("--all-tasks", action="store_true", help="Use all thirteen frozen roster tasks")
     workflow = parser.add_mutually_exclusive_group()
-    workflow.add_argument("--conditions", choices=CONDITIONS, nargs="+", default=CONDITIONS)
+    workflow.add_argument("--conditions", choices=CONDITIONS, nargs="+")
     workflow.add_argument("--solve-and-review", action="store_true",
                           help="Run the benchmark solve, then review every checkpoint in a fresh session")
+    parser.add_argument("--two-approaches", action="store_true",
+                        help="Ask the benchmark solver to compare two approaches before implementing")
     parser.add_argument("--trials", type=int, default=3)
     parser.add_argument("--concurrency", type=int, default=3)
     parser.add_argument("--image-template", help="Optional existing task image, e.g. science:{task}")
     args = parser.parse_args()
-    if args.solve_and_review:
-        if args.prepare or args.summarize:
-            parser.error("--solve-and-review requires a live run")
-        args.conditions = ("benchmark",)
+    if args.solve_and_review and (args.prepare or args.summarize):
+        parser.error("--solve-and-review requires a live run")
+    if args.two_approaches and args.conditions and args.conditions != ["benchmark"]:
+        parser.error("--two-approaches requires the benchmark condition")
+    args.conditions = args.conditions or (("benchmark",) if args.solve_and_review or args.two_approaches else CONDITIONS)
     if args.all_tasks:
         args.tasks = sorted(roster)
     if args.summarize:
@@ -156,7 +176,7 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     directory = (args.prepare or ROOT / "jobs" / f"hint-placement-{stamp}").resolve()
     prepare_experiment(directory, args.tasks, args.conditions, args.trials,
-                       args.concurrency, args.image_template)
+                       args.concurrency, args.image_template, args.two_approaches)
     print(directory / "job.json", flush=True)
     if args.prepare:
         return 0

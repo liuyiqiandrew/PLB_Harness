@@ -42,11 +42,10 @@ to the next stage and records the missing file. A pass requires the final repair
 to finish and receive hidden reward 1. The pilot summary reports intermediate
 timeouts and missing handoffs alongside pass rates.
 
-## Fresh review of saved drafts
+## 100-task benchmark and fresh review
 
-The [consolidated study results](handoff/results/review-study-results.md) cover
-the fresh-review replication, 26 pilot ideas, four follow-ups on the original
-13 tasks, and the earlier 30-, 50-, and 100-task comparisons.
+The 100 generated tasks are published in the
+[PhysLiteBench release](https://github.com/liuyiqiandrew/PhysLiteBench/tree/332321358b86b76179b6ed8c8c48a931d806d084/tasks).
 
-The [component-replacement report](handoff/results/fresh-review-component-replacement.md)
-describes the matched prompts and the 13-task result for that change.
+The original 13-task comparison covers fresh review, self-designed checks,
+and component replacement. [Study results and workflow](handoff/results/review-study-results.md).

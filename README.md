@@ -41,3 +41,9 @@ If an audit stage misses its file deadline, the harness passes its public messag
 to the next stage and records the missing file. A pass requires the final repair
 to finish and receive hidden reward 1. The pilot summary reports intermediate
 timeouts and missing handoffs alongside pass rates.
+
+## Fresh review of saved drafts
+
+The [matched 13-task comparison](handoff/results/fresh-review-component-replacement.md)
+reports ordinary fresh review, fresh review with a self-designed check, and the
+effect of adding component replacement within that same review session.

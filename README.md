@@ -44,6 +44,9 @@ timeouts and missing handoffs alongside pass rates.
 
 ## Fresh review of saved drafts
 
-The [matched 13-task comparison](handoff/results/fresh-review-component-replacement.md)
-reports ordinary fresh review, fresh review with a self-designed check, and the
-effect of adding component replacement within that same review session.
+The [consolidated study results](handoff/results/review-study-results.md) cover
+the fresh-review replication, 26 pilot ideas, four follow-ups on the original
+13 tasks, and the earlier 30-, 50-, and 100-task comparisons.
+
+The [component-replacement report](handoff/results/fresh-review-component-replacement.md)
+describes the matched prompts and the 13-task result for that change.

@@ -1,0 +1,621 @@
+{
+  "expanded_paired_reviews": {
+    "30 tasks": {
+      "drafts": 90,
+      "cohort_drafts": {},
+      "endpoints": {
+        "at_600": {
+          "first_draft_passes": 9,
+          "ordinary_passes": 18,
+          "revised_physics_passes": 20,
+          "ordinary_only": 2,
+          "revised_physics_only": 4,
+          "exact_two_sided_p": 0.6875
+        },
+        "final": {
+          "first_draft_passes": 10,
+          "ordinary_passes": 23,
+          "revised_physics_passes": 26,
+          "ordinary_only": 7,
+          "revised_physics_only": 10,
+          "exact_two_sided_p": 0.629058837890625
+        },
+        "review_180": {
+          "first_draft_passes": 10,
+          "ordinary_passes": 17,
+          "revised_physics_passes": 15,
+          "ordinary_only": 3,
+          "revised_physics_only": 1,
+          "exact_two_sided_p": 0.625
+        }
+      }
+    },
+    "50 tasks": {
+      "drafts": 150,
+      "cohort_drafts": {
+        "previous_30": 90,
+        "new_20": 60
+      },
+      "endpoints": {
+        "at_600": {
+          "first_draft_passes": 10,
+          "ordinary_passes": 19,
+          "revised_physics_passes": 21,
+          "ordinary_only": 2,
+          "revised_physics_only": 4,
+          "exact_two_sided_p": 0.6875
+        },
+        "final": {
+          "first_draft_passes": 11,
+          "ordinary_passes": 25,
+          "revised_physics_passes": 27,
+          "ordinary_only": 8,
+          "revised_physics_only": 10,
+          "exact_two_sided_p": 0.8145294189453125
+        },
+        "review_180": {
+          "first_draft_passes": 11,
+          "ordinary_passes": 18,
+          "revised_physics_passes": 16,
+          "ordinary_only": 3,
+          "revised_physics_only": 1,
+          "exact_two_sided_p": 0.625
+        }
+      }
+    },
+    "100 tasks": {
+      "drafts": 300,
+      "cohort_drafts": {
+        "previous_30": 90,
+        "previous_20": 60,
+        "new_50": 150
+      },
+      "endpoints": {
+        "at_600": {
+          "first_draft_passes": 24,
+          "ordinary_passes": 34,
+          "revised_physics_passes": 37,
+          "ordinary_only": 2,
+          "revised_physics_only": 5,
+          "exact_two_sided_p": 0.453125
+        },
+        "final": {
+          "first_draft_passes": 25,
+          "ordinary_passes": 45,
+          "revised_physics_passes": 47,
+          "ordinary_only": 12,
+          "revised_physics_only": 14,
+          "exact_two_sided_p": 0.8450189828872681
+        },
+        "review_180": {
+          "first_draft_passes": 25,
+          "ordinary_passes": 33,
+          "revised_physics_passes": 32,
+          "ordinary_only": 3,
+          "revised_physics_only": 2,
+          "exact_two_sided_p": 1.0
+        }
+      }
+    },
+    "20 additions to the 50-task release": {
+      "drafts": 60,
+      "cohort_drafts": {},
+      "endpoints": {
+        "at_600": {
+          "first_draft_passes": 1,
+          "ordinary_passes": 1,
+          "revised_physics_passes": 1,
+          "ordinary_only": 0,
+          "revised_physics_only": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "final": {
+          "first_draft_passes": 1,
+          "ordinary_passes": 2,
+          "revised_physics_passes": 1,
+          "ordinary_only": 1,
+          "revised_physics_only": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "review_180": {
+          "first_draft_passes": 1,
+          "ordinary_passes": 1,
+          "revised_physics_passes": 1,
+          "ordinary_only": 0,
+          "revised_physics_only": 0,
+          "exact_two_sided_p": 1.0
+        }
+      }
+    },
+    "50 additions to the 100-task release": {
+      "drafts": 150,
+      "cohort_drafts": {},
+      "endpoints": {
+        "at_600": {
+          "first_draft_passes": 14,
+          "ordinary_passes": 15,
+          "revised_physics_passes": 16,
+          "ordinary_only": 0,
+          "revised_physics_only": 1,
+          "exact_two_sided_p": 1.0
+        },
+        "final": {
+          "first_draft_passes": 14,
+          "ordinary_passes": 20,
+          "revised_physics_passes": 20,
+          "ordinary_only": 4,
+          "revised_physics_only": 4,
+          "exact_two_sided_p": 1.0
+        },
+        "review_180": {
+          "first_draft_passes": 14,
+          "ordinary_passes": 15,
+          "revised_physics_passes": 16,
+          "ordinary_only": 0,
+          "revised_physics_only": 1,
+          "exact_two_sided_p": 1.0
+        }
+      }
+    }
+  },
+  "clean_container_review": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "high",
+    "codex_cli": "0.154.0",
+    "harbor": "0.21.0",
+    "stage_seconds": {
+      "solve": 600,
+      "fresh_review": 600,
+      "review_cleanup_reserve": 5
+    },
+    "drafts_per_task": 3,
+    "general_review_guidance": "Additional guidance:\nCheck your implementation carefully and test its correctness before finishing.",
+    "self_designed_check_instruction": "Choose one physical assumption in the draft that materially affects a prediction. Pick a case in the stated domain where a plausible alternative gives a different prediction. Before running the draft on that case, derive an independent expected value, scaling, or bound from the public physics description. Test the draft against that prediction. If the evidence identifies a discrepancy, make a focused correction and rerun the check. If the check passes, ask whether a plausible wrong model would pass it too. If so, investigate the next most consequential untested assumption before accepting the draft.",
+    "component_replacement_instruction": "If your independent check finds a discrepancy, identify the range of behavior the responsible component can represent. Decide whether the public requirements can be met with a local correction or require a different formulation. When the current formulation cannot express the required behavior, derive and replace the smallest responsible component using the public task. Use your check to verify the replacement, and check the documented interface and calibration.",
+    "general_review_results": {
+      "Andrew's published original 13": {
+        "tasks": 13,
+        "drafts": 39,
+        "first_draft_on_time": 4,
+        "fresh_general_review_on_time": 16,
+        "wins": 12,
+        "losses": 0,
+        "exact_two_sided_p": 0.00048828125
+      },
+      "Replication on the original 13": {
+        "tasks": 13,
+        "drafts": 39,
+        "first_draft_on_time": 5,
+        "fresh_general_review_on_time": 10,
+        "wins": 5,
+        "losses": 0,
+        "exact_two_sided_p": 0.0625
+      },
+      "Seven additional tasks": {
+        "tasks": 7,
+        "drafts": 21,
+        "first_draft_on_time": 3,
+        "fresh_general_review_on_time": 11,
+        "wins": 8,
+        "losses": 0,
+        "exact_two_sided_p": 0.0078125
+      },
+      "First 20 tasks combined": {
+        "tasks": 20,
+        "drafts": 60,
+        "first_draft_on_time": 8,
+        "fresh_general_review_on_time": 21,
+        "wins": 13,
+        "losses": 0,
+        "exact_two_sided_p": 0.000244140625
+      }
+    },
+    "self_designed_check_vs_ordinary": {
+      "gain_percentage_points": 20.512820512820515,
+      "gain_95_percent_task_bootstrap": [
+        7.6923076923076925,
+        33.33333333333333
+      ],
+      "exact_two_sided_paired_p": 0.03857421875,
+      "physics_only_passes": 10,
+      "ordinary_only_passes": 2,
+      "hidden_grades_ignoring_agent_deadlines": {
+        "solve_passes": 11,
+        "review_passes": 20,
+        "solve_timeouts_with_passing_code": 1,
+        "review_timeouts_with_passing_code": 2,
+        "fixes": 9,
+        "regressions": 0
+      }
+    },
+    "self_designed_check_development_split": {
+      "previous_prompt_development_tasks": {
+        "pairs": 9,
+        "passes": {
+          "physics_review": 7,
+          "ordinary_review": 4,
+          "first_draft": 2
+        }
+      },
+      "other_original_tasks": {
+        "pairs": 30,
+        "passes": {
+          "first_draft": 3,
+          "ordinary_review": 6,
+          "physics_review": 11
+        }
+      }
+    },
+    "controls_on_original_13": {
+      "first_draft": {
+        "pilot_on_time": 2,
+        "follow_up_on_time": 3,
+        "all_on_time": 5,
+        "pilot_passing_saved_code": 2,
+        "follow_up_passing_saved_code": 3,
+        "all_passing_saved_code": 5
+      },
+      "ordinary_review": {
+        "pilot_on_time": 3,
+        "follow_up_on_time": 7,
+        "all_on_time": 10,
+        "pilot_passing_saved_code": 4,
+        "follow_up_passing_saved_code": 7,
+        "all_passing_saved_code": 11
+      },
+      "physics_review": {
+        "pilot_on_time": 4,
+        "follow_up_on_time": 14,
+        "all_on_time": 18,
+        "pilot_passing_saved_code": 5,
+        "follow_up_passing_saved_code": 15,
+        "all_passing_saved_code": 20
+      }
+    },
+    "first_nine_pilots": {
+      "strip-explanations": {
+        "name": "Remove previous explanations from the code",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 5,
+        "wins": 2,
+        "losses": 2,
+        "experimental_instruction": "",
+        "input_change": "Remove comments and docstrings from the saved model."
+      },
+      "before-and-after": {
+        "name": "Require before-and-after checks",
+        "drafts": 12,
+        "on_time_passes": 6,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 5,
+        "wins": 2,
+        "losses": 0,
+        "experimental_instruction": "Keep an untouched copy of the original candidate. Before changing it, identify the check that will justify the edit and run it on that original. After an edit, run the same check on both implementations and check that the edit preserves the behaviors already supported by the public tests and calibration. Keep an edit only if you can show what it fixes and it preserves those behaviors. If an edit causes a regression or the comparison is inconclusive, try a smaller correction or restore the original."
+      },
+      "timeboxed-review": {
+        "name": "Reserve time to validate and finish",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 5,
+        "wins": 2,
+        "losses": 1,
+        "experimental_instruction": "Start by noting the time. Spend at most the first two minutes choosing an assumption and designing the most informative check. Run it and save the first supported fix as soon as it is usable. Stop starting new investigations when about ninety seconds remain. Use that time to finish public validation, leave the best tested model in /app/model.py, and submit. Prefer a completed, validated correction over further refinement if time is short."
+      },
+      "predict-before-reading": {
+        "name": "Predict before reading the draft",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 5,
+        "wins": 2,
+        "losses": 1,
+        "experimental_instruction": "Before opening /app/model.py, read the public task and identify one consequential, tractable behavior within the documented domain. Write down the input and the expected result or relationship, with a short derivation from the task description. Then read the draft and test that prediction. If it exposes a discrepancy, use it to guide a focused correction. Otherwise, use the draft-specific review guidance below to investigate another consequential assumption if time permits."
+      },
+      "executable-reference": {
+        "name": "Build a small executable reference",
+        "drafts": 12,
+        "on_time_passes": 3,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 5,
+        "wins": 0,
+        "losses": 1,
+        "experimental_instruction": "For the independent check below, implement a tiny reference calculation directly from the public task definition. Choose the simplest valid input or disputed component for which a direct calculation is practical. Keep the reference separate from the draft's code. Do not reuse its helpers or fitted parameters to compute the expected result. Run the reference and the corresponding draft behavior on the same input. Use any discrepancy to identify the mechanism that needs correction."
+      },
+      "paired-inputs": {
+        "name": "Compare paired inputs",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 5,
+        "wins": 1,
+        "losses": 1,
+        "experimental_instruction": "For the independent check below, choose two valid inputs that differ in one documented factor. Pick a change that probes a dependency the calibration does not isolate. Before running either input, derive how the change should affect the two outputs together, such as a specific difference, ratio, ordering, or invariance. Run both inputs and check that relationship. Use any mismatch to localize the term or assumption responsible before making a focused correction."
+      },
+      "trace-output": {
+        "name": "Trace an output through the implementation",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 5,
+        "wins": 0,
+        "losses": 0,
+        "experimental_instruction": "For the independent check below, choose one consequential output and trace it from the documented inputs through calibration, intermediate calculations, and the returned value. Use the public specification to derive what one or two of the intermediate quantities should mean. For a tractable input, compare the draft's intermediate value with that expectation. Localize the first consequential discrepancy before deciding what to change."
+      },
+      "calibration-holdout": {
+        "name": "Hold out a public calibration condition",
+        "drafts": 12,
+        "on_time_passes": 3,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 3,
+        "control_passing_saved_code": 5,
+        "wins": 0,
+        "losses": 1,
+        "experimental_instruction": "When the public calibration contains separable conditions, try a small calibration transfer check. Reserve one complete condition relevant to a consequential assumption. Estimate the disputed parameters from the other conditions and predict the reserved condition with those estimates. Do not reuse coefficients that were fit on the reserved condition. Use the error to identify an assumption worth checking against the public specification. Fit the final model using the available calibration. If the calibration cannot support a meaningful holdout, use the review guidance below."
+      },
+      "replace-inadequate-component": {
+        "name": "Replace a component that cannot express the required behavior",
+        "drafts": 12,
+        "on_time_passes": 6,
+        "control_on_time_passes": 4,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 5,
+        "wins": 2,
+        "losses": 0,
+        "experimental_instruction": "If your independent check finds a discrepancy, identify the range of behavior the responsible component can represent. Decide whether the public requirements can be met with a local correction or require a different formulation. When the current formulation cannot express the required behavior, derive and replace the smallest responsible component using the public task. Use your check to verify the replacement, and check the documented interface and calibration."
+      }
+    },
+    "seventeen_overnight_pilots": {
+      "spec-coverage": {
+        "name": "Map public requirements to the draft",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 2,
+        "experimental_instruction": "Before choosing your independent check, write a short list of the most consequential behaviors the public task requires. Locate the calculation in the draft responsible for each behavior. Prefer a check for a requirement with a missing or questionable calculation."
+      },
+      "peer-disagreement": {
+        "name": "Compare two independently generated drafts",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 2,
+        "losses": 4,
+        "experimental_instruction": "The harness provides /app/peer_model.py as an independent first draft on this same public task. Find one consequential prediction where it and /app/model.py disagree. Derive the expected behavior from the public task and use your check to adjudicate the disagreement. Use the evidence to repair /app/model.py and leave the peer file untouched.",
+        "input_change": "Supply the next independently generated first draft for the same task by sorted draft ID, with wraparound."
+      },
+      "public-test-gaps": {
+        "name": "Choose a check that fills a gap in the public tests",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 3,
+        "experimental_instruction": "Read the supplied public tests and identify one important requirement or regime they do not discriminate. Design your independent check for that gap and use its prediction to decide whether the current implementation covers the requirement."
+      },
+      "regime-boundary": {
+        "name": "Check a boundary between public operating regimes",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 2,
+        "losses": 3,
+        "experimental_instruction": "When the public task describes distinct regimes, pick a boundary or crossover. Derive the limiting behavior or branch selection at that boundary and just inside the adjacent regime. Use a cheap test that can distinguish a genuine regime change from a calculation that extrapolates one formula everywhere. Use the ordinary targeted check if the task has no meaningful boundary."
+      },
+      "public-test-preflight": {
+        "name": "Give the reviewer the draft's public test results",
+        "drafts": 12,
+        "on_time_passes": 6,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 1,
+        "experimental_instruction": "The harness recorded a short run of the public tests on the untouched draft in /app/public_test_preflight.txt. Use its evidence to focus your independent check on a consequential failure or a public requirement the passing tests leave open.",
+        "input_change": "Supply a short offline run of the public tests on the unchanged draft."
+      },
+      "term-ablation": {
+        "name": "Test what a suspect term contributes",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 7,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 2,
+        "experimental_instruction": "For a suspected coupling or correction term, identify a public case where its presence has a predictable effect. Compare the current prediction and a temporary calculation with that term omitted or isolated. Derive the expected effect independently and use it to localize the error. Keep the final model consistent with the public requirement."
+      },
+      "second-case-validation": {
+        "name": "Validate a structural edit in a second regime",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 2,
+        "experimental_instruction": "When your check justifies replacing a component, validate the replacement on one other tractable public case where the same assumption has a different consequence. Derive that expectation independently. Use a case that can expose an edit that only fixes the first example, while keeping time for the documented public tests."
+      },
+      "calibration-independent-check": {
+        "name": "Check a relation that removes fitted parameters",
+        "drafts": 12,
+        "on_time_passes": 6,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 8,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 1,
+        "experimental_instruction": "Prefer a public prediction, ratio, or invariant whose expected behavior is independent of the draft's fitted parameters. Derive why those parameters cancel or do not enter. Use the resulting check to separate a structural discrepancy from a change in calibration."
+      },
+      "choose-discriminating-case": {
+        "name": "Choose the case with the clearest predicted disagreement",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 3,
+        "experimental_instruction": "Consider two cheap candidate checks before running the draft. Estimate which would most clearly distinguish the draft's formulation from a plausible alternative, accounting for numerical precision or calibration uncertainty in the public task. Run the more decisive check and use it to select the appropriate repair."
+      },
+      "alternative-patches": {
+        "name": "Compare a local patch with a structural repair",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 3,
+        "experimental_instruction": "If both a local correction and a different formulation could plausibly explain a discrepancy, make two small candidate changes in scratch copies. Use a public case whose expected result distinguishes them. Keep the simplest candidate that accounts for the evidence and preserves the documented interface and calibration."
+      },
+      "numerical-convergence": {
+        "name": "Separate a numerical error from a formulation error",
+        "drafts": 12,
+        "on_time_passes": 8,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 9,
+        "control_passing_saved_code": 6,
+        "wins": 3,
+        "losses": 1,
+        "experimental_instruction": "When the draft uses an approximation or numerical solver, check one consequential prediction at two practical resolutions, tolerances, or evaluation accuracies. Derive what should remain stable or converge from the public task. Use the result to distinguish a numerical implementation issue from a formulation that needs replacement."
+      },
+      "explicit-check-tolerance": {
+        "name": "Set the pass tolerance before evaluating a check",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 6,
+        "wins": 0,
+        "losses": 2,
+        "experimental_instruction": "For your independent check, specify the expected numerical range, identity, or ordering and the criterion for a meaningful discrepancy before running the draft. Justify the criterion from the public task, including approximation error when relevant. Use that criterion when deciding whether a correction is warranted."
+      },
+      "related-output-consistency": {
+        "name": "Test consistency between outputs of one prediction",
+        "drafts": 12,
+        "on_time_passes": 6,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 7,
+        "control_passing_saved_code": 6,
+        "wins": 2,
+        "losses": 2,
+        "experimental_instruction": "When the task returns related quantities, derive a public relationship they must satisfy for one tractable input, such as a constraint from normalization, conservation, or how they are defined. Evaluate the relationship in the draft's actual outputs and localize a violation before editing. Use the ordinary targeted check when the outputs are unrelated."
+      },
+      "reusable-probe": {
+        "name": "Write a small executable check from the public requirement",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 2,
+        "experimental_instruction": "Put the independent check in a small scratch test with a concrete public input, a derived expected output or range, and an assertion using the documented model interface. Keep its expected result independent of the draft's implementation. Use that test to guide the focused correction and confirm the final submission."
+      },
+      "scope-calibration": {
+        "name": "Distinguish calibrated and extrapolated behavior",
+        "drafts": 12,
+        "on_time_passes": 5,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 5,
+        "control_passing_saved_code": 6,
+        "wins": 0,
+        "losses": 1,
+        "experimental_instruction": "Identify which regime or combination of quantities the calibration directly constrains. Choose a valid input where the public model gives a prediction but the calibration fit alone cannot establish it. Derive an expected behavior there and use it to judge the component responsible for extrapolation."
+      },
+      "fast-calibration-independent": {
+        "name": "Finish after a decisive cheap calibration-independent check",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 4,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 3,
+        "experimental_instruction": "Choose an important assumption in the saved draft. Derive a cheap public invariant, ratio, or bound that is independent of the fitted parameters and would distinguish the draft from a plausible wrong formulation. Use one quick case for that check. Correct a local defect or replace the smallest structurally inadequate component. Rerun the check and the relevant public interface and calibration validations. Finish once a decisive check and those validations support the submitted code. Use the ordinary targeted physical check if there is no cheap calibration-independent test.",
+        "instruction_placement": "Replace the self-designed check and component-replacement instructions."
+      },
+      "concise-workflow": {
+        "name": "Combine the review steps into one concise instruction",
+        "drafts": 12,
+        "on_time_passes": 4,
+        "control_on_time_passes": 6,
+        "passing_saved_code": 6,
+        "control_passing_saved_code": 6,
+        "wins": 1,
+        "losses": 3,
+        "experimental_instruction": "Choose a consequential assumption in the saved draft. Pick a simple public case where plausible formulations disagree, derive the expected behavior, and test the draft. If the check exposes a discrepancy, correct the responsible component. Use a local fix when the formulation can express the expected behavior. Derive and replace that component when it cannot. Verify the check, documented interface, and public calibration. If the first check would also pass a plausible wrong model, test the next most important unchecked assumption.",
+        "instruction_placement": "Replace the self-designed check and component-replacement instructions."
+      }
+    },
+    "expanded_pilot_ideas": {
+      "before-and-after": {
+        "name": "Require a before-and-after check",
+        "pilot_on_time": 6,
+        "follow_up_on_time": 11,
+        "all_on_time": 17,
+        "pilot_passing_saved_code": 6,
+        "follow_up_passing_saved_code": 13,
+        "all_passing_saved_code": 19,
+        "comparator": "physics_review",
+        "follow_up_wins": 0,
+        "follow_up_losses": 3
+      },
+      "predict-before-reading": {
+        "name": "Write the prediction before opening the draft",
+        "pilot_on_time": 5,
+        "follow_up_on_time": 10,
+        "all_on_time": 15,
+        "pilot_passing_saved_code": 6,
+        "follow_up_passing_saved_code": 11,
+        "all_passing_saved_code": 17,
+        "comparator": "physics_review",
+        "follow_up_wins": 1,
+        "follow_up_losses": 5
+      },
+      "replace-inadequate-component": {
+        "name": "Replace an inadequate component",
+        "pilot_on_time": 6,
+        "follow_up_on_time": 15,
+        "all_on_time": 21,
+        "pilot_passing_saved_code": 6,
+        "follow_up_passing_saved_code": 15,
+        "all_passing_saved_code": 21,
+        "comparator": "physics_review",
+        "follow_up_wins": 3,
+        "follow_up_losses": 2
+      },
+      "numerical-convergence": {
+        "name": "Check numerical convergence",
+        "pilot_on_time": 8,
+        "follow_up_on_time": 13,
+        "all_on_time": 21,
+        "pilot_passing_saved_code": 9,
+        "follow_up_passing_saved_code": 14,
+        "all_passing_saved_code": 23,
+        "comparator": "replace-inadequate-component",
+        "follow_up_wins": 1,
+        "follow_up_losses": 3
+      }
+    }
+  }
+}

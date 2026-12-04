@@ -1,0 +1,794 @@
+{
+  "complete": true,
+  "verified_reviews": 312,
+  "complete_matched_drafts": 39,
+  "original_first_draft_passes": 5,
+  "infrastructure_attempts": 23,
+  "assignments_with_infrastructure_failures": 13,
+  "state": {
+    "started_utc": "2026-12-03T21:58:04.464828+00:00",
+    "status": "finished",
+    "sleep_windows": [
+      {
+        "start": "2026-12-03T22:07:18+00:00",
+        "end": "2026-12-03T22:12:14+00:00"
+      }
+    ],
+    "ended_utc": "2026-12-04T07:52:35.734074+00:00"
+  },
+  "arms": {
+    "resumed-general": {
+      "fresh": false,
+      "check": false,
+      "replace": false,
+      "reviews": 39,
+      "on_time_passes": 9,
+      "passing_saved_code": 9,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 0,
+      "median_review_seconds": 140.098978
+    },
+    "resumed-general-replace": {
+      "fresh": false,
+      "check": false,
+      "replace": true,
+      "reviews": 39,
+      "on_time_passes": 15,
+      "passing_saved_code": 15,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 1,
+      "median_review_seconds": 198.25848
+    },
+    "resumed-check": {
+      "fresh": false,
+      "check": true,
+      "replace": false,
+      "reviews": 39,
+      "on_time_passes": 13,
+      "passing_saved_code": 13,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 2,
+      "median_review_seconds": 208.7761
+    },
+    "resumed-check-replace": {
+      "fresh": false,
+      "check": true,
+      "replace": true,
+      "reviews": 39,
+      "on_time_passes": 18,
+      "passing_saved_code": 18,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 3,
+      "median_review_seconds": 290.920819
+    },
+    "fresh-general": {
+      "fresh": true,
+      "check": false,
+      "replace": false,
+      "reviews": 39,
+      "on_time_passes": 12,
+      "passing_saved_code": 12,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 3,
+      "median_review_seconds": 293.980343
+    },
+    "fresh-general-replace": {
+      "fresh": true,
+      "check": false,
+      "replace": true,
+      "reviews": 39,
+      "on_time_passes": 18,
+      "passing_saved_code": 19,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 4,
+      "median_review_seconds": 356.242466
+    },
+    "fresh-check": {
+      "fresh": true,
+      "check": true,
+      "replace": false,
+      "reviews": 39,
+      "on_time_passes": 16,
+      "passing_saved_code": 16,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 5,
+      "median_review_seconds": 398.353438
+    },
+    "fresh-check-replace": {
+      "fresh": true,
+      "check": true,
+      "replace": true,
+      "reviews": 39,
+      "on_time_passes": 17,
+      "passing_saved_code": 19,
+      "ungraded_saved_code": 0,
+      "review_timeouts": 5,
+      "median_review_seconds": 421.872969
+    }
+  },
+  "by_task": {
+    "rotating-reservoir": {
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    },
+    "entropy-anomaly": {
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    },
+    "magnetic-tracer": {
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    },
+    "single-file-memory": {
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      }
+    },
+    "superconducting-heat": {
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    },
+    "finite-ion-cloud": {
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      }
+    },
+    "finite-layer-phoresis": {
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      }
+    },
+    "hierarchical-glass-overlaps": {
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    },
+    "insulating-mhd-duct": {
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      }
+    },
+    "hard-rod-current": {
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 3
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      }
+    },
+    "swirling-heat-tails": {
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 3,
+        "saved": 3
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 2,
+        "saved": 2
+      }
+    },
+    "ring-current-fluctuations": {
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 2
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 1,
+        "saved": 1
+      }
+    },
+    "reaction-diffusion": {
+      "fresh-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "fresh-general": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      },
+      "resumed-check-replace": {
+        "reviews": 3,
+        "on_time": 0,
+        "saved": 0
+      }
+    }
+  },
+  "average_effects": {
+    "fresh": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 21,
+      "lost_passes": 13,
+      "change_percentage_points": 5.128205128205129,
+      "task_bootstrap_95_percentage_points": [
+        -2.564102564102564,
+        13.461538461538462
+      ]
+    },
+    "check": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 22,
+      "lost_passes": 12,
+      "change_percentage_points": 6.410256410256411,
+      "task_bootstrap_95_percentage_points": [
+        -1.282051282051282,
+        15.384615384615385
+      ]
+    },
+    "replace": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 29,
+      "lost_passes": 11,
+      "change_percentage_points": 11.538461538461538,
+      "task_bootstrap_95_percentage_points": [
+        1.282051282051282,
+        23.076923076923077
+      ]
+    }
+  },
+  "saved_code_average_effects": {
+    "fresh": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 22,
+      "lost_passes": 11,
+      "change_percentage_points": 7.051282051282051,
+      "task_bootstrap_95_percentage_points": [
+        0.0,
+        14.743589743589743
+      ]
+    },
+    "check": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 22,
+      "lost_passes": 11,
+      "change_percentage_points": 7.051282051282051,
+      "task_bootstrap_95_percentage_points": [
+        -0.641025641025641,
+        16.025641025641026
+      ]
+    },
+    "replace": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 4,
+      "additional_passes": 31,
+      "lost_passes": 10,
+      "change_percentage_points": 13.461538461538462,
+      "task_bootstrap_95_percentage_points": [
+        3.8461538461538463,
+        24.35897435897436
+      ]
+    }
+  },
+  "full_minus_one": {
+    "fresh": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 1,
+      "additional_passes": 4,
+      "lost_passes": 5,
+      "change_percentage_points": -2.5641025641025643,
+      "task_bootstrap_95_percentage_points": [
+        -12.82051282051282,
+        7.6923076923076925
+      ],
+      "control": "resumed-check-replace",
+      "variant": "fresh-check-replace",
+      "exact_p": 1.0
+    },
+    "check": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 1,
+      "additional_passes": 4,
+      "lost_passes": 5,
+      "change_percentage_points": -2.5641025641025643,
+      "task_bootstrap_95_percentage_points": [
+        -12.82051282051282,
+        7.6923076923076925
+      ],
+      "control": "fresh-general-replace",
+      "variant": "fresh-check-replace",
+      "exact_p": 1.0
+    },
+    "replace": {
+      "matched_drafts": 39,
+      "comparisons_per_draft": 1,
+      "additional_passes": 7,
+      "lost_passes": 6,
+      "change_percentage_points": 2.5641025641025643,
+      "task_bootstrap_95_percentage_points": [
+        -15.384615384615385,
+        20.51282051282051
+      ],
+      "control": "fresh-check",
+      "variant": "fresh-check-replace",
+      "exact_p": 1.0
+    }
+  },
+  "pairwise_interactions": {
+    "fresh+check": {
+      "difference_in_effect_percentage_points": -5.128205128205129,
+      "task_bootstrap_95_percentage_points": [
+        -16.666666666666664,
+        6.41025641025641
+      ]
+    },
+    "fresh+replace": {
+      "difference_in_effect_percentage_points": -5.128205128205129,
+      "task_bootstrap_95_percentage_points": [
+        -14.1025641025641,
+        3.8461538461538463
+      ]
+    },
+    "check+replace": {
+      "difference_in_effect_percentage_points": -7.6923076923076925,
+      "task_bootstrap_95_percentage_points": [
+        -23.076923076923077,
+        5.128205128205128
+      ]
+    }
+  }
+}

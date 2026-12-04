@@ -49,3 +49,6 @@ The 100 generated tasks are published in the
 
 The original 13-task comparison covers fresh review, self-designed checks,
 and component replacement. [Study results and workflow](handoff/results/review-study-results.md).
+
+The follow-up tested all eight combinations on the same 39 starting models.
+[Final ablation report and all 312 review outcomes](handoff/results/review-ablation-20261203/README.md).

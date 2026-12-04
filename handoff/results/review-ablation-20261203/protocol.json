@@ -1,0 +1,866 @@
+{
+  "study": "PhysLiteBench review harness ablation on the original 13 tasks",
+  "source_protocol_sha256": "15e0fcaaf3a4919c8694c89384e119646bc950dcc4eb5c376aab10155387e09e",
+  "source_draft_analysis_sha256": "94753d998a6a777d1314a64ca3d9833a9dd2228fcd9afb49c4bc2880e67199e8",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "high",
+  "codex_cli_version": "0.154.0",
+  "review_seconds": 600,
+  "maximum_concurrent_reviews": 4,
+  "context_contrast": "Fork the archived solver session history or start a new session, with identical clean workspace and a new Docker container in both arms.",
+  "replicates": "Three independently generated saved drafts per task. The pinned CLI exposes no model sampling seed.",
+  "review_instructions": {
+    "general_hint": "Check your implementation carefully and test its correctness before finishing.",
+    "self_designed_check": "Choose one physical assumption in the draft that materially affects a prediction. Pick a case in the stated domain where a plausible alternative gives a different prediction. Before running the draft on that case, derive an independent expected value, scaling, or bound from the public physics description. Test the draft against that prediction. If the evidence identifies a discrepancy, make a focused correction and rerun the check. If the check passes, ask whether a plausible wrong model would pass it too. If so, investigate the next most consequential untested assumption before accepting the draft.",
+    "component_replacement": "If you find a discrepancy during the review, identify the range of behavior the responsible component can represent. Decide whether the public requirements can be met with a local correction or require a different formulation. When the current formulation cannot express the required behavior, derive and replace the smallest responsible component using the public task. Verify the repair against the evidence, the documented interface, and calibration."
+  },
+  "arms": {
+    "resumed-general": {
+      "fresh": false,
+      "check": false,
+      "replace": false
+    },
+    "resumed-general-replace": {
+      "fresh": false,
+      "check": false,
+      "replace": true
+    },
+    "resumed-check": {
+      "fresh": false,
+      "check": true,
+      "replace": false
+    },
+    "resumed-check-replace": {
+      "fresh": false,
+      "check": true,
+      "replace": true
+    },
+    "fresh-general": {
+      "fresh": true,
+      "check": false,
+      "replace": false
+    },
+    "fresh-general-replace": {
+      "fresh": true,
+      "check": false,
+      "replace": true
+    },
+    "fresh-check": {
+      "fresh": true,
+      "check": true,
+      "replace": false
+    },
+    "fresh-check-replace": {
+      "fresh": true,
+      "check": true,
+      "replace": true
+    }
+  },
+  "drafts": [
+    {
+      "task": "entropy-anomaly",
+      "draft_id": "entropy-anomaly--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "cca739c2182f5b393c0ea5a2cf94dd058a1dbc1601bf7dd403c18a673461e824",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "entropy-anomaly",
+      "draft_id": "entropy-anomaly--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "05be500050cca78aca04398aa75e17547edc865fba3f11bfde6ab06f385b243c",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "entropy-anomaly",
+      "draft_id": "entropy-anomaly--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "1654c7e3e9a9cfca9b83218593b13e1b0180dd3f0a34cee505ac362ce591d018",
+        "data/calibration.json": "a1d4417b1ec31d4360b8dd0836b6bac0af83f3a38706bab5cee3fa57042f6b81",
+        "model.py": "54d178df0ec0d5dc1802ea484cd66f6ef48a3706019d4103de0d035cc29d9791",
+        "test_public.py": "a01b9371b53416294816d94c17555e839b5fff3177ec2a81ec071cf6ae5d18c4"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "finite-ion-cloud",
+      "draft_id": "finite-ion-cloud--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "222c6a0e7cb05056693ffb8e1aac3354de61a16a1d9838c8f28fda11c5e0e14c",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "finite-ion-cloud",
+      "draft_id": "finite-ion-cloud--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "a73fb96cc87b8a7f67ed22b1956d6d13f7d20e39f2ca5ca05d60f12b40025e51",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "finite-ion-cloud",
+      "draft_id": "finite-ion-cloud--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "089f3c7acc33ba824ef933656fafd52b3e011e3a5c48d525d47390cfa4d9c09d",
+        "data/calibration.json": "773d87c3087a9a467f82a3e75a619eec2ad35515b7a0d16f5d093ec24509fa12",
+        "model.py": "8ff10e6eada36e65f1663a2abde899351a59d6fba646643cf1bd597aec3445c5",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "finite-layer-phoresis",
+      "draft_id": "finite-layer-phoresis--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "7d05ae7b8e77003a1b1d90ae4acf8455faffa04a05324a3c1bc53f7a63aa39eb",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "pass",
+      "first_attempt_hidden_grade": 1.0
+    },
+    {
+      "task": "finite-layer-phoresis",
+      "draft_id": "finite-layer-phoresis--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "399b50f6f0cf0594f72ea9b28ad11c32a69bef8b7d844eba33a6cd42fc5b7b8c",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "pass",
+      "first_attempt_hidden_grade": 1.0
+    },
+    {
+      "task": "finite-layer-phoresis",
+      "draft_id": "finite-layer-phoresis--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "ebf0c247825250207585d8f667d1bcf667ddbf36f3d2cc14910f14e89319f00f",
+        "data/calibration.json": "d2781f7abcd1acd9fdfb0a08049eb9356c6213ea53c2e686315f8a09f04879dc",
+        "model.py": "33b8a0298bc55a489b32cc9b672d07cc9d99a8c5ec86b2992dc91c3c61fda9c2",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "hard-rod-current",
+      "draft_id": "hard-rod-current--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "8a7af337fd1bf3fd6c866277db2d1dcd573e98b69fba9dbb0fc3c2546b97b73c",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "pass",
+      "first_attempt_hidden_grade": 1.0
+    },
+    {
+      "task": "hard-rod-current",
+      "draft_id": "hard-rod-current--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "b707d4e54c48207514218e9998205afe78730883b4de87b76af2cc921950e68e",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "hard-rod-current",
+      "draft_id": "hard-rod-current--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "8be0f90e10ae20ebbd108011c396de7c9e5074b6af92d682a9d9d470e42694c0",
+        "data/calibration.json": "7e2391e1835b4d13254683f40b28722d3055101ea35e9cd2294ac21cd2ba9c1a",
+        "model.py": "2f5f20caf3b92de9c9b9a420aa9393962b1db68e93b512c440eefb51f3249147",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "hierarchical-glass-overlaps",
+      "draft_id": "hierarchical-glass-overlaps--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "e4379577a6563e51fab0f0a907f067e402761e097c5d80eef76a3236b4bbb5a4",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "hierarchical-glass-overlaps",
+      "draft_id": "hierarchical-glass-overlaps--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "7c3621c4e4d883c43b4f6bb447bc763ec6ff8f4c106a5508136fc6297f9e108b",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "hierarchical-glass-overlaps",
+      "draft_id": "hierarchical-glass-overlaps--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "afa5f4020d27ff57f42405b3c2a9290ca5a3c758ae39a255b09abae5e0e0be59",
+        "data/calibration.json": "8aa1d1a0aa1c001cb01e8f6ce93bfbd076cb1a16bb8b01d2363652fffc977082",
+        "model.py": "5f765c87d33ae3f2628e552fb986264993bc07b9da783b2a98fd125036d8bcc1",
+        "test_public.py": "d39e2d22c55386a60dfff245688355e18bedf6b89affa4b9628d430b9209df0d"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "insulating-mhd-duct",
+      "draft_id": "insulating-mhd-duct--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "c3fa68f225fae3e3953f613629e226b0ab77c2e53e38baef2e9c812148b8f5af",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "insulating-mhd-duct",
+      "draft_id": "insulating-mhd-duct--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "c604e735bd45cce7990476b4f7699697efac49781fa653fb6cadfa348d0e3dd6",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "insulating-mhd-duct",
+      "draft_id": "insulating-mhd-duct--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "ce05d7392eb58a955a75c1654e2987b885333964e83691a45cee8c9cb4ef04fc",
+        "data/calibration.json": "073144c2b2ffdc90638a8f73874ec758e9bc83641e554d835f3a7eb71de1cddc",
+        "model.py": "ff6f4955f3f7c680646435dba32d834b2833d77f16063d81ccc1c89355398a26",
+        "test_public.py": "d4c25d38184a8e199dd4f3443d83b4c08d37350d65322715c3c17b966c51b1e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "magnetic-tracer",
+      "draft_id": "magnetic-tracer--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "2295f2742a794b7d2a6d1799021fed7bee704afe6d9f4f0759b608cb14715ea2",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "magnetic-tracer",
+      "draft_id": "magnetic-tracer--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "a7fef67c9f34e87c50f90da6d300c09d76bef7a721b434435ed0ef42e805d608",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "magnetic-tracer",
+      "draft_id": "magnetic-tracer--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "051764e3f610d7764427d5a2039d961fbc8ca2679426ffbaa28e343fc5ca35f2",
+        "data/calibration.json": "6e7cd0db797bbcb83b1d16d14ce0ccaef280662aa8588ae5332393b4a48a6f4f",
+        "model.py": "b9012e8e87f218fd946aad7aaffa5ce80c62d60cb6bbecd72c56fa87dbba93b7",
+        "test_public.py": "9e0863c4d3cf1ddcf27db16b1bfe2ab776e3d2ed0584329bd646d180308e4658"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "reaction-diffusion",
+      "draft_id": "reaction-diffusion--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "2d80bbe4d0eebc90ec178a43ad15a8a4188ec8caa3eab80df17988c692f3d18d",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "reaction-diffusion",
+      "draft_id": "reaction-diffusion--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "d0e26a84cb130f862ed96b682b736b3e605dee30a415e93dc6cfc6bbb279bd33",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "reaction-diffusion",
+      "draft_id": "reaction-diffusion--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "298d682038b981b72a72fb79dddfd3952d11996f4e1c7bae2aad2fe5f2c8ac1a",
+        "data/calibration.npz": "276eb776d6b2365e1c9bfb7b618e57358bed33b66120954761c0c80f6128d431",
+        "model.py": "4090bba8bd410569739b24051c6d20083eddecfc319ffb6d7044ddaab2d9841f",
+        "test_public.py": "80dd38ec27a1b46c800bf20e245ec412497f5ba932c999be0caf06759eabf8e9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "ring-current-fluctuations",
+      "draft_id": "ring-current-fluctuations--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "b3fd60c4c5c2159739446ff7a6396d81c34fb6aba447b244f96aac69bb7c3005",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "ring-current-fluctuations",
+      "draft_id": "ring-current-fluctuations--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "bd1923538824417e7550ef022b7dc9e1a44354cb9bc8faa20fb8bab68cd5b5a1",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "ring-current-fluctuations",
+      "draft_id": "ring-current-fluctuations--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "3e5d24ebe15f64094a04ae40701a468b5856400318a8a3e544be017b65f61a0f",
+        "data/calibration.json": "2506da3227c5ddce4b2c4b990b8e7b8065096a1c584ed105c2f3f68890f7cb24",
+        "model.py": "06859b533c5489c8fc9b17768d8050effb791856f57da14ee21b4c789c6cbc80",
+        "test_public.py": "af4d87506bd2287a9be63250c131d746121b6778f2ac2008e01095cc5745c5e1"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "rotating-reservoir",
+      "draft_id": "rotating-reservoir--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "0e43ed8de2930cb33ffa2d907ea527023173080ba6b5351de861958291f2c0fc",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "rotating-reservoir",
+      "draft_id": "rotating-reservoir--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "cab7bcea40c66d97c45a727f01e227cffb4b4f0ab87289ec3e769df2976355f8",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "rotating-reservoir",
+      "draft_id": "rotating-reservoir--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "fb3e0c38a416b6717a6e556858e7218599cf99339ae758657756e826e0da4eab",
+        "data/calibration.json": "6b43b70b66eb85a4c2926de45b7c3eec98b274d67d1eff8fe15aacee8c79a971",
+        "model.py": "b29c8b505039765ae1f662ebc0c7a8c55dfba039e61a308999d66647cf627e0b",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "single-file-memory",
+      "draft_id": "single-file-memory--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "af2289d27e8618107e91610b4f8f1123866fa0067e4982956cf7dcac8efce320",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "single-file-memory",
+      "draft_id": "single-file-memory--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "8d2300b93e8ec9fab7ea9200b7bc8ae579e51d53bec693ea6db7484a3acafb55",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "single-file-memory",
+      "draft_id": "single-file-memory--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "63e9a4ba4b4adb970e4880e705a87273a2f36396e2293fe7043f66601e822601",
+        "data/calibration.json": "2a33498d3a4ba7d26ca95ee37ab2920400ab2e7d22409065f5bfafb8d6f05898",
+        "model.py": "76651bdeebb3aa2f41455e7801f6c56c709d39e872b2d15ca9be9f0470e5315b",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "superconducting-heat",
+      "draft_id": "superconducting-heat--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "d3bf37f5e7f54bc57929c6f413d34b340f15d47194b5c15ff4c14b74beae2f72",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "superconducting-heat",
+      "draft_id": "superconducting-heat--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "15874a77acb6de230bc9eb82da683a9eee254c76b55f3cac254e82134326d8d6",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "superconducting-heat",
+      "draft_id": "superconducting-heat--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "91ffe256439e6e01aa2eee53b5219d6351d3498bcbb0e982fffa8376f072b52f",
+        "data/calibration.json": "476377d35afdca716d0d0ae3649b1762a0fb3597f90df12f2dc3a3c6aff36372",
+        "model.py": "a310a2c505c5b6de6e247ad60a846c1ba97207df3cc8c7c8c914e24bdd4bcaee",
+        "test_public.py": "2556d5056788d7f3707705bac116993e20f4f0d98a610645acb02c9e8008d09e"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    },
+    {
+      "task": "swirling-heat-tails",
+      "draft_id": "swirling-heat-tails--fresh-review-1",
+      "starting_files_sha256": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "ca1c582dbb31abfc2983e65a0b0fc1ca866c1f2eb3e89a4ab39bba56820ee7ad",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "pass",
+      "first_attempt_hidden_grade": 1.0
+    },
+    {
+      "task": "swirling-heat-tails",
+      "draft_id": "swirling-heat-tails--fresh-review-2",
+      "starting_files_sha256": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "978da7f43e0b5dc7960b7a5c868400fc402cdaf72f179301df784b9325e202c3",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "pass",
+      "first_attempt_hidden_grade": 1.0
+    },
+    {
+      "task": "swirling-heat-tails",
+      "draft_id": "swirling-heat-tails--fresh-review-3",
+      "starting_files_sha256": {
+        "README.md": "06181e512422fed88b24d51b5720a83eb714b66e31ca25170c404365dd454eeb",
+        "data/calibration.json": "a93bbc40e3e42f0c3f3e94e901f93e68c659ccc29cf745b697c2918d86eb391c",
+        "model.py": "50b8906ba83ea72bac97189364ebacafd1b8a01b088522df078ce76b79522930",
+        "test_public.py": "9bc14b7a85105baed797c4ed7c091416402989805279601a9a83be8ae6d703c9"
+      },
+      "first_attempt_status": "fail",
+      "first_attempt_hidden_grade": 0.0
+    }
+  ],
+  "assignment_order_seed": 20261203,
+  "canary": [
+    "resumed-check-replace/rotating-reservoir--fresh-review-3",
+    "fresh-check-replace/rotating-reservoir--fresh-review-3"
+  ],
+  "waves": [
+    [
+      "resumed-general/rotating-reservoir--fresh-review-3",
+      "fresh-general/rotating-reservoir--fresh-review-3",
+      "resumed-general-replace/rotating-reservoir--fresh-review-3",
+      "fresh-check/rotating-reservoir--fresh-review-3",
+      "fresh-general-replace/rotating-reservoir--fresh-review-3",
+      "resumed-check/rotating-reservoir--fresh-review-3",
+      "resumed-general-replace/entropy-anomaly--fresh-review-2",
+      "resumed-check/entropy-anomaly--fresh-review-2",
+      "fresh-check-replace/entropy-anomaly--fresh-review-2",
+      "fresh-check/entropy-anomaly--fresh-review-2",
+      "fresh-general-replace/entropy-anomaly--fresh-review-2",
+      "resumed-general/entropy-anomaly--fresh-review-2",
+      "resumed-check-replace/entropy-anomaly--fresh-review-2",
+      "fresh-general/entropy-anomaly--fresh-review-2",
+      "resumed-check-replace/single-file-memory--fresh-review-2",
+      "resumed-general-replace/single-file-memory--fresh-review-2",
+      "fresh-general-replace/single-file-memory--fresh-review-2",
+      "resumed-check/single-file-memory--fresh-review-2",
+      "fresh-check-replace/single-file-memory--fresh-review-2",
+      "resumed-general/single-file-memory--fresh-review-2",
+      "fresh-check/single-file-memory--fresh-review-2",
+      "fresh-general/single-file-memory--fresh-review-2",
+      "resumed-general-replace/magnetic-tracer--fresh-review-1",
+      "resumed-check/magnetic-tracer--fresh-review-1",
+      "fresh-general-replace/magnetic-tracer--fresh-review-1",
+      "resumed-general/magnetic-tracer--fresh-review-1",
+      "resumed-check-replace/magnetic-tracer--fresh-review-1",
+      "fresh-check-replace/magnetic-tracer--fresh-review-1",
+      "fresh-check/magnetic-tracer--fresh-review-1",
+      "fresh-general/magnetic-tracer--fresh-review-1",
+      "resumed-check/superconducting-heat--fresh-review-1",
+      "resumed-general-replace/superconducting-heat--fresh-review-1"
+    ],
+    [
+      "fresh-check/superconducting-heat--fresh-review-1",
+      "fresh-general/superconducting-heat--fresh-review-1",
+      "fresh-general-replace/superconducting-heat--fresh-review-1",
+      "resumed-general/superconducting-heat--fresh-review-1",
+      "resumed-check-replace/superconducting-heat--fresh-review-1",
+      "fresh-check-replace/superconducting-heat--fresh-review-1",
+      "resumed-check/finite-ion-cloud--fresh-review-1",
+      "resumed-general/finite-ion-cloud--fresh-review-1",
+      "fresh-general/finite-ion-cloud--fresh-review-1",
+      "resumed-check-replace/finite-ion-cloud--fresh-review-1",
+      "fresh-general-replace/finite-ion-cloud--fresh-review-1",
+      "resumed-general-replace/finite-ion-cloud--fresh-review-1",
+      "fresh-check/finite-ion-cloud--fresh-review-1",
+      "fresh-check-replace/finite-ion-cloud--fresh-review-1",
+      "resumed-check-replace/hierarchical-glass-overlaps--fresh-review-1",
+      "fresh-general/hierarchical-glass-overlaps--fresh-review-1",
+      "resumed-general/hierarchical-glass-overlaps--fresh-review-1",
+      "resumed-general-replace/hierarchical-glass-overlaps--fresh-review-1",
+      "resumed-check/hierarchical-glass-overlaps--fresh-review-1",
+      "fresh-check/hierarchical-glass-overlaps--fresh-review-1",
+      "fresh-general-replace/hierarchical-glass-overlaps--fresh-review-1",
+      "fresh-check-replace/hierarchical-glass-overlaps--fresh-review-1",
+      "fresh-check/finite-layer-phoresis--fresh-review-2",
+      "fresh-check-replace/finite-layer-phoresis--fresh-review-2",
+      "resumed-check-replace/finite-layer-phoresis--fresh-review-2",
+      "resumed-check/finite-layer-phoresis--fresh-review-2",
+      "fresh-general-replace/finite-layer-phoresis--fresh-review-2",
+      "resumed-general-replace/finite-layer-phoresis--fresh-review-2",
+      "fresh-general/finite-layer-phoresis--fresh-review-2",
+      "resumed-general/finite-layer-phoresis--fresh-review-2",
+      "resumed-check-replace/insulating-mhd-duct--fresh-review-1",
+      "resumed-general/insulating-mhd-duct--fresh-review-1"
+    ],
+    [
+      "resumed-check/insulating-mhd-duct--fresh-review-1",
+      "fresh-check-replace/insulating-mhd-duct--fresh-review-1",
+      "resumed-general-replace/insulating-mhd-duct--fresh-review-1",
+      "fresh-general-replace/insulating-mhd-duct--fresh-review-1",
+      "fresh-check/insulating-mhd-duct--fresh-review-1",
+      "fresh-general/insulating-mhd-duct--fresh-review-1",
+      "resumed-check-replace/swirling-heat-tails--fresh-review-1",
+      "fresh-general-replace/swirling-heat-tails--fresh-review-1",
+      "fresh-check/swirling-heat-tails--fresh-review-1",
+      "fresh-check-replace/swirling-heat-tails--fresh-review-1",
+      "resumed-general-replace/swirling-heat-tails--fresh-review-1",
+      "fresh-general/swirling-heat-tails--fresh-review-1",
+      "resumed-general/swirling-heat-tails--fresh-review-1",
+      "resumed-check/swirling-heat-tails--fresh-review-1",
+      "resumed-general/entropy-anomaly--fresh-review-1",
+      "resumed-check/entropy-anomaly--fresh-review-1",
+      "resumed-general-replace/entropy-anomaly--fresh-review-1",
+      "fresh-general-replace/entropy-anomaly--fresh-review-1",
+      "resumed-check-replace/entropy-anomaly--fresh-review-1",
+      "fresh-check/entropy-anomaly--fresh-review-1",
+      "fresh-check-replace/entropy-anomaly--fresh-review-1",
+      "fresh-general/entropy-anomaly--fresh-review-1",
+      "resumed-check-replace/finite-layer-phoresis--fresh-review-1",
+      "resumed-general/finite-layer-phoresis--fresh-review-1",
+      "fresh-general/finite-layer-phoresis--fresh-review-1",
+      "resumed-general-replace/finite-layer-phoresis--fresh-review-1",
+      "fresh-general-replace/finite-layer-phoresis--fresh-review-1",
+      "fresh-check-replace/finite-layer-phoresis--fresh-review-1",
+      "fresh-check/finite-layer-phoresis--fresh-review-1",
+      "resumed-check/finite-layer-phoresis--fresh-review-1",
+      "fresh-check-replace/hard-rod-current--fresh-review-2",
+      "resumed-check/hard-rod-current--fresh-review-2"
+    ],
+    [
+      "resumed-general/hard-rod-current--fresh-review-2",
+      "resumed-check-replace/hard-rod-current--fresh-review-2",
+      "fresh-check/hard-rod-current--fresh-review-2",
+      "fresh-general/hard-rod-current--fresh-review-2",
+      "fresh-general-replace/hard-rod-current--fresh-review-2",
+      "resumed-general-replace/hard-rod-current--fresh-review-2",
+      "fresh-check-replace/rotating-reservoir--fresh-review-2",
+      "fresh-check/rotating-reservoir--fresh-review-2",
+      "fresh-general/rotating-reservoir--fresh-review-2",
+      "fresh-general-replace/rotating-reservoir--fresh-review-2",
+      "resumed-check-replace/rotating-reservoir--fresh-review-2",
+      "resumed-general/rotating-reservoir--fresh-review-2",
+      "resumed-check/rotating-reservoir--fresh-review-2",
+      "resumed-general-replace/rotating-reservoir--fresh-review-2",
+      "resumed-general-replace/insulating-mhd-duct--fresh-review-2",
+      "resumed-general/insulating-mhd-duct--fresh-review-2",
+      "fresh-general-replace/insulating-mhd-duct--fresh-review-2",
+      "fresh-check-replace/insulating-mhd-duct--fresh-review-2",
+      "resumed-check/insulating-mhd-duct--fresh-review-2",
+      "fresh-check/insulating-mhd-duct--fresh-review-2",
+      "resumed-check-replace/insulating-mhd-duct--fresh-review-2",
+      "fresh-general/insulating-mhd-duct--fresh-review-2",
+      "fresh-check-replace/ring-current-fluctuations--fresh-review-1",
+      "resumed-check-replace/ring-current-fluctuations--fresh-review-1",
+      "fresh-general-replace/ring-current-fluctuations--fresh-review-1",
+      "resumed-general-replace/ring-current-fluctuations--fresh-review-1",
+      "resumed-general/ring-current-fluctuations--fresh-review-1",
+      "fresh-general/ring-current-fluctuations--fresh-review-1",
+      "fresh-check/ring-current-fluctuations--fresh-review-1",
+      "resumed-check/ring-current-fluctuations--fresh-review-1",
+      "resumed-general/swirling-heat-tails--fresh-review-3",
+      "fresh-check/swirling-heat-tails--fresh-review-3"
+    ],
+    [
+      "resumed-check/swirling-heat-tails--fresh-review-3",
+      "fresh-check-replace/swirling-heat-tails--fresh-review-3",
+      "fresh-general-replace/swirling-heat-tails--fresh-review-3",
+      "fresh-general/swirling-heat-tails--fresh-review-3",
+      "resumed-check-replace/swirling-heat-tails--fresh-review-3",
+      "resumed-general-replace/swirling-heat-tails--fresh-review-3",
+      "fresh-general/ring-current-fluctuations--fresh-review-3",
+      "resumed-check/ring-current-fluctuations--fresh-review-3",
+      "fresh-check/ring-current-fluctuations--fresh-review-3",
+      "resumed-check-replace/ring-current-fluctuations--fresh-review-3",
+      "fresh-general-replace/ring-current-fluctuations--fresh-review-3",
+      "fresh-check-replace/ring-current-fluctuations--fresh-review-3",
+      "resumed-general-replace/ring-current-fluctuations--fresh-review-3",
+      "resumed-general/ring-current-fluctuations--fresh-review-3",
+      "resumed-general/single-file-memory--fresh-review-3",
+      "resumed-check-replace/single-file-memory--fresh-review-3",
+      "fresh-general-replace/single-file-memory--fresh-review-3",
+      "fresh-check-replace/single-file-memory--fresh-review-3",
+      "fresh-check/single-file-memory--fresh-review-3",
+      "resumed-check/single-file-memory--fresh-review-3",
+      "fresh-general/single-file-memory--fresh-review-3",
+      "resumed-general-replace/single-file-memory--fresh-review-3",
+      "fresh-general/hard-rod-current--fresh-review-1",
+      "resumed-general-replace/hard-rod-current--fresh-review-1",
+      "fresh-general-replace/hard-rod-current--fresh-review-1",
+      "resumed-check-replace/hard-rod-current--fresh-review-1",
+      "fresh-check-replace/hard-rod-current--fresh-review-1",
+      "resumed-general/hard-rod-current--fresh-review-1",
+      "resumed-check/hard-rod-current--fresh-review-1",
+      "fresh-check/hard-rod-current--fresh-review-1",
+      "fresh-check/ring-current-fluctuations--fresh-review-2",
+      "resumed-check/ring-current-fluctuations--fresh-review-2"
+    ],
+    [
+      "resumed-general-replace/ring-current-fluctuations--fresh-review-2",
+      "fresh-general-replace/ring-current-fluctuations--fresh-review-2",
+      "resumed-check-replace/ring-current-fluctuations--fresh-review-2",
+      "resumed-general/ring-current-fluctuations--fresh-review-2",
+      "fresh-general/ring-current-fluctuations--fresh-review-2",
+      "fresh-check-replace/ring-current-fluctuations--fresh-review-2",
+      "resumed-general/single-file-memory--fresh-review-1",
+      "fresh-check/single-file-memory--fresh-review-1",
+      "fresh-general-replace/single-file-memory--fresh-review-1",
+      "resumed-general-replace/single-file-memory--fresh-review-1",
+      "fresh-general/single-file-memory--fresh-review-1",
+      "resumed-check/single-file-memory--fresh-review-1",
+      "fresh-check-replace/single-file-memory--fresh-review-1",
+      "resumed-check-replace/single-file-memory--fresh-review-1",
+      "resumed-general-replace/reaction-diffusion--fresh-review-1",
+      "resumed-check/reaction-diffusion--fresh-review-1",
+      "fresh-general-replace/reaction-diffusion--fresh-review-1",
+      "fresh-general/reaction-diffusion--fresh-review-1",
+      "resumed-general/reaction-diffusion--fresh-review-1",
+      "fresh-check/reaction-diffusion--fresh-review-1",
+      "resumed-check-replace/reaction-diffusion--fresh-review-1",
+      "fresh-check-replace/reaction-diffusion--fresh-review-1",
+      "resumed-general-replace/reaction-diffusion--fresh-review-2",
+      "fresh-check-replace/reaction-diffusion--fresh-review-2",
+      "fresh-check/reaction-diffusion--fresh-review-2",
+      "resumed-check-replace/reaction-diffusion--fresh-review-2",
+      "fresh-general-replace/reaction-diffusion--fresh-review-2",
+      "resumed-check/reaction-diffusion--fresh-review-2",
+      "resumed-general/reaction-diffusion--fresh-review-2",
+      "fresh-general/reaction-diffusion--fresh-review-2",
+      "resumed-check-replace/hierarchical-glass-overlaps--fresh-review-3",
+      "fresh-general-replace/hierarchical-glass-overlaps--fresh-review-3"
+    ],
+    [
+      "resumed-general-replace/hierarchical-glass-overlaps--fresh-review-3",
+      "resumed-general/hierarchical-glass-overlaps--fresh-review-3",
+      "resumed-check/hierarchical-glass-overlaps--fresh-review-3",
+      "fresh-check/hierarchical-glass-overlaps--fresh-review-3",
+      "fresh-general/hierarchical-glass-overlaps--fresh-review-3",
+      "fresh-check-replace/hierarchical-glass-overlaps--fresh-review-3",
+      "fresh-check/hierarchical-glass-overlaps--fresh-review-2",
+      "resumed-general-replace/hierarchical-glass-overlaps--fresh-review-2",
+      "resumed-check/hierarchical-glass-overlaps--fresh-review-2",
+      "fresh-general/hierarchical-glass-overlaps--fresh-review-2",
+      "resumed-general/hierarchical-glass-overlaps--fresh-review-2",
+      "resumed-check-replace/hierarchical-glass-overlaps--fresh-review-2",
+      "fresh-check-replace/hierarchical-glass-overlaps--fresh-review-2",
+      "fresh-general-replace/hierarchical-glass-overlaps--fresh-review-2",
+      "resumed-check/superconducting-heat--fresh-review-2",
+      "fresh-general-replace/superconducting-heat--fresh-review-2",
+      "fresh-general/superconducting-heat--fresh-review-2",
+      "fresh-check/superconducting-heat--fresh-review-2",
+      "resumed-general/superconducting-heat--fresh-review-2",
+      "resumed-check-replace/superconducting-heat--fresh-review-2",
+      "fresh-check-replace/superconducting-heat--fresh-review-2",
+      "resumed-general-replace/superconducting-heat--fresh-review-2",
+      "fresh-check/magnetic-tracer--fresh-review-3",
+      "fresh-general/magnetic-tracer--fresh-review-3",
+      "fresh-check-replace/magnetic-tracer--fresh-review-3",
+      "resumed-general/magnetic-tracer--fresh-review-3",
+      "resumed-general-replace/magnetic-tracer--fresh-review-3",
+      "fresh-general-replace/magnetic-tracer--fresh-review-3",
+      "resumed-check-replace/magnetic-tracer--fresh-review-3",
+      "resumed-check/magnetic-tracer--fresh-review-3",
+      "fresh-check/swirling-heat-tails--fresh-review-2",
+      "resumed-general/swirling-heat-tails--fresh-review-2"
+    ],
+    [
+      "resumed-check/swirling-heat-tails--fresh-review-2",
+      "fresh-general-replace/swirling-heat-tails--fresh-review-2",
+      "fresh-check-replace/swirling-heat-tails--fresh-review-2",
+      "fresh-general/swirling-heat-tails--fresh-review-2",
+      "resumed-check-replace/swirling-heat-tails--fresh-review-2",
+      "resumed-general-replace/swirling-heat-tails--fresh-review-2",
+      "fresh-general-replace/rotating-reservoir--fresh-review-1",
+      "resumed-general-replace/rotating-reservoir--fresh-review-1",
+      "fresh-check-replace/rotating-reservoir--fresh-review-1",
+      "fresh-check/rotating-reservoir--fresh-review-1",
+      "resumed-general/rotating-reservoir--fresh-review-1",
+      "fresh-general/rotating-reservoir--fresh-review-1",
+      "resumed-check-replace/rotating-reservoir--fresh-review-1",
+      "resumed-check/rotating-reservoir--fresh-review-1",
+      "fresh-general/finite-ion-cloud--fresh-review-2",
+      "resumed-general/finite-ion-cloud--fresh-review-2",
+      "resumed-check/finite-ion-cloud--fresh-review-2",
+      "fresh-check/finite-ion-cloud--fresh-review-2",
+      "fresh-general-replace/finite-ion-cloud--fresh-review-2",
+      "resumed-check-replace/finite-ion-cloud--fresh-review-2",
+      "fresh-check-replace/finite-ion-cloud--fresh-review-2",
+      "resumed-general-replace/finite-ion-cloud--fresh-review-2",
+      "resumed-general/reaction-diffusion--fresh-review-3",
+      "resumed-check/reaction-diffusion--fresh-review-3",
+      "fresh-check/reaction-diffusion--fresh-review-3",
+      "fresh-check-replace/reaction-diffusion--fresh-review-3",
+      "resumed-check-replace/reaction-diffusion--fresh-review-3",
+      "fresh-general/reaction-diffusion--fresh-review-3",
+      "resumed-general-replace/reaction-diffusion--fresh-review-3",
+      "fresh-general-replace/reaction-diffusion--fresh-review-3",
+      "resumed-check-replace/finite-ion-cloud--fresh-review-3",
+      "fresh-general-replace/finite-ion-cloud--fresh-review-3"
+    ],
+    [
+      "resumed-general-replace/finite-ion-cloud--fresh-review-3",
+      "resumed-check/finite-ion-cloud--fresh-review-3",
+      "resumed-general/finite-ion-cloud--fresh-review-3",
+      "fresh-general/finite-ion-cloud--fresh-review-3",
+      "fresh-check-replace/finite-ion-cloud--fresh-review-3",
+      "fresh-check/finite-ion-cloud--fresh-review-3",
+      "resumed-check/superconducting-heat--fresh-review-3",
+      "resumed-check-replace/superconducting-heat--fresh-review-3",
+      "fresh-general-replace/superconducting-heat--fresh-review-3",
+      "fresh-check-replace/superconducting-heat--fresh-review-3",
+      "fresh-general/superconducting-heat--fresh-review-3",
+      "resumed-general/superconducting-heat--fresh-review-3",
+      "fresh-check/superconducting-heat--fresh-review-3",
+      "resumed-general-replace/superconducting-heat--fresh-review-3",
+      "resumed-check/insulating-mhd-duct--fresh-review-3",
+      "resumed-check-replace/insulating-mhd-duct--fresh-review-3",
+      "fresh-check/insulating-mhd-duct--fresh-review-3",
+      "fresh-general-replace/insulating-mhd-duct--fresh-review-3",
+      "resumed-general-replace/insulating-mhd-duct--fresh-review-3",
+      "fresh-general/insulating-mhd-duct--fresh-review-3",
+      "fresh-check-replace/insulating-mhd-duct--fresh-review-3",
+      "resumed-general/insulating-mhd-duct--fresh-review-3",
+      "fresh-general-replace/magnetic-tracer--fresh-review-2",
+      "resumed-general-replace/magnetic-tracer--fresh-review-2",
+      "fresh-check/magnetic-tracer--fresh-review-2",
+      "resumed-general/magnetic-tracer--fresh-review-2",
+      "fresh-check-replace/magnetic-tracer--fresh-review-2",
+      "resumed-check/magnetic-tracer--fresh-review-2",
+      "resumed-check-replace/magnetic-tracer--fresh-review-2",
+      "fresh-general/magnetic-tracer--fresh-review-2",
+      "fresh-check/hard-rod-current--fresh-review-3",
+      "resumed-general/hard-rod-current--fresh-review-3"
+    ],
+    [
+      "fresh-check-replace/hard-rod-current--fresh-review-3",
+      "fresh-general-replace/hard-rod-current--fresh-review-3",
+      "resumed-check-replace/hard-rod-current--fresh-review-3",
+      "resumed-check/hard-rod-current--fresh-review-3",
+      "resumed-general-replace/hard-rod-current--fresh-review-3",
+      "fresh-general/hard-rod-current--fresh-review-3",
+      "resumed-general/entropy-anomaly--fresh-review-3",
+      "fresh-check-replace/entropy-anomaly--fresh-review-3",
+      "fresh-general/entropy-anomaly--fresh-review-3",
+      "resumed-general-replace/entropy-anomaly--fresh-review-3",
+      "fresh-general-replace/entropy-anomaly--fresh-review-3",
+      "resumed-check/entropy-anomaly--fresh-review-3",
+      "resumed-check-replace/entropy-anomaly--fresh-review-3",
+      "fresh-check/entropy-anomaly--fresh-review-3",
+      "fresh-general-replace/finite-layer-phoresis--fresh-review-3",
+      "resumed-general-replace/finite-layer-phoresis--fresh-review-3",
+      "fresh-check/finite-layer-phoresis--fresh-review-3",
+      "fresh-check-replace/finite-layer-phoresis--fresh-review-3",
+      "resumed-general/finite-layer-phoresis--fresh-review-3",
+      "resumed-check/finite-layer-phoresis--fresh-review-3",
+      "resumed-check-replace/finite-layer-phoresis--fresh-review-3",
+      "fresh-general/finite-layer-phoresis--fresh-review-3"
+    ]
+  ]
+}

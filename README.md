@@ -1,4 +1,12 @@
-# Physics audit harness
+# Designing a Reviewer for Physics Models on PhysLiteBench
+
+Project 2 final report by Yue Pan and Andrew Liu. [Read the four-page draft](report/PhysLiteBench-Project-2-Final-Report-Draft.pdf).
+
+Edit [main.tex](main.tex) and compile from the repository root with `latexmk -pdf main.tex`. The figures, bibliography, and study data are included alongside the manuscript.
+
+For Overleaf, download the source ZIP and choose **New Project → Upload Project**. [Overleaf project ZIP](report/PhysLiteBench-Project-2-Final-Report-Draft.zip?raw=true).
+
+## Physics audit harness
 
 The [pilot handoff](handoff/README.md) explains how to patch PhysLiteBench and run the harness.
 

@@ -1,0 +1,203 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage[preprint]{icml2026}
+\usepackage{pgfplots}
+\usepackage{balance}
+\usepackage{needspace}
+\pgfplotsset{compat=1.18}
+
+\definecolor{fixedteal}{HTML}{17675B}
+\definecolor{draftrust}{HTML}{A54F24}
+\definecolor{rulegray}{HTML}{D8D8D6}
+\icmltitlerunning{Designing a Reviewer for Physics Models on PhysLiteBench}
+\renewcommand{\today}{December 9, 2026}
+\hypersetup{pdftitle={Designing a Reviewer for Physics Models on PhysLiteBench},
+  pdfsubject={Project 2 class report on reviewing physics models},
+  pdfauthor={Yue Pan and Andrew Liu},colorlinks=true,linkcolor=blue!45!black,
+  citecolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\model}{\texttt{model.py}}
+\newcommand{\generalstudy}{https://github.com/liuyiqiandrew/PLB_Harness/blob/555c853ef91eaea0f5191365137807f40045e200/results/verification-experiments-20261201/README.md}
+\newcommand{\matchedstudy}{https://github.com/liuyiqiandrew/PLB_Harness/blob/8568a26d45e1048b55f2be6d42f11335b29dfaf9/handoff/results/review-study-results.md}
+\newcommand{\followup}{https://github.com/liuyiqiandrew/PLB_Harness/blob/8568a26d45e1048b55f2be6d42f11335b29dfaf9/handoff/results/fresh-review-component-replacement.md}
+\newcommand{\ablation}{https://github.com/liuyiqiandrew/PLB_Harness/tree/e34a1897db0957efc5c7d439a8506627ca3bb262/handoff/results/review-ablation-20261203}
+\newcommand{\release}{https://github.com/liuyiqiandrew/PhysLiteBench/tree/332321358b86b76179b6ed8c8c48a931d806d084/tasks}
+\newcommand{\pilot}{https://github.com/liuyiqiandrew/PLB_Harness/blob/8568a26d45e1048b55f2be6d42f11335b29dfaf9/handoff/results/report.md}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\makeatletter
+\newcommand{\printClassNotice}{%
+  \global\icml@noticeprintedtrue
+  {\begin{NoHyper}\let\thefootnote\relax\footnotetext{\hspace*{-\footnotesep}%
+   Class project report. \textit{\today.}}\end{NoHyper}}}
+\makeatother
+
+\begin{document}
+\twocolumn[
+\icmltitle{Designing a Reviewer for Physics Models on PhysLiteBench}
+\icmlsetsymbol{noaffil}{}
+\begin{icmlauthorlist}
+  \icmlauthor{Yue Pan}{noaffil}
+  \icmlauthor{Andrew Liu}{noaffil}
+\end{icmlauthorlist}
+\icmlkeywords{Scientific coding agents, physical reasoning, model verification, evaluation}
+\vskip 0.3in
+]
+\printClassNotice
+
+\begin{abstract}
+A physics program can fit noisy calibration data and still give the wrong answer when the same system is measured another way. We test whether a second coding agent can catch that error before submission. Our reviewer starts a fresh session, derives a prediction that distinguishes plausible models, and replaces the smallest part of the code that cannot reproduce it. On 39 drafts from the original 13 PhysLiteBench tasks, five passed before review and 21 passed after the full review. Repeating the same review on the same drafts produced 17 passes. In a matched experiment with 312 reviews, explicit guidance on when to replace a component produced the largest average gain, 11.5 percentage points (95\% task-bootstrap interval 1.3 to 23.1). The effects of a fresh session and a self-designed check were more uncertain.
+\end{abstract}
+
+\section{Introduction}
+
+Three independently written programs made the same mistake on one PhysLiteBench task. Each inferred the diffusivity of a particle moving in a narrow channel to within 0.006\% of its true value. Each also overestimated how strongly the particle's early and late displacements were related. More measurements of the variance at a single time would have supported the same fit. To find the error, a reviewer had to ask what the program predicted at two \emph{different} times.
+
+In Project~1, we built PhysLiteBench to study this gap between calibration and prediction. Each task gives a coding agent a description of a physical system, noisy measurements, starter code, and public tests. An approximation can fit the measurements while missing the physics of an observable named in the task. Hints about the physics helped solvers recognize such mistakes \citep{pan2026bench}. Here we ask what a reviewer can recover from the same public information after the solver has committed its model to code.
+
+The reviewer has two kinds of evidence. It can read the derivation the solver recorded, and it can derive a prediction of its own and run the program against it. We vary access to the first, the instruction to produce the second, and the guidance the reviewer gets when the program fails its check. By sending identical saved programs to different reviewers, we can observe which drafts one reviewer repairs and another leaves wrong.
+
+\paragraph{Related work.}
+Self-Refine uses a model's feedback to revise its first answer \citep{madaan2023}. CRITIC lets a model consult external tools to check an answer before revising it \citep{gou2024}. On PhysLiteBench the reviewer can execute its program, but it must supply the expected physical behavior itself. Running two implementations can reveal a disagreement. The apparatus description is what lets the reviewer decide which prediction to trust.
+
+\section{Reviewer Design}
+\label{sec:review}
+
+The solver saves its equations, parameter fit, and prediction code in \model{}. A reviewer opens that exact file in a new container with the original public task, calibration data, and tests. It can keep the program or edit any part of it. A separate grader runs the submitted file on hidden cases after the review ends. The reviewer never sees reference implementations or grading feedback.
+
+We chose to review a completed program after a development pilot that divided a single ten-minute budget among derivation, check design, audit, and repair. On three tasks, the standard solver passed 4/15 attempts on time. A written audit passed 0/15 when the auditor saw the starter code immediately and 3/15 when access was delayed. In a further three attempts, every generated test accepted both the reference solution and the calibration-fitting shortcut. Our subsequent experiments gave review its own clock and asked it to find evidence that could distinguish the two formulations.
+
+\paragraph{Session context.}
+A resumed reviewer also receives the solver's recorded session, including its derivation and tool outputs. A fresh reviewer starts a new conversation. It inherits comments and assumptions written into the program. Both receive the same general instruction to check the implementation and test its correctness.
+
+\Needspace{4\baselineskip}
+\begin{figure}[t]
+\centering
+\input{particle-figure}
+\caption{\textbf{A public check of the covariance formula.} Curves show the normalized predictions of the three initial programs and their corrected implementations. The marker at $r=1$ represents an equal-time comparison. The two markers at $r=4$ show how an unequal-time check exposes the error.}
+\label{fig:particle}
+\end{figure}
+
+\paragraph{A self-designed check.}
+The reviewer identifies a consequential assumption and chooses an input where two plausible models disagree. Before executing the draft on that input, it derives an expected value, scaling law, or bound from the public description. It then runs the code. If both models would pass, it looks for a more informative case. This ordering matters because an output copied from the submitted program cannot independently test it.
+
+\paragraph{Component replacement.}
+After finding a discrepancy, the reviewer asks what range of behavior the responsible formula can express. A sign, unit, or coefficient error may admit a local correction. If every choice of coefficient still gives the wrong dependence on the inputs, the reviewer derives a replacement for that part of the model. It reruns its check and verifies the public interface and calibration before submitting. The instruction changes the decision rule. Every condition already permits editing the whole file.
+
+\subsection{A Check That Separates Two Models}
+
+The narrow-channel task illustrates the distinction. Particles diffuse along a line and cannot pass one another. Every trial begins with the particles in the same evenly spaced positions. Calibration measures the displacement variance of one marked particle. The requested prediction is its long-time displacement covariance $C(t,s)$ at two times. For $r=t/s\geq1$, the fixed starting positions give the dimensionless ratio
+\begin{equation}
+ \frac{C(t,s)}{C(s,s)}
+ =\frac{\sqrt{r+1}-\sqrt{r-1}}{\sqrt{2}} .
+ \label{eq:fixed}
+\end{equation}
+Normalizing by $C(s,s)$ removes the fitted diffusivity and the particle density \citep{krapivsky2015}. The three drafts instead used a model with stationary displacement increments. Both formulas give one at $r=1$, where the calibration data lie. At $r=4$, the drafts predict 0.634 and the fixed-start model predicts 0.356 (Figure~\ref{fig:particle}). Refitting the diffusivity cannot change either ratio. All three full reviews replaced the covariance formula and passed hidden grading. General fresh review passed one of the three.
+
+\begin{table}[t]
+\caption{\textbf{On-time passes in the two 13-task studies.} Each column follows its own 39 drafts. Both check prompts compare competing predictions, with wording specific to each study. A dash marks a condition outside that study.}
+\label{tab:cohorts}
+\centering\small
+\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Condition & Context study & Replication\\
+\midrule
+First draft & 4/39 & 5/39\\
+Resumed, general review & 7/39 & ---\\
+Fresh, general review & 11/39 & 10/39\\
+Fresh, self-designed check & 14/39 & 18/39\\
+Fresh, check and replacement & --- & \textbf{21/39}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\input{factorial-figure}
+
+\section{Evaluation Method}
+\label{sec:evaluation}
+
+We used GPT-5.6 Luna at high reasoning effort, Codex CLI 0.154.0, and Harbor 0.21.0. The main experiments used the original 13 tasks, with three independent solver attempts per task. The solver had 600 seconds and each reviewer had a further 600 seconds. An \emph{on-time pass} required both timely completion and a passing hidden grade for the submitted program, including calibration, parameter recovery, and predictions. We separately counted programs that passed when the grader ran the file saved at the deadline.
+
+\paragraph{Two sets of starting programs.}
+In the context study, we gave each of 39 drafts to a resumed reviewer and a fresh reviewer. In the replication, we generated another 39 drafts on the same tasks. Each received general fresh review, fresh review with a self-designed check, and fresh review with the check and replacement instruction (Table~\ref{tab:cohorts}). We selected the replacement wording in a 12-draft pilot and then applied it to the other 27. Within each set, reviewers start from identical drafts. Comparisons across sets match the task and include variation in the solver's output.
+
+\paragraph{Factorial experiment.}
+We returned to the 39 replication drafts and ran all eight combinations of two session contexts, check on or off, and replacement instruction on or off. Each draft received every combination in a new container, for 312 verified reviews. We randomized the launch order. The replacement instruction could follow any discrepancy the reviewer found, including one identified during general review. For each component we averaged the four paired differences over the settings of the other two. We obtained descriptive 95\% intervals by resampling whole tasks, keeping their three drafts and all conditions together. This preserves the dependence among attempts on the same physical problem.
+
+\Needspace{7\baselineskip}
+\section{Results}
+\label{sec:results}
+
+\subsection{A Second Look at the Same Program}
+
+Resuming the solver's conversation rescued three of 35 failing drafts and preserved all four original passes. Starting fresh preserved the four and rescued seven. Comparing the two reviews draft by draft, six passed only after fresh review and two only after resumed review. The net difference was 10.3 percentage points (95\% interval $-7.7$ to $+28.2$). Fresh review used 207 agent-minutes across the 39 reviews, compared with 99 for resumed review, despite the identical time allowance.
+
+On the replication drafts, asking for a self-designed check raised general fresh review from 10 to 18 passes. Ten drafts gained a pass and two lost one, for a paired gain of 20.5 points (95\% interval $+7.7$ to $+33.3$). The context study's version of the instruction raised its own count from 11 to 14. The comparison between 11 general-review passes in the context study and 18 check-prompt passes in the replication spans two independent sets of drafts.
+
+An observer also examined the review records. With an explicit instruction, 38/39 reviews demonstrated before editing that two formulations predicted different outputs for the same public input. An exploratory reading of the general reviews found that behavior in 15/39. The explicit prompt asked reviewers to document the comparison, making the check easier to observe. Even so, demonstrating a disagreement left the reviewer with the harder job of deciding which model fit the stated physics.
+
+\subsection{When Explicit Replacement Helped}
+
+The full reviewer passed 21/39 drafts (53.8\%) in the replication. It preserved all five first-draft passes and repaired 16 of the other 34. Across studies, 21 exceeds the context study's first-draft count by 17 and its fresh general-review count by ten. The same-draft gain over the replication's own baseline was 16 passes and includes the computation of a second session.
+
+Against the self-designed check alone, replacement gained five passes and lost two, a net three (7.7 points, 95\% interval $-2.6$ to $+17.9$). Two net gains came from the 12 pilot drafts used to select the prompt (Table~\ref{tab:pilot}). On the 27 follow-up drafts, both reviewers left 15 passing programs on disk when we also graded files saved at the deadline. The one-pass advantage in the follow-up depended on timely submission.
+
+\begin{table}[tb]
+\caption{\textbf{Adding replacement to the self-designed check.} A gain is a draft that passed only with the added instruction. A loss is a draft that passed only with the check alone.}
+\label{tab:pilot}
+\centering\small
+\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Drafts & Check & Check + replace & Gains & Losses\\
+\midrule
+Pilot & 4/12 & 6/12 & 2 & 0\\
+Follow-up & 14/27 & 15/27 & 3 & 2\\
+All & 18/39 & 21/39 & 5 & 2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Which Reviewer Component Mattered Most?}
+
+In the eight-condition experiment, explicit replacement produced the largest average gain, $+11.5$ percentage points (95\% interval $+1.3$ to $+23.1$). Fresh context added $5.1$ points ($-2.6$ to $+13.5$) and a self-designed check added $6.4$ ($-1.3$ to $+15.4$). The intervals for these last two changes span zero. The two highest counts in this repeat, both 18/39, came from resumed review with both instructions and fresh review with replacement alone. The full reviewer passed 17/39 (Figure~\ref{fig:ablation}).
+
+Without an explicit check, adding replacement raised the pass count by six in both session contexts. With the check, it added five passes in resumed sessions and one in fresh sessions. The estimated check-by-replacement interaction was $-7.7$ points (95\% interval $-23.1$ to $+5.1$). The data support a positive average replacement effect but leave open how much it depends on the check.
+
+\Needspace{6\baselineskip}
+\section{Discussion}
+\balance
+
+Thirteen drafts passed in both full-harness runs, eight only in the earlier run, and four only in the repeat. Substituting the earlier 21/39 into the all-components cell of Figure~\ref{fig:ablation} gives descriptive averages of $+7.7$, $+9.0$, and $+14.1$ points for context, check, and replacement. The uncertainty intervals use all eight conditions of the repeat, in which the full reviewer passed 17/39 (43.6\%).
+
+The reviewer's most consequential decision was whether the current equation could express the requested behavior. In the particle task, an unequal-time prediction exposed the one formula that needed a new physical assumption. The check-only reviewer solved all three particle drafts as well. Here the instruction to design a discriminating check was already enough to elicit the repair.
+
+A reviewer can also derive the wrong expectation. In an early audit of a sphere driven by a solute gradient, the reviewer held the interaction-force integral fixed when it changed the slip condition at the sphere's surface. It predicted that allowing slip would multiply the speed by 1.33. The starter program agreed, while the reference calculation gave 2.63. Agreement between a calculation and a program is weak evidence when both make the same physical assumption.
+
+\paragraph{The cost of checking.}
+Twenty-three of the 312 factorial reviews timed out. Of the five timeouts under the full harness, two left code that passed hidden grading. That raises its score from 17 timely submissions to 19 passing files. This distinction matters when the review includes deriving a check, editing code, and rerunning tests under a deadline. The same time allowance permits different amounts of actual work, and the first-draft comparison gives the reviewer an entire extra stage. The within-review contrasts are the appropriate comparisons for attributing an effect to the instructions.
+
+\paragraph{Which tasks remained difficult.}
+The full reviewer passed at least one draft on nine of the original 13 tasks in the initial study. Four tasks received zero passes under \emph{every} configuration in the factorial experiment, even though each task received 24 reviews. They concerned hierarchical glass overlaps, a reaction--diffusion system, a rotating reservoir, and superconducting heat transport. Repeating a review on the same three starting programs gives limited information about other possible starting solutions for these tasks.
+
+\paragraph{Scope.}
+The full harness was tested on one model and the original 13 tasks. An earlier study on all 100 released tasks tested a different physics-check prompt, without the explicit replacement rule, and let reviewers run to completion. On 300 paired drafts, 25 first drafts, 45 general reviews, and 47 physics reviews passed. The physics-versus-general difference was $+0.7$ points (95\% task interval $-2.7$ to $+4.0$). How well explicit replacement transfers to the wider benchmark remains an open question.
+
+\section{Conclusion}
+
+A second reviewer repaired 16 of 34 failing drafts in the initial full-harness study while preserving all five working programs. Across 312 reviews, the largest average improvement came from asking whether a discrepancy called for a different mathematical formulation. The full reviewer passed 21 and then 17 of the same 39 starting programs. Repeating the review on fresh tasks would help establish which physical errors this instruction repairs consistently.
+
+\paragraph{Data and code.}
+The \href{\release}{benchmark release} contains the public tasks. The \href{\pilot}{development pilot}, \href{\generalstudy}{session-context study}, \href{\matchedstudy}{matched replication}, \href{\followup}{replacement follow-up}, and \href{\ablation}{factorial experiment} provide prompts and trial results. The report's source archive includes the aggregate outcomes of the 100-task comparison.
+
+\bibliographystyle{icml2026}
+\bibliography{references}
+\end{document}

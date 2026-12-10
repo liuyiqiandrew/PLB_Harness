@@ -1,0 +1,49 @@
+{
+  "study": "Second-look reviews on 100 PhysLiteBench tasks",
+  "experiment_archive": "paired-100-20261130T223133Z",
+  "source_record": "all-100/independent-check.json",
+  "source_record_sha256": "55789de5b3026491daff253ca2823988d3d1d660dfacd1bc06c211fdfdf844fc",
+  "description": "Earlier study of two fresh review prompts at natural completion. The physics-check prompt did not include the component-replacement rule.",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "high",
+  "endpoint": "Natural completion, including review time after the finished draft",
+  "unit": "One independently generated starting program; both reviewers receive the same program.",
+  "drafts_per_task": 3,
+  "review_arm_key": {
+    "ordinary": "General review",
+    "continued": "Fresh review with the earlier physics-check instruction"
+  },
+  "tasks": 100,
+  "drafts": 300,
+  "results": {
+    "passes": {
+      "draft": 25,
+      "ordinary": 45,
+      "continued": 47
+    },
+    "coverage": {
+      "draft": 18,
+      "ordinary": 29,
+      "continued": 26
+    },
+    "only_ordinary": 12,
+    "only_revised": 14,
+    "both_pass": 33,
+    "both_fail": 241,
+    "exact_p": 0.8450189828872681,
+    "paired_difference": 0.006666666666666667,
+    "fixes": {
+      "ordinary": 22,
+      "continued": 24
+    },
+    "regressions": {
+      "ordinary": 2,
+      "continued": 2
+    },
+    "holm_p": 0.90625
+  },
+  "physics_minus_general_95_percent_task_bootstrap_proportion": [
+    -0.026666666666666665,
+    0.04
+  ]
+}

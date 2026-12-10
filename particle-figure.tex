@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.98\columnwidth,height=1.93in,
+  xmin=1,xmax=8,ymin=0.15,ymax=1.06,
+  xtick={1,2,4,6,8},ytick={0.25,0.5,0.75,1},
+  yticklabels={0.25,0.50,0.75,1.00},
+  axis lines*=left,axis line style={black!70},
+  tick align=outside,tick style={black!70},
+  ymajorgrids,grid style={rulegray,very thin},
+  label style={font=\small},tick label style={font=\footnotesize},
+  xlabel={Ratio of observation times \(t/s\)},
+  ylabel={\(C(t,s)/C(s,s)\)},
+  xlabel style={yshift=1pt},ylabel style={yshift=-3pt},
+  scaled ticks=false,clip=true
+]
+\addplot[black!35,thin,densely dotted] coordinates {(4,0.15) (4,0.67)};
+\addplot[draftrust,line width=1.2pt,dashed,domain=0:2.64575131,samples=100]
+  ({1+x*x},{(sqrt(1+x*x)+1-x)/2});
+\addplot[fixedteal,line width=1.2pt,domain=0:2.64575131,samples=100]
+  ({1+x*x},{(sqrt(2+x*x)-x)/sqrt(2)});
+\addplot[only marks,mark=*,mark size=2.0pt,black] coordinates {(1,1)};
+\addplot[only marks,mark=square*,mark size=2pt,draftrust] coordinates {(4,0.6339746)};
+\addplot[only marks,mark=*,mark size=2.2pt,fixedteal] coordinates {(4,0.35639396)};
+\node[draftrust,font=\footnotesize,anchor=south east,inner sep=2pt] at (axis cs:7.95,0.607) {Initial drafts};
+\node[fixedteal,font=\footnotesize,anchor=south east,inner sep=2pt] at (axis cs:7.95,0.29) {Full reviews};
+\end{axis}
+\end{tikzpicture}
